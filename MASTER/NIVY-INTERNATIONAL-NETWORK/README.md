@@ -104,3 +104,4 @@ This is a planning baseline, not a claim that the platform, pricing, legal terms
 - [Member acquisition and launch roadmap](06-ACQUISITION-AND-LAUNCH-ROADMAP.md)
 - [Governance, privacy, and commercial rules](07-GOVERNANCE-PRIVACY-AND-COMMERCIAL-RULES.md)
 - [Decision log and pending validation](08-DECISIONS-AND-OPEN-ITEMS.md)
+- [Outreach and email campaigns](09-OUTREACH-AND-EMAIL-CAMPAIGNS/README.md)
