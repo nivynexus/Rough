@@ -105,3 +105,4 @@ This is a planning baseline, not a claim that the platform, pricing, legal terms
 - [Governance, privacy, and commercial rules](07-GOVERNANCE-PRIVACY-AND-COMMERCIAL-RULES.md)
 - [Decision log and pending validation](08-DECISIONS-AND-OPEN-ITEMS.md)
 - [Outreach and email campaigns](09-OUTREACH-AND-EMAIL-CAMPAIGNS/README.md)
+- [NEXUS member introduction and onboarding](10-NEXUS-MEMBER-ONBOARDING/README.md)
