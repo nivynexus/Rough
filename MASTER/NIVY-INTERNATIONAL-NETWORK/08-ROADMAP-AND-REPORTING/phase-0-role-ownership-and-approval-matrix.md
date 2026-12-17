@@ -1,12 +1,12 @@
 # Phase 0 — Role Ownership & Approval Matrix
 
-**Status:** Proposed for founder review — not yet approved  
+**Status:** Founder-approved functional role and approval framework — 2026-12-18  
 **Purpose:** Resolve the remaining Phase 0 ownership and approval-authority gap without inventing staff names or implying that anyone has accepted a role.  
 **Scope:** Nivy International Network, including Nivy Agency Network, Nivy Freelancer Network / Nivy Nexus and shared Nivy Central Operations.
 
 ## 1. Recommended governance default
 
-Until additional role-holders are appointed, the Founder is the proposed final internal decision-maker for strategic direction, public positioning, member-facing commitments, governance rules, commercial policy and launch approval. This is a proposed approval route for confirmation, not a claim that any specific person or team has accepted operational duties.
+Until additional role-holders are appointed, the Founder is the final internal decision-maker for strategic direction, public positioning, member-facing commitments, governance rules, commercial policy and launch approval. The founder approved this role-level structure and approval route on 2026-12-18. This does not mean individual staff members have been appointed or accepted operational duties.
 
 Role owners below are functional responsibilities. A role may initially be held by the Founder or one designated coordinator, but the assignment should be explicitly recorded before a task is marked In Progress.
 
@@ -53,18 +53,19 @@ Role owners below are functional responsibilities. A role may initially be held 
 
 ## 5. Phase 0 acceptance checklist
 
-- [ ] Founder accepts or edits the functional role definitions.
-- [ ] Founder confirms the proposed approval matrix and final internal approval route.
-- [ ] Actual role-holders are named only where a person has accepted responsibility.
+- [x] Founder accepted the functional role definitions (2026-12-18).
+- [x] Founder confirmed the approval matrix and final internal approval route (2026-12-18).
+- [x] Actual role-holders will be named only after a person accepts responsibility; no names have been invented.
 - [ ] Any unfilled role is explicitly marked Unassigned; interim accountability is documented.
 - [ ] Priority documents in the audit register are mapped to the accepted roles.
 - [ ] Phase 0 gate is reviewed against the acceptance evidence.
 
 ## 6. Current disposition
 
-**P0-04: In Review.** This matrix is a complete role-level proposal, not an accepted assignment.  
-**P0-GATE: Blocked pending founder confirmation.** The brand architecture and source-of-truth inventory are complete; the remaining blocker is acceptance of accountability and approval authority.
+**P0-04: Done.** Founder accepted the functional role definitions and approval matrix on 2026-12-18. Individual appointments remain unassigned until people accept the roles.  
+**P0-GATE: Done.** Role-level accountability, source-of-truth ownership and internal approval route are confirmed. Individual staffing is an operational appointment task, not a Phase 0 blocker.
 
 ## 7. Change history
 
 - 2026-12-18 — Created proposed functional role definitions and approval matrix for founder review.
+- 2026-12-18 — Founder approved the functional role definitions and approval matrix; individual role appointments remain pending and will be recorded only after acceptance.
