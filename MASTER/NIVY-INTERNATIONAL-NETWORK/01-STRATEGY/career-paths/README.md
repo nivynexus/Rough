@@ -1,6 +1,6 @@
 # Nivy Career Paths
 
-Nine standalone career-path frameworks for members of the Nivy Freelancer Network and relevant Agency Network collaborators.
+Nine detailed standalone career-path frameworks currently available, supported by a broader 14-category priority catalogue for international freelancing.
 
 - [Digital Marketing & Growth](01-digital-marketing-and-growth.md) — SEO, paid media, social, email, content, e-commerce and conversion optimization.
 - [Virtual Assistance, Administration & Customer Operations](02-virtual-assistance-administration-and-customer-operations.md) — Executive support, research, customer service, CRM, e-commerce and operations assistance.
@@ -11,6 +11,10 @@ Nine standalone career-path frameworks for members of the Nivy Freelancer Networ
 - [AI, Automation & Business Systems](07-ai-automation-and-business-systems.md) — AI workflows, chatbots, integrations, CRM, agents, process automation and dashboards.
 - [Business Development, Sales & Partnerships](08-business-development-sales-and-partnerships.md) — Prospecting, SDR, discovery, proposals, closing, account growth and partnerships.
 - [Operations, Finance & Professional Support](09-operations-finance-and-professional-support.md) — Project/operations management, bookkeeping, modelling, recruitment and learning support.
+
+## Broader international freelancing catalogue
+
+See the [Nivy International Freelancing Priority Career Catalogue](../international-freelancing-priority-career-catalogue.md) for the 14-category focus list, including CPA (Cost Per Action) marketing and Human Resources & Recruitment. The nine detailed path guides remain the existing deep-dive documents; additional path guides can be developed in phases.
 
 ## How to use these paths
 
