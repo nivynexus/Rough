@@ -4,6 +4,7 @@ Defines Nivy's overall ecosystem architecture, the two distinct professional com
 
 ## Documents
 
+- [Nivy Freelancer Community — Introduction & Overview Guide](nivy-freelancer-community-introduction-guide.md) — public-facing explanation of Nivy's vision, ecosystem, career paths, learning, collaboration, community rules, safety, privacy and expectations; separate from the future Member Guide.
 - [Nivy Master Ecosystem Blueprint](nivy-master-ecosystem-blueprint.md) — integrated mission, seven pillars, operating architecture, programs, member journey, career pathways, leadership roles, project collaboration, safeguards, and implementation sequence.
 - [Nivy Agency Network](agency-network.md)
 - [Nivy Freelancer Network](freelancer-network.md)
