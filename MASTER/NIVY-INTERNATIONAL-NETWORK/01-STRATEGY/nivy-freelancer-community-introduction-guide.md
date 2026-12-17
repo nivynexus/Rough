@@ -1,9 +1,9 @@
-# Nivy Freelancer Community
-## Introduction & Overview
+# Nivy Nexus
+## Freelancer Learning, Collaboration & Growth Ecosystem
 
 **Learn • Contribute • Collaborate • Grow**
 
-Nivy is being built for freelancers who want to grow beyond working alone. It connects independent professionals through career-focused learning, problem-solving, international project exploration and team collaboration.
+Nivy Nexus is a contribution-driven freelancer learning, collaboration and growth ecosystem. It connects independent professionals through international project exploration, career-focused learning, problem-solving, knowledge exchange and team collaboration.
 
 ## Why join Nivy?
 
@@ -28,14 +28,18 @@ Nivy is being built for freelancers who want to grow beyond working alone. It co
 - **Leadership and recognition:** Develop experience in mentoring, coordinating projects and leading teams; build a reputation through genuine contributions.
 - **Workshops and industry updates:** Learn about relevant tools, trends, market requirements and emerging opportunities through available activities.
 
-**Nivy's aim:** Bring freelancers, knowledge, skills and opportunities closer together—so people can find work opportunities, keep learning, solve problems together and grow through collaboration.
+**Nivy's aim:** Bring freelancers, knowledge, skills and opportunities closer together—so people can explore work opportunities, keep learning, solve problems together and grow through collaboration.
+
+### Contribution is the foundation of growth
+
+Nivy Nexus is built on mutual contribution—not passive membership. Members are encouraged to share knowledge, help solve problems, provide useful resources, support peers, contribute professional skills and participate reliably in collaborative work. Meaningful contributions can open more pathways to additional free learning resources, workshops, mentorship, project collaboration, networking, recognition and leadership opportunities. Active contributors may receive priority consideration for suitable opportunities, based on relevant skills, reliability, availability and project requirements. Contribution quality and value matter more than message volume or activity for its own sake. These opportunities depend on actual availability and are not guaranteed.
 
 
 ---
 
 ## 1. What is Nivy?
 
-Nivy International Network is a wider professional ecosystem. The **Nivy Freelancer Network** is for independent freelancers and specialists who want to develop their careers, connect with peers and collaborate.
+**Nivy International Network** is the wider professional network. **Nivy Nexus** is its freelancer learning, collaboration and growth ecosystem for independent freelancers and specialists who want to develop their careers, connect with peers and collaborate.
 
 It is intended to be more than a chat group or job-link sharing community. It brings together career development, mutual learning, professional networking, mentorship, project collaboration and access to suitable opportunities.
 
@@ -130,11 +134,12 @@ Serious or repeated violations may lead to content removal, restricted access, s
 - Freelancers remain responsible for their own professional commitments, applicable taxes, licences and legal obligations.
 - Nivy's programs will develop in phases; not every proposed feature will necessarily be available at launch.
 
-## Be part of a network that grows through contribution.
+## Be part of Nivy Nexus — a network that grows through contribution.
 
 If you want to exchange knowledge, solve real career challenges, connect with international opportunities and collaborate with professionals across the world, Nivy is being built with that spirit in mind.
 
-**Nivy International Network**  
+**Nivy Nexus**  
+**Freelancer Learning, Collaboration & Growth Ecosystem**  
 **Learn • Contribute • Collaborate • Grow**
 
 ---
