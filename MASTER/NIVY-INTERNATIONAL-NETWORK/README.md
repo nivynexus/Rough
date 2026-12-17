@@ -63,7 +63,7 @@ NIVY INTERNATIONAL NETWORK
 | CRM | Odoo | Agreed direction |
 | Forms | Google Forms initially | Agreed direction |
 | Meetings | Zoom or equivalent | Working direction |
-| Announcements | WhatsApp Channel | Working direction |
+| Announcements | WhatsApp Channel | Agreed direction |
 | Membership | Free at launch; application and verification | Agreed direction |
 | Opportunity intake | Nivy Central Opportunity Desk | Agreed |
 | Launch approach | Small pilot, then scale | Agreed |
@@ -79,7 +79,7 @@ Discover Nivy → review community purpose → submit application → verificati
 | Area | Folder | Purpose |
 |---|---|---|
 | Foundation | [00-FOUNDATION](00-FOUNDATION/README.md) | Vision, governance, privacy and decisions |
-| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Agency and Freelancer community strategy |
+| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Agency, Freelancer and career framework |
 | Platforms and systems | [02-PLATFORM-AND-SYSTEMS](02-PLATFORM-AND-SYSTEMS/README.md) | Platform, CRM and technical architecture |
 | Membership | [03-MEMBERSHIP-AND-ONBOARDING](03-MEMBERSHIP-AND-ONBOARDING/README.md) | Eligibility, applications, SOP and member guide |
 | Community operations | [04-COMMUNITY-OPERATIONS](04-COMMUNITY-OPERATIONS/README.md) | Engagement, contribution and recognition |
@@ -89,13 +89,20 @@ Discover Nivy → review community purpose → submit application → verificati
 | Roadmap | [08-ROADMAP-AND-REPORTING](08-ROADMAP-AND-REPORTING/README.md) | Launch planning and KPIs |
 | Archive | [99-ARCHIVE](99-ARCHIVE/README.md) | Superseded historical drafts |
 
+## Strategy and growth framework
+
+- [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, and guided project teams.
+- [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition and initiatives.
+
+These are connected systems: career growth develops professional capability and earning readiness; community contribution develops knowledge, trust, collaboration and leadership. The community playbook remains the detailed operating guide for engagement.
+
 ## Governance starting point
 
 - [Community Constitution & Governance SOP](00-FOUNDATION/community-constitution-and-governance-sop.md) — network-wide draft covering member rights, leadership authority, decision-making, moderation, appeals, privacy and commercial fairness.
 - [Foundation index](00-FOUNDATION/README.md)
 - [Restructuring plan and migration map](RESTRUCTURING-PLAN.md)
 - Keep Agency and Freelancer communities distinct, with shared central operations.
-- Treat draft targets, contribution points and recognition levels as proposals until approved.
+- Treat draft targets, contribution points, rate bands and recognition levels as proposals until approved.
 - Do not store live member personal data or confidential client information in this repository.
 - Validate platform configuration, legal terms, privacy notices, commercial agreements and integrations before launch.
 
