@@ -109,7 +109,9 @@ Members may participate at different levels. No daily posting quota or forced ac
 - [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — integrated mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
 - [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, portfolio and readiness requirements, and guided project teams.
 - [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition, initiatives, and pilot engagement.
+- [Programs & Initiatives Operating Framework](04-COMMUNITY-OPERATIONS/programs-and-initiatives-operating-framework.md) — how Nivy programs are proposed, approved, prepared, delivered, reviewed, and improved.
 - [Nivy Central Opportunity and Project Desk](05-OPPORTUNITIES-AND-COLLABORATION/opportunity-and-project-desk.md) — intake, qualification, matching, project governance, and commercial safeguards.
+- [International Project Collaboration Program](05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-program.md) — generalized marketplace and direct-client support, proposal/bidding guidance, team formation, execution models, and project-specific terms.
 
 Career growth and community contribution are connected but distinct systems: professional capability supports career progress; community contribution builds knowledge, trust, collaboration, and leadership.
 
