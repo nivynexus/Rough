@@ -86,18 +86,18 @@ The repository audit is recorded in [Phase 0 — Repository Audit & Document Reg
 - Agency community: **Nivy Agency Network**.
 - Freelancer community: **Nivy Freelancer Network**.
 - Shared backend: **Nivy Central Operations**.
-- **Nivy Nexus** is the current freelancer-facing ecosystem identity used in the member-experience workstream; its exact formal relationship to Nivy Freelancer Network still requires founder confirmation before a mass rename or public launch.
+- **Nivy Nexus** is confirmed as the member-facing freelancer ecosystem / experience under **Nivy Freelancer Network**. This does not by itself finalize the logo, domain, visual identity or every public naming treatment.
 
 ### New / clarified open decisions
-1. **Brand architecture:** Confirm whether Nivy Nexus is the Freelancer Network member experience/sub-brand, a standalone platform/product, or simply a working name. Recommended default: member experience/sub-brand under Nivy Freelancer Network.
+1. **Brand architecture — RESOLVED (2026-12-18):** Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network. Logo, domain and visual identity remain separate open brand tasks.
 2. **Accountable document owners:** Approve role-based ownership in the Phase 0 register and assign actual people only after they accept the responsibility.
 3. **Approval authority:** Confirm who may approve member-facing guidance and who must review governance, privacy, legal, tax, platform and commercial documents.
 4. **Platform/data readiness:** Confirm actual production tools and data controls before collecting live member data; current platform references are not proof of configuration.
 
 ### Phase 0 disposition
 - Repository inventory, overlap review, source-of-truth map and status vocabulary: completed and documented.
-- Brand decision and named owner acceptance: pending founder confirmation.
-- Phase 0 gate: **not passed yet**. Do not mark Phase 1 dependency gate complete until the pending confirmations are recorded.
+- Brand architecture: confirmed by founder on 2026-12-18. Named owner acceptance and approval-authority confirmation remain pending.
+- Phase 0 gate: **still pending** because accountable role owners / reviewers and approval authority have not yet been confirmed. Brand architecture is no longer a blocker.
 
 ## Version history
 
