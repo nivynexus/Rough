@@ -359,3 +359,165 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 4. Resolve the open decisions that affect joining, membership status, privacy and moderation.
 5. Draft the member-facing pack before writing every internal SOP.
 6. Validate the pack with a small pilot cohort and then approve/publish the final policies.
+
+
+---
+
+## 13. Phase-wise execution tracker
+
+**Tracker status:** Baseline created — execution not yet started.  
+**Last tracker update:** 2026-12-18  
+**How to use:** Update this tracker in the same file whenever work starts, is reviewed, blocked or completed. Do not mark a task complete until its completion evidence is linked or described. Use actual names for owners only after responsibility is accepted.
+
+### Status definitions
+
+- **Not Started:** work has not begun.
+- **In Progress:** an owner is actively working on it.
+- **In Review:** draft or output is ready for review/approval.
+- **Blocked:** work cannot proceed; record the reason and unblock action.
+- **Done:** exit evidence exists and required approval is recorded.
+- **Deferred:** deliberately postponed by an explicit decision; record the decision reference.
+
+### Phase overview
+
+| Phase | Outcome / gate | Priority | Status | Owner | Dependency |
+|---|---|---|---|---|---|
+| 0 — Inventory, ownership and decisions | Source-of-truth map, owners and open decisions confirmed | Critical | Not Started | TBD | None |
+| 1 — Member promise and handbook architecture | Member promise and handbook structure reviewed | Critical | Not Started | TBD | Phase 0 |
+| 2 — Membership, joining and orientation | Applicant-to-member journey can be tested end-to-end | Critical | Not Started | TBD | Phases 0–1 |
+| 3 — Rules, rights, safety and trust | Rules, reporting, privacy and due-process pack reviewed | Critical | Not Started | TBD | Phases 0–2 |
+| 4 — Participation, learning and career development | Clear participation and development pathways | High | Not Started | TBD | Phases 1–3 |
+| 5 — Opportunities and collaboration | Opportunity-to-project workflow tested with written terms | High | Not Started | TBD | Phases 0–4 |
+| 6 — Internal SOPs, roles and tools | Recurring operations have owners, SOPs and records | High | Not Started | TBD | Phases 0–5 |
+| 7 — Pilot, evaluate and approve | Pilot findings resolved and publication approved | Critical | Not Started | TBD | Phases 0–6 |
+
+### Detailed task tracker
+
+#### Phase 0 — Inventory, ownership and decisions
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P0-01 | Inventory all existing member, governance, privacy, operations and project documents | Critical | Not Started | TBD | None | Document inventory linked |
+| P0-02 | Review existing documents for duplication, outdated naming and gaps | Critical | Not Started | TBD | P0-01 | Review notes and reuse map |
+| P0-03 | Confirm Nivy Nexus / Nivy Freelancer Network brand relationship | Critical | Not Started | TBD | P0-02 | Recorded decision |
+| P0-04 | Assign owner, reviewer and approval route to each required document | High | Not Started | TBD | P0-02 | Completed document register |
+| P0-05 | Classify documents by status: Existing—Review, Draft—Create, Pending Decision, Legal Review, Approved or Implemented | High | Not Started | TBD | P0-01 | Status register |
+| P0-06 | Move unresolved policy questions into the Decision Log | Critical | Not Started | TBD | P0-02 | Decision Log updated |
+| P0-GATE | Confirm one authoritative source per policy and ownership for every priority document | Critical | Not Started | TBD | P0-01 to P0-06 | Phase 0 exit review recorded |
+
+#### Phase 1 — Member promise and handbook architecture
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P1-01 | Draft the member promise: what Nivy provides, facilitates and expects | Critical | Not Started | TBD | P0-GATE | Reviewed member-promise draft |
+| P1-02 | Define service boundaries and clear non-guarantees | Critical | Not Started | TBD | P1-01 | Approved wording or recorded decision |
+| P1-03 | Create the Member Handbook table of contents and navigation | Critical | Not Started | TBD | P0-GATE | Handbook outline |
+| P1-04 | Map the complete member journey from discovery through exit/rejoining | High | Not Started | TBD | P1-03 | Journey map |
+| P1-05 | Create plain-language summaries and links to authoritative policies | High | Not Started | TBD | P1-03 | Cross-linked draft pack |
+| P1-06 | Draft member FAQ and glossary | Medium | Not Started | TBD | P1-01 to P1-05 | FAQ and glossary |
+| P1-GATE | Review the handbook architecture for clarity, completeness and consistency | Critical | Not Started | TBD | P1-01 to P1-06 | Review/approval record |
+
+#### Phase 2 — Membership, joining and orientation
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P2-01 | Review eligibility and membership categories | Critical | Not Started | TBD | P0-GATE | Eligibility decision |
+| P2-02 | Review application fields and minimize personal data collected | Critical | Not Started | TBD | P2-01 | Application specification |
+| P2-03 | Define screening, verification, approval, waitlist, decline and reconsideration workflow | Critical | Not Started | TBD | P2-01 | Membership review workflow |
+| P2-04 | Define membership statuses and related access changes | High | Not Started | TBD | P2-03 | Status/access matrix |
+| P2-05 | Prepare welcome, acceptance, waitlist and decline messages | High | Not Started | TBD | P1-GATE, P2-03 | Message templates |
+| P2-06 | Prepare member profile and orientation checklist | High | Not Started | TBD | P1-GATE | Profile template and checklist |
+| P2-07 | Design first-week and first-30-day member journey | High | Not Started | TBD | P2-05, P2-06 | Onboarding journey |
+| P2-08 | Publish support contacts and channel map | Medium | Not Started | TBD | P2-07 | Member-facing channel guide |
+| P2-GATE | Test the application and onboarding journey with a sample applicant | Critical | Not Started | TBD | P2-01 to P2-08 | Test record and resolved issues |
+
+#### Phase 3 — Rules, rights, safety and trust
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P3-01 | Consolidate the Code of Conduct and community-specific rules | Critical | Not Started | TBD | P0-GATE | Consolidated draft |
+| P3-02 | Define member rights, responsibilities and Nivy service commitments | Critical | Not Started | TBD | P1-01 | Rights/responsibilities draft |
+| P3-03 | Write practical examples for promotion, direct messages, referrals, disputes and confidentiality | High | Not Started | TBD | P3-01 | Examples and guidance |
+| P3-04 | Define enforcement levels, actions and decision authority | Critical | Not Started | TBD | P3-01 | Enforcement matrix |
+| P3-05 | Define notice, response, evidence, decision record and appeal process | Critical | Not Started | TBD | P3-04 | Due-process workflow |
+| P3-06 | Prepare anti-scam, impersonation, credential-safety and incident-reporting guidance | Critical | Not Started | TBD | P3-01 | Safety guide |
+| P3-07 | Define privacy, data lifecycle, recording and AI-use requirements | Critical | Not Started | TBD | P0-GATE | Privacy/data requirements |
+| P3-08 | Obtain appropriate legal/privacy review before binding terms are published | Critical | Not Started | TBD | P3-01 to P3-07 | Review record and resolved actions |
+| P3-GATE | Confirm member-facing safety guidance and moderator process are review-ready | Critical | Not Started | TBD | P3-01 to P3-08 | Phase 3 review record |
+
+#### Phase 4 — Participation, learning and career development
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P4-01 | Define participation modes and meaningful contribution examples | High | Not Started | TBD | P1-GATE, P3-GATE | Participation guide |
+| P4-02 | Decide whether any activity targets are needed; keep quotas/points unadopted until validated | Medium | Not Started | TBD | P4-01 | Explicit decision and rationale |
+| P4-03 | Link the 20 career categories to existing career guides and skill standards | High | Not Started | TBD | P0-02 | Career-path index |
+| P4-04 | Define member goal-setting, assessment, portfolio evidence and review cadence | High | Not Started | TBD | P4-03 | Development framework |
+| P4-05 | Define mentor eligibility, matching, capacity, boundaries and feedback | High | Not Started | TBD | P4-04 | Mentorship framework |
+| P4-06 | Define workshops, learning circles, member-led initiatives and event standards | Medium | Not Started | TBD | P4-01 | Program/event guide |
+| P4-07 | Define recognition and leadership criteria with evidence and review | Medium | Not Started | TBD | P4-01, P4-04 | Recognition/leadership framework |
+| P4-GATE | Validate that members can identify realistic learning and contribution next steps | High | Not Started | TBD | P4-01 to P4-07 | Member walkthrough feedback |
+
+#### Phase 5 — Opportunities and collaboration
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P5-01 | Document opportunity submission and qualification workflow | Critical | Not Started | TBD | P0-GATE | Opportunity workflow |
+| P5-02 | Publish matching factors and member consent requirements | Critical | Not Started | TBD | P5-01 | Matching/consent guide |
+| P5-03 | Define conflict-of-interest disclosure and selection records | High | Not Started | TBD | P5-01 | Conflict and selection procedure |
+| P5-04 | Document member-led, Nivy-led, joint and agency/partner project models | High | Not Started | TBD | P5-01 | Collaboration model guide |
+| P5-05 | Prepare project agreement checklist covering scope, roles, pricing, payment, confidentiality, IP, communication, changes and exit | Critical | Not Started | TBD | P5-04 | Agreement checklist/template |
+| P5-06 | Review marketplace rules, subcontracting permissions, tax and jurisdiction requirements | Critical | Not Started | TBD | P5-05 | Compliance review record |
+| P5-07 | Define dispute escalation and project closeout process | High | Not Started | TBD | P5-05 | Dispute/closeout workflow |
+| P5-GATE | Run a sample opportunity from intake through matching, agreement, delivery and closeout | Critical | Not Started | TBD | P5-01 to P5-07 | End-to-end test record |
+
+#### Phase 6 — Internal SOPs, roles and tools
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P6-01 | Create role-permission matrix and escalation tree | Critical | Not Started | TBD | P0-GATE, P3-GATE | Approved role matrix |
+| P6-02 | Write membership and onboarding SOPs | High | Not Started | TBD | P2-GATE | SOPs and checklists |
+| P6-03 | Write moderation, complaints, incident and appeal SOPs | Critical | Not Started | TBD | P3-GATE | SOPs and scenario tests |
+| P6-04 | Write mentor, event, contribution review and initiative SOPs | High | Not Started | TBD | P4-GATE | SOPs and templates |
+| P6-05 | Write opportunity desk and project delivery SOPs | Critical | Not Started | TBD | P5-GATE | SOPs and checklists |
+| P6-06 | Prepare reusable forms, templates, checklists and message scripts | High | Not Started | TBD | P6-02 to P6-05 | Template index |
+| P6-07 | Configure platform spaces and CRM fields after data/consent requirements are approved | High | Not Started | TBD | P3-07, P6-01 | Configuration review |
+| P6-08 | Define record ownership, retention, access review and handover | Critical | Not Started | TBD | P3-07, P6-01 | Records/access SOP |
+| P6-09 | Train administrators and moderators using realistic scenarios | High | Not Started | TBD | P6-02 to P6-08 | Training and readiness record |
+| P6-GATE | Confirm every recurring process has an owner, SOP, checklist, record and escalation route | Critical | Not Started | TBD | P6-01 to P6-09 | Operations readiness review |
+
+#### Phase 7 — Pilot, evaluate and approve
+
+| ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
+|---|---|---|---|---|---|---|
+| P7-01 | Select a small, capacity-limited pilot cohort and define pilot scope | Critical | Not Started | TBD | P6-GATE | Pilot brief |
+| P7-02 | Test applicant journey, onboarding and orientation | Critical | Not Started | TBD | P7-01 | Test feedback |
+| P7-03 | Test discussions, support, complaints, events and opportunity handling | Critical | Not Started | TBD | P7-01 | Scenario/test records |
+| P7-04 | Test whether members can find key information without staff assistance | High | Not Started | TBD | P7-02 | Usability findings |
+| P7-05 | Review fairness, safety, response quality, mentor capacity and workload | Critical | Not Started | TBD | P7-02, P7-03 | Pilot evaluation |
+| P7-06 | Resolve critical gaps and update document versions | Critical | Not Started | TBD | P7-04, P7-05 | Updated docs and change log |
+| P7-07 | Obtain founder approval and required professional review for binding policies | Critical | Not Started | TBD | P7-06 | Approval/review record |
+| P7-08 | Publish the approved member document pack and communicate changes | Critical | Not Started | TBD | P7-07 | Published pack and announcement |
+| P7-GATE | Record launch decision, remaining limitations and post-launch review date | Critical | Not Started | TBD | P7-01 to P7-08 | Launch decision record |
+
+### Blockers, decisions and change log
+
+Use this table whenever a task is blocked or a material implementation decision is made.
+
+| Date | Related task ID | Blocker / decision / change | Action required | Owner | Status / resolution |
+|---|---|---|---|---|---|
+| 2026-12-18 | — | Tracker baseline added; task execution has not yet been verified | Assign owners and begin Phase 0 inventory | TBD | Open |
+
+### Execution update rules
+
+1. Work in phase order unless a dependency-free task is explicitly approved to run in parallel.
+2. Do not start a dependent phase's operational rollout before its prerequisite gate is reviewed.
+3. A task may move to **In Progress** only when an owner is assigned; otherwise keep it **Not Started**.
+4. Move a task to **In Review** when its draft/output is ready and identify the reviewer.
+5. For **Blocked**, record the blocker, the decision or input needed, and the person responsible for resolving it.
+6. Mark **Done** only when the stated evidence exists; for policy tasks, record the approver and approval date.
+7. Keep proposed, approved and implemented states distinct. A drafted document is not automatically an approved policy.
+8. Update the phase overview whenever task statuses change; a phase is not complete until its gate is marked **Done**.
+9. Do not add invented deadlines. Set target dates only after owners, capacity and dependencies are confirmed.
+10. Keep real member personal data and confidential client information out of this GitHub tracker.
+
