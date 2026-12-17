@@ -365,7 +365,7 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 
 ## 13. Phase-wise execution tracker
 
-**Tracker status:** Phase 0 audit executed; Phase 0 gate awaiting founder confirmations.  
+**Tracker status:** Phase 0 audit executed; brand architecture confirmed; Phase 0 gate awaiting accountable-owner and approval-route confirmation.  
 **Last tracker update:** 2026-12-18 — Phase 0 repository audit recorded.  
 **How to use:** Update this tracker in the same file whenever work starts, is reviewed, blocked or completed. Do not mark a task complete until its completion evidence is linked or described. Use actual names for owners only after responsibility is accepted.
 
@@ -399,11 +399,11 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 |---|---|---|---|---|---|---|
 | P0-01 | Inventory all existing member, governance, privacy, operations and project documents | Critical | Done | Project Coordinator (role proposed) | None | [Phase 0 Repository Audit & Document Register](phase-0-repository-audit-and-document-register.md); 91 tracked files inventoried |
 | P0-02 | Review existing documents for duplication, outdated naming and gaps | Critical | Done | Project Coordinator (role proposed) | P0-01 | Audit register sections 4–5: legacy naming, overlap and gap analysis |
-| P0-03 | Confirm Nivy Nexus / Nivy Freelancer Network brand relationship | Critical | Blocked | Founder | P0-02 | Decision Log updated with recommended default; explicit founder confirmation pending |
+| P0-03 | Confirm Nivy Nexus / Nivy Freelancer Network brand relationship | Critical | Done | Founder | P0-02 | Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network on 2026-12-18; recorded in Decision Log and Phase 0 audit register |
 | P0-04 | Assign owner, reviewer and approval route to each required document | High | In Review | Founder (reviewer); named role owners TBD | P0-02 | Proposed role-based ownership and approval routes recorded in audit register; founder review / actual owner acceptance pending |
 | P0-05 | Classify documents by status: Existing—Review, Draft—Create, Pending Decision, Legal Review, Approved or Implemented | High | Done | Project Coordinator (role proposed) | P0-01 | Audit register sections 3 and 6 include source status and status vocabulary |
 | P0-06 | Move unresolved policy questions into the Decision Log | Critical | Done | Project Coordinator (role proposed) | P0-02 | [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) updated with brand, ownership, approval and platform/data decisions |
-| P0-GATE | Confirm one authoritative source per policy and ownership for every priority document | Critical | Blocked | Founder | P0-01 to P0-06 | Source-of-truth map exists; gate awaits brand decision, named owner acceptance and approval-authority confirmation |
+| P0-GATE | Confirm one authoritative source per policy and ownership for every priority document | Critical | Blocked | Founder | P0-01 to P0-06 | Source-of-truth map exists and brand architecture is confirmed; gate awaits accountable role-owner/reviewer acceptance and approval-authority confirmation |
 
 #### Phase 1 — Member promise and handbook architecture
 
@@ -506,7 +506,8 @@ Use this table whenever a task is blocked or a material implementation decision 
 
 | Date | Related task ID | Blocker / decision / change | Action required | Owner | Status / resolution |
 |---|---|---|---|---|---|
-| 2026-12-18 | P0-01 to P0-06 | Completed repository audit: 91 files inventoried; source-of-truth map, overlap/gap review and status register documented. Brand architecture and named owners remain unresolved. | Founder to confirm Nivy Nexus brand relationship, approve role-based ownership and assign/confirm named accountable owners and approval authority. | Founder | Phase 0 gate Blocked; see [audit register](phase-0-repository-audit-and-document-register.md) and [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) |
+| 2026-12-18 | P0-03 | Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network. | Apply confirmed naming in new/revised documents; keep logo/domain/visual identity as separate brand tasks. | Founder / Communications Lead (role proposed) | P0-03 Done; see [audit register](phase-0-repository-audit-and-document-register.md) and [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) |
+| 2026-12-18 | P0-GATE | Repository audit complete and brand architecture confirmed; role-owner acceptance and approval authority remain open. | Founder to approve role-based owners/reviewers and confirm approval route. | Founder | Phase 0 gate remains Blocked; see [audit register](phase-0-repository-audit-and-document-register.md) |
 
 ### Execution update rules
 
