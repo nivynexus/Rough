@@ -35,36 +35,69 @@ Nivy Nexus is more than a discussion group—it is a community built around prof
 
 **Learn • Contribute • Collaborate • Grow**
 
-## 4. Long introduction — website / brochure / detailed About
+## 4. Detailed introduction — website / brochure / full About
 
-### Nivy Nexus
+# Welcome to Nivy Nexus
 **Freelancer Learning, Collaboration & Growth Ecosystem**
 
-Freelancing offers independence, but building a sustainable career can be difficult when skills, guidance, professional connections, clients and project teams are scattered. Nivy Nexus aims to bring these elements closer through one contribution-driven professional ecosystem.
+The world of freelancing is full of possibilities, but building a successful professional career takes more than having one skill. Freelancers also need continuous learning, practical experience, trusted connections, problem-solving support, collaboration and the ability to find and deliver the right opportunities.
 
-Members from different freelancing fields can:
+**Nivy Nexus is being built to bring these elements together in one professional ecosystem.** It connects freelancers and independent professionals so they can learn from one another, exchange knowledge, build meaningful relationships, collaborate across fields and work towards stronger careers.
 
-- **Develop skills:** improve existing abilities, explore new specializations and follow practical career pathways.
-- **Exchange knowledge:** share useful resources, tools, experiences, methods and industry insights.
-- **Solve problems:** discuss technical, creative, business and client-related challenges with peers.
-- **Build connections:** network with freelancers, specialists, agencies and other professionals.
-- **Collaborate:** connect complementary skills, form teams and work together on suitable initiatives and projects.
-- **Explore opportunities:** learn about relevant international projects, partnerships and professional opportunities when available.
-- **Grow professionally:** strengthen portfolios, improve work practices, receive feedback and develop leadership capabilities.
+### More than a freelancing group
 
-### Growth through contribution
+Nivy Nexus is not limited to job postings, training sessions or finding clients. It is designed as a community where professionals can participate in different ways according to their interests, skills and goals.
 
-Nivy Nexus is built on mutual support. Members are encouraged to contribute in ways suited to their skills and availability—answering questions, sharing knowledge, helping peers, providing resources, joining learning activities or contributing to collaborative initiatives.
+**1. Career and skill development**  
+Explore career pathways, improve existing skills, learn new tools and methods, build practical experience and strengthen your professional portfolio.
 
-Useful, reliable and constructive participation helps strengthen the whole community. Depending on availability and suitability, active contributors may gain access to additional learning activities, mentorship, collaboration, recognition and leadership pathways. Project selection is based on relevant skills, availability, performance and actual requirements.
+**2. Knowledge exchange and problem-solving**  
+Ask questions, share useful resources, discuss industry changes, exchange real-world experiences and work together to solve technical, creative, operational and client-related challenges.
+
+**3. Networking and professional relationships**  
+Connect with freelancers, specialists, agency professionals and people from complementary fields. Build relationships based on trust, shared interests and professional value.
+
+**4. Learning activities and mentorship**  
+Take part in peer-learning sessions, workshops, discussions, guidance and mentorship initiatives when they are available. Members can also share their own experience and help others learn.
+
+**5. Teamwork and project collaboration**  
+Find people with complementary skills, form project teams, exchange expertise and collaborate on suitable initiatives. Different projects may have different team structures and responsibilities.
+
+**6. International opportunities and professional growth**  
+Explore relevant freelance projects, client opportunities, partnerships and other professional possibilities shared through the network. Members may also develop skills in business development, client communication, proposals, pricing and project delivery.
+
+**7. Recognition and leadership**  
+Members who demonstrate useful contribution, reliability, skill and responsible conduct may be considered for recognition, mentoring, coordination and leadership responsibilities as the community grows.
+
+### Open to different career fields
+
+Nivy Nexus supports a broad range of international freelancing pathways—from AI, software, automation, cybersecurity and data to digital marketing, CPA/affiliate marketing, business development, design, content, video, virtual assistance, finance, HR, e-commerce and project operations.
+
+Members do not need to work in the same field. The strength of the ecosystem comes from connecting different skills and perspectives so people can learn from one another and build teams when there is a suitable reason to collaborate.
+
+### A community built on contribution
+
+Nivy Nexus follows a simple principle: **growth becomes stronger when members create value for one another.**
+
+Contribution can take many forms:
+- Answering a question or helping someone solve a problem.
+- Sharing a useful tool, resource, experience or learning material.
+- Giving constructive feedback or helping someone improve their work.
+- Participating in discussions, workshops or community initiatives.
+- Sharing professional knowledge or mentoring where appropriate.
+- Contributing skills and time to a mutually agreed collaboration.
+
+Contribution should be meaningful, respectful and suited to each member's ability and availability. It is not measured only by the number of messages or posts. No one is expected to accept unpaid work, generate leads or participate in every activity.
+
+Consistent and valuable participation can create additional pathways to learning, collaboration, mentorship, recognition and leadership. Consideration for projects or paid opportunities depends on actual requirements, relevant skills, availability and suitability.
 
 ### Our vision
 
-To create a connected professional ecosystem where freelancers do not have to grow alone—where people can learn together, solve problems together, collaborate across skill areas and build stronger careers through shared effort.
+We want to build a connected professional ecosystem where freelancers do not have to figure everything out alone—where beginners can learn, experienced professionals can share knowledge, specialists can find collaborators and members can develop together through practical experience and mutual support.
+
+Whether your goal is to improve your skills, build your portfolio, connect with professionals, solve work challenges, collaborate on projects or explore new career possibilities, Nivy Nexus aims to provide a place to take the next step.
 
 **Learn • Contribute • Collaborate • Grow**
-
----
 
 ## 5. Social profile bios
 
