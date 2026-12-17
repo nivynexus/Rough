@@ -3,48 +3,45 @@
 
 **Learn • Contribute • Collaborate • Grow**
 
-Nivy is being built for freelancers who want more than working alone. It is a professional network where independent specialists can develop their skills, connect with like-minded people, learn from one another, build teams and explore international project opportunities.
+Nivy is being built for freelancers who want to grow beyond working alone. It connects independent professionals through career-focused learning, problem-solving, international project exploration and team collaboration.
 
-### Why consider joining Nivy?
+## Why join Nivy?
 
-- **Grow beyond your current skill:** Discover career paths, improve your expertise and build a stronger professional portfolio.
-- **Find your professional circle:** Connect with freelancers from different industries, exchange knowledge and build meaningful relationships.
-- **Learn through people and practice:** Take part in discussions, peer learning, workshops, practical activities and mentorship where available.
-- **Collaborate on bigger work:** Connect with complementary specialists and explore team-based projects when suitable opportunities arise.
-- **Explore international work:** Learn about global freelance services, client communication, proposals, pricing and professional delivery.
-- **Build your reputation:** Show genuine skills, contribute knowledge, share work and develop a record of dependable collaboration.
-- **Grow into new responsibilities:** Over time, explore mentoring, project coordination, leadership and agency collaboration.
+- **Explore international project opportunities:** Discover suitable projects and client opportunities from global markets through the network, referrals, partnerships and other legitimate channels.
+- **Get support in finding and winning work:** Where available, get guidance with opportunity evaluation, proposals, client communication, pricing, pitching and project planning.
+- **Solve career-specific problems together:** Discuss real challenges, ask questions, exchange solutions and learn from people working in the same career path.
+- **Learn from other freelancers:** Share knowledge, tools, resources, experiences, mistakes and practical tips through mutual learning.
+- **Build teams for larger projects:** Connect with specialists from complementary fields and collaborate when a project needs multiple skills.
+- **Improve your skills and portfolio:** Follow a clearer career path, practise, receive feedback and build credible work samples.
+- **Get guidance and mentorship:** Learn from experienced professionals and take part in workshops, peer reviews and expert sessions where available.
+- **Build your professional network and reputation:** Make meaningful connections, demonstrate your contribution and grow trust through reliable work.
+- **Explore leadership and agency collaboration:** Develop towards mentoring, project coordination, team leadership or working with agencies as opportunities arise.
 
-**The idea is simple:** You bring your skills, curiosity and willingness to contribute. Nivy aims to bring structure, a professional network and opportunities to learn and collaborate.
+**Nivy's aim:** Bring freelancers, knowledge, skills and opportunities closer together—so people can learn from each other, solve problems together and become better prepared for international work.
 
 ---
 
 ## 1. What is Nivy?
 
-Nivy International Network is a wider professional ecosystem. The **Nivy Freelancer Network** is for independent freelancers and individual specialists who want to build or grow their careers and collaborate with others.
+Nivy International Network is a wider professional ecosystem. The **Nivy Freelancer Network** is for independent freelancers and specialists who want to develop their careers, connect with peers and collaborate.
 
-Nivy is intended to be more than a chat group or job-link sharing community. It brings together:
+It is intended to be more than a chat group or job-link sharing community. It brings together career development, mutual learning, professional networking, mentorship, project collaboration and access to suitable opportunities.
 
-- Career and skill development.
-- Knowledge exchange and professional networking.
-- Mentorship, workshops and peer feedback.
-- Portfolio development and practical learning.
-- Team formation and project collaboration.
-- Exposure to suitable client and business opportunities.
-- Leadership and professional growth.
+Nivy also has a separate **Nivy Agency Network** for agencies, studios and established service teams. The two networks may collaborate. Freelancers remain independent unless a separate written employment or service agreement says otherwise.
 
-Nivy also has a separate **Nivy Agency Network** for agencies, studios and established service teams. The two networks may collaborate, while freelancers remain independent unless a separate written employment or service agreement says otherwise.
+## 2. Career-focused communities and mutual learning
 
-## 2. Who can be part of it?
+Nivy's approach is to organise learning and discussion around professional career paths—not just one general chat.
 
-Nivy is intended for:
-- Beginners serious about developing a real freelance skill.
-- New and growing freelancers who want guidance and practical experience.
-- Experienced specialists who want to share knowledge and collaborate.
-- Professionals interested in international remote work.
-- People who may contribute as mentors, reviewers, coordinators or community leaders over time.
+Depending on the community structure and activities, freelancers can:
+- Discuss challenges, doubts and new developments in their own career field.
+- Ask for help with tools, workflows, client requirements and delivery problems.
+- Share solutions, useful resources, lessons, case studies and work experiences.
+- Get constructive feedback on portfolios, proposals and practical work.
+- Learn from beginners, peers, experienced specialists and mentors.
+- Collaborate across career paths when a problem or project needs different skills.
 
-You do not need to know everything or work in every field. You can focus on a primary career path and collaborate with specialists from other fields.
+The goal is a two-way learning culture: everyone can learn, and everyone with useful knowledge can contribute.
 
 ## 3. Explore 20 international freelance career categories
 
@@ -73,23 +70,28 @@ Nivy's career framework covers 20 broad service areas:
 
 These are career options—not a requirement to learn all 20. Actual demand and earning potential vary by skill, specialization, experience, client and market. Some regulated services require relevant qualifications or authorization.
 
-## 4. How learning and growth are intended to work
+## 4. Learning and career growth
 
 Nivy is developing a structured approach that can connect:
 
 **Choose a path → Develop skills → Practise → Build a portfolio → Get feedback → Demonstrate readiness → Explore suitable opportunities.**
 
-The framework includes skill standards and practical assessments. Any Nivy assessment is an internal evaluation of demonstrated capability, not a government licence or externally accredited certification.
+Activities may include practical assignments, peer reviews, workshops, mentorship and skill assessments, depending on availability. Any Nivy assessment is an internal evaluation—not a government licence or externally accredited certification.
 
-Community activities may include knowledge-sharing discussions, workshops, peer reviews, mentorship, practical projects and cross-functional collaboration. Availability will depend on the program and resources.
+## 5. International projects and collaboration
 
-## 5. Collaboration and project opportunities
+Nivy aims to help freelancers connect with opportunities from international markets through suitable freelance platforms, direct clients, referrals, partnerships and agency collaborations.
 
-Freelancers may work independently, form member-led teams, collaborate jointly, or work with an agency where the project requires it. Nivy may help with suitable opportunity evaluation, professional matching, proposals, planning, communication or coordination where support is available.
+Depending on the opportunity, Nivy may support:
+- Finding and evaluating suitable project opportunities.
+- Understanding client requirements and preparing proposals.
+- Pricing, pitching and planning delivery.
+- Connecting with teammates who have complementary skills.
+- Client communication, project coordination and delivery support.
 
-Project selection depends on client requirements, skills, availability, budget and delivery capacity. **Joining Nivy does not guarantee clients, leads, projects, employment or income.**
+Freelancers may work independently, form member-led teams, collaborate jointly or work with an agency where suitable. Project selection depends on client requirements, skills, availability, budget and delivery capacity.
 
-Before paid work starts, the people involved should agree in writing on responsibilities, deliverables, timelines, fees or revenue split, expenses, payment terms, confidentiality and ownership of work. No universal project-sharing percentage or payment entitlement should be assumed.
+**Important:** Nivy aims to create access and support, but joining does not guarantee clients, leads, projects, employment or income. Any paid collaboration must have separately agreed written terms covering responsibilities, deliverables, fees or revenue split, expenses, payment, confidentiality and ownership of work.
 
 ## 6. Community rules — the essentials
 
@@ -107,18 +109,18 @@ Every participant is expected to:
 
 Serious or repeated violations may lead to content removal, restricted access, suspension or removal from community spaces, following the applicable review process.
 
-## 7. What you should know before joining
+## 7. What to know before joining
 
 - Nivy is a professional learning and collaboration network—not a guaranteed job or earning platform.
 - Membership or community activity does not automatically create a paid role or payment entitlement.
-- Mentorship, training, projects and other activities depend on availability and their specific terms.
+- Opportunities, mentorship, training and project support depend on availability, suitability and specific terms.
 - Any compensation, commission, project share or paid responsibility must be agreed separately in writing.
 - Freelancers remain responsible for their own professional commitments, applicable taxes, licences and legal obligations.
-- Nivy's programs and processes will develop in phases; not every proposed feature will necessarily be available at launch.
+- Nivy's programs will develop in phases; not every proposed feature will necessarily be available at launch.
 
-## Be part of a professional network that grows through contribution.
+## Be part of a network that grows through contribution.
 
-If you believe in learning, sharing knowledge, doing honest work and growing together, Nivy is being built with that spirit in mind.
+If you want to exchange knowledge, solve real career challenges, connect with international opportunities and collaborate with professionals across the world, Nivy is being built with that spirit in mind.
 
 **Nivy International Network**  
 **Learn • Contribute • Collaborate • Grow**
