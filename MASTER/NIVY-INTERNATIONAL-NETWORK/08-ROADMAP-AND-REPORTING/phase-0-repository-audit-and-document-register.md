@@ -1,6 +1,6 @@
 # Phase 0 — Repository Audit & Document Register
 
-**Status:** Audit completed; founder decisions and named ownership remain open  
+**Status:** Phase 0 audit and role-level governance approval completed; individual role appointments remain an operational follow-up  
 **Audit date:** 2026-12-18  
 **Repository:** `nivynexus/Rough` — branch `main`  
 **Scope:** `MASTER/NIVY-INTERNATIONAL-NETWORK/`  
@@ -111,10 +111,10 @@ Use these labels consistently:
 
 | Item | Recommended default | Current state | Required confirmation |
 |---|---|---|---|
-| Nivy Nexus brand relationship | Use “Nivy Nexus” as the Freelancer Network member experience / sub-brand, under Nivy Freelancer Network, unless the founder intends it as a standalone product | Pending Decision | Founder |
-| Authoritative policy ownership | One file per policy subject; member documents summarize and link, never create competing policy versions | Recommended by audit | Founder accepts architecture |
-| Named document owners | Assign role-based owners first; record actual person only after acceptance | TBD | Founder / team |
-| Review cadence | Review drafts at each phase gate; review live policies at least annually and after material incidents or legal changes | Recommended | Founder |
+| Nivy Nexus brand relationship | Nivy Nexus is the member-facing freelancer ecosystem / experience under Nivy Freelancer Network | Founder-confirmed (2026-12-18) | Separate logo, domain and visual identity tasks remain |
+| Authoritative policy ownership | One file per policy subject; member documents summarize and link, never create competing policy versions | Founder-approved working rule (2026-12-18) | Maintain during implementation |
+| Functional document owners | Use the role-based owners in the approved [Role Ownership & Approval Matrix](phase-0-role-ownership-and-approval-matrix.md); record actual person only after acceptance | Founder-approved role framework (2026-12-18) | Appoint people as capacity allows; no task starts without an assigned accountable role-holder |
+| Review cadence | Review drafts at each phase gate; review live policies at least annually and after material incidents or legal changes | Approved working control (2026-12-18) | Apply to document control |
 | Platform and data systems | Do not configure production data collection until privacy purpose, access and retention are decided | Pending validation | Founder + Privacy Lead |
 | Revenue circulation / contribution payouts | Keep explicitly deferred; do not imply compensation for ordinary community contribution | Deferred | Separate future decision |
 
@@ -126,9 +126,9 @@ Use these labels consistently:
 | Overlap, legacy naming and gaps reviewed | Complete | Sections 4–5 of this register |
 | Source-of-truth map prepared | Complete | Section 3 |
 | Document status classification prepared | Complete | Section 3 and status vocabulary |
-| Unresolved matters captured in Decision Log | In progress | Brand architecture and named ownership require founder confirmation |
-| Owners and approval routes confirmed | In progress | Proposed roles are mapped; named owners and formal acceptance remain TBD |
-| Phase 0 gate | **Not yet passed** | Founder confirmation required for brand architecture and assignment/acceptance of accountable owners |
+| Unresolved matters captured in Decision Log | Complete | Brand architecture and role-level approval decisions recorded; remaining staffing and platform/data items retained as follow-up decisions |
+| Owners and approval routes confirmed | Complete at role level | Founder approved functional roles and approval matrix on 2026-12-18; individual role-holders remain to be appointed and must accept responsibility before taking on tasks |
+| Phase 0 gate | **Passed (2026-12-18)** | Founder confirmed brand architecture earlier and approved the role-level ownership / approval matrix on 2026-12-18. Individual staffing is tracked as an operational follow-up, not a Phase 0 blocker |
 
 ## 9. Next actions
 
