@@ -107,3 +107,4 @@ This is a planning baseline, not a claim that the platform, pricing, legal terms
 - [Outreach and email campaigns](09-OUTREACH-AND-EMAIL-CAMPAIGNS/README.md)
 - [NEXUS member introduction and onboarding](10-NEXUS-MEMBER-ONBOARDING/README.md)
 - [Membership structure, application form, and onboarding SOP](11-MEMBERSHIP-AND-ONBOARDING-SOP/README.md)
+- [Community engagement, contribution, and recognition playbook](12-COMMUNITY-ENGAGEMENT-AND-CONTRIBUTION-PLAYBOOK.md) — discussion-derived pilot proposals; not yet adopted policy.
