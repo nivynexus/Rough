@@ -107,7 +107,8 @@ Members may participate at different levels. No daily posting quota or forced ac
 ## Core strategy documents
 
 - [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
-- [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, portfolio and readiness requirements, and guided project teams.
+- [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — shared competency progression, international freelance USD planning rates, pricing models, learning and readiness principles.
+- [Nine Separate Nivy Career Paths](01-STRATEGY/career-paths/README.md) — detailed standalone guides for all nine career families.
 - [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition, initiatives, and pilot engagement.
 - [Programs & Initiatives Operating Framework](04-COMMUNITY-OPERATIONS/programs-and-initiatives-operating-framework.md) — proposal, approval, preparation, delivery, review, and improvement of learning, mentorship, events, research, innovation, chapters, and other programs.
 - [Nivy Central Opportunity and Project Desk](05-OPPORTUNITIES-AND-COLLABORATION/opportunity-and-project-desk.md) — intake, qualification, matching, project governance, and commercial safeguards.
