@@ -89,8 +89,10 @@ Discover Nivy → review community purpose → submit application → verificati
 | Roadmap | [08-ROADMAP-AND-REPORTING](08-ROADMAP-AND-REPORTING/README.md) | Launch planning and KPIs |
 | Archive | [99-ARCHIVE](99-ARCHIVE/README.md) | Superseded historical drafts |
 
-## Repository governance
+## Governance starting point
 
+- [Community Constitution & Governance SOP](00-FOUNDATION/community-constitution-and-governance-sop.md) — network-wide draft covering member rights, leadership authority, decision-making, moderation, appeals, privacy and commercial fairness.
+- [Foundation index](00-FOUNDATION/README.md)
 - [Restructuring plan and migration map](RESTRUCTURING-PLAN.md)
 - Keep Agency and Freelancer communities distinct, with shared central operations.
 - Treat draft targets, contribution points and recognition levels as proposals until approved.
