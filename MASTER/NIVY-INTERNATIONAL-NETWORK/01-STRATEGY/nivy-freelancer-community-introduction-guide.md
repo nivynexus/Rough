@@ -7,17 +7,29 @@ Nivy is being built for freelancers who want to grow beyond working alone. It co
 
 ## Why join Nivy?
 
-- **Explore international project opportunities:** Discover suitable projects and client opportunities from global markets through the network, referrals, partnerships and other legitimate channels.
-- **Get support in finding and winning work:** Where available, get guidance with opportunity evaluation, proposals, client communication, pricing, pitching and project planning.
-- **Solve career-specific problems together:** Discuss real challenges, ask questions, exchange solutions and learn from people working in the same career path.
-- **Learn from other freelancers:** Share knowledge, tools, resources, experiences, mistakes and practical tips through mutual learning.
-- **Build teams for larger projects:** Connect with specialists from complementary fields and collaborate when a project needs multiple skills.
-- **Improve your skills and portfolio:** Follow a clearer career path, practise, receive feedback and build credible work samples.
-- **Get guidance and mentorship:** Learn from experienced professionals and take part in workshops, peer reviews and expert sessions where available.
-- **Build your professional network and reputation:** Make meaningful connections, demonstrate your contribution and grow trust through reliable work.
-- **Explore leadership and agency collaboration:** Develop towards mentoring, project coordination, team leadership or working with agencies as opportunities arise.
+### The most valuable benefits for freelancers
 
-**Nivy's aim:** Bring freelancers, knowledge, skills and opportunities closer together—so people can learn from each other, solve problems together and become better prepared for international work.
+1. **International project opportunities:** Explore projects and client opportunities from global markets through the network, referrals, partnerships and legitimate freelance channels.
+2. **Client acquisition support:** Get guidance with finding suitable leads, evaluating opportunities, preparing proposals, pitching, pricing, negotiation and client communication.
+3. **More earning opportunities:** Explore paid projects, referrals and collaborations that can help turn your skills into income. Actual work and payment depend on opportunity availability and separately agreed terms.
+4. **Career-specific problem solving:** Discuss technical challenges, client issues, tools, workflows and delivery problems with freelancers in the same field—and work together to find practical solutions.
+5. **Skill development:** Improve existing skills, learn relevant new skills and build practical experience through learning activities, assignments and feedback.
+6. **Team collaboration:** Connect with professionals who have complementary skills and work together on larger or more complex projects.
+
+### Additional career and professional benefits
+
+- **Knowledge and experience sharing:** Exchange useful tools, resources, work methods, industry insights and lessons learned.
+- **Mentorship and expert guidance:** Learn from experienced professionals through guidance, feedback, peer reviews and sessions where available.
+- **Portfolio and profile development:** Build stronger portfolios, case studies and professional profiles.
+- **Project execution support:** Collaborate on planning, technical assistance, project coordination, quality checks and delivery where support is available.
+- **Professional networking:** Build meaningful connections with freelancers, agencies and industry professionals.
+- **Career roadmaps and progression:** Understand possible pathways from beginner to specialist, senior professional and leadership roles.
+- **Agency and business partnerships:** Explore collaboration with agencies, studios and other service providers.
+- **Leadership and recognition:** Develop experience in mentoring, coordinating projects and leading teams; build a reputation through genuine contributions.
+- **Workshops and industry updates:** Learn about relevant tools, trends, market requirements and emerging opportunities through available activities.
+
+**Nivy's aim:** Bring freelancers, knowledge, skills and opportunities closer together—so people can find work opportunities, keep learning, solve problems together and grow through collaboration.
+
 
 ---
 
