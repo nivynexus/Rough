@@ -8,7 +8,8 @@ Defines Nivy's overall ecosystem architecture, the two distinct professional com
 - [Nivy Agency Network](agency-network.md)
 - [Nivy Freelancer Network](freelancer-network.md)
 - [Nivy Freelance Career & Earning Framework](nivy-freelance-career-and-earning-framework.md) — shared competency progression, USD planning rates, project pricing, portfolio/readiness requirements and common operating principles.
-- [Nine Separate Nivy Career Paths](career-paths/README.md) — standalone path guides for Digital Marketing; VA & Customer Operations; Creative & Design; Video & Audio; Writing & Research; Website, Software & Technology; AI & Automation; Business Development & Sales; and Operations & Finance.
+- [International Freelancing Priority Career Catalogue](international-freelancing-priority-career-catalogue.md) — 14 priority categories, including CPA (Cost Per Action) marketing and HR & Recruitment.
+- [Detailed Nivy Career Paths](career-paths/README.md) — nine existing standalone deep-dive path guides; further guides can be added in phases.
 
 The master blueprint is the strategic overview. The detailed Agency, Freelancer, and career documents remain the more specific references for their respective topics.
 
