@@ -47,9 +47,8 @@ The separate [International Project Collaboration Terms — Draft](../05-OPPORTU
 ## Open items before public launch
 
 ### Brand and member experience
-1. Confirm final public brand architecture, logo, domain, and visual identity.
-2. Decide whether NEXUS remains a member-facing community/sub-brand or whether all public references use Nivy.
-3. Finalize member-facing positioning and separate Agency/Freelancer descriptions.
+1. Complete the separate logo, domain, visual identity and public naming treatments under the founder-confirmed architecture.
+2. Finalize member-facing positioning and separate Agency/Freelancer descriptions consistent with the confirmed brand hierarchy.
 
 ### Platform and systems
 4. Confirm Circle plan after testing roles, private spaces, member directory, events, exports, and integrations.
@@ -90,17 +89,25 @@ The repository audit is recorded in [Phase 0 — Repository Audit & Document Reg
 
 ### New / clarified open decisions
 1. **Brand architecture — RESOLVED (2026-12-18):** Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network. Logo, domain and visual identity remain separate open brand tasks.
-2. **Accountable document owners:** Approve role-based ownership in the Phase 0 register and assign actual people only after they accept the responsibility.
-3. **Approval authority:** Confirm who may approve member-facing guidance and who must review governance, privacy, legal, tax, platform and commercial documents.
+2. **Accountable document owners — ROLE FRAMEWORK APPROVED (2026-12-18):** Founder approved the functional role definitions and document ownership matrix. Individual role-holders remain unappointed until people accept responsibility; no operational task should start without an assigned accountable role-holder.
+3. **Approval authority — CONFIRMED (2026-12-18):** Founder is final internal approver for strategy, brand, member-facing commitments, governance, commercial policy and launch decisions. Specialist legal/privacy/tax/platform review remains required where applicable.
 4. **Platform/data readiness:** Confirm actual production tools and data controls before collecting live member data; current platform references are not proof of configuration.
 
 ### Phase 0 disposition
 - Repository inventory, overlap review, source-of-truth map and status vocabulary: completed and documented.
-- Brand architecture: confirmed by founder on 2026-12-18. Named owner acceptance and approval-authority confirmation remain pending.
-- Phase 0 gate: **still pending** because accountable role owners / reviewers and approval authority have not yet been confirmed. Brand architecture is no longer a blocker.
+- Brand architecture: confirmed by founder on 2026-12-18.
+- Role-based ownership and approval matrix: approved by founder on 2026-12-18; actual people will be appointed only after acceptance.
+- Phase 0 gate: **PASSED (2026-12-18)**. Individual role appointments, logo/domain/visual identity and platform/data readiness remain separate follow-up items.
 
 ## Version history
 
 - v0.1 — Initial rough master blueprint consolidated from planning discussions.
 - v0.2 — Added integrated ecosystem architecture and separated agreed directions, proposed program architecture, deferred items, and launch decisions.
 - v0.3 — Indexed the programs and international project collaboration documents; added a separate project-terms draft while keeping community-funded revenue circulation and contribution payout formulas deferred.
+
+
+## Phase 0 closure and Phase 1 start — 2026-12-18
+
+- Founder approved the [Phase 0 Role Ownership & Approval Matrix](../08-ROADMAP-AND-REPORTING/phase-0-role-ownership-and-approval-matrix.md), including functional responsibilities and internal approval routes.
+- Phase 0 is closed at the role-framework level. This approval does not appoint unnamed people; individual role-holders must accept responsibility before operational tasks are assigned to them.
+- Phase 1 has started. The initial [Nivy Nexus Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md) is a draft for review, not an approved public policy or contract.
