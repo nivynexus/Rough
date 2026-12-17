@@ -327,7 +327,7 @@ Do not optimize for raw message counts, logins, vanity membership totals or poin
 
 The following remain subject to explicit decision and must not be silently converted into policy:
 
-- Final Nivy Nexus / Nivy Freelancer Network public brand architecture.
+- Nivy Nexus / Nivy Freelancer Network brand architecture is founder-confirmed; logo, domain, visual identity and detailed public naming treatments remain separate brand tasks.
 - Exact eligibility, verification depth, age/legal-capacity requirements and any membership tiers.
 - Any mandatory participation threshold or inactivity rule.
 - Contribution points, recognition thresholds and member levels.
