@@ -1,100 +1,54 @@
-# Nivy Freelancer Community — Introduction & Overview Guide
+# Nivy Freelancer Community
+## Introduction & Overview
 
-**Document type:** Public-facing introduction  
-**Audience:** Freelancers, independent professionals, remote specialists and people exploring an international freelance career  
-**Parent ecosystem:** Nivy International Network  
-**Status:** Introductory overview of the current Nivy direction. Operational policies, launch arrangements and project-specific terms may be refined before or during the pilot.  
-**This is not the Member Guide.** It explains what Nivy is, what it aims to build, its culture and its key principles. Detailed onboarding instructions, forms, internal workflows and member procedures will be published separately.
+**Learn • Contribute • Collaborate • Grow**
+
+Nivy is being built for freelancers who want more than working alone. It is a professional network where independent specialists can develop their skills, connect with like-minded people, learn from one another, build teams and explore international project opportunities.
+
+### Why consider joining Nivy?
+
+- **Grow beyond your current skill:** Discover career paths, improve your expertise and build a stronger professional portfolio.
+- **Find your professional circle:** Connect with freelancers from different industries, exchange knowledge and build meaningful relationships.
+- **Learn through people and practice:** Take part in discussions, peer learning, workshops, practical activities and mentorship where available.
+- **Collaborate on bigger work:** Connect with complementary specialists and explore team-based projects when suitable opportunities arise.
+- **Explore international work:** Learn about global freelance services, client communication, proposals, pricing and professional delivery.
+- **Build your reputation:** Show genuine skills, contribute knowledge, share work and develop a record of dependable collaboration.
+- **Grow into new responsibilities:** Over time, explore mentoring, project coordination, leadership and agency collaboration.
+
+**The idea is simple:** You bring your skills, curiosity and willingness to contribute. Nivy aims to bring structure, a professional network and opportunities to learn and collaborate.
 
 ---
 
-## 1. Welcome to Nivy
+## 1. What is Nivy?
 
-Nivy International Network is being developed as a professional ecosystem where people can **learn, contribute, collaborate and grow**.
+Nivy International Network is a wider professional ecosystem. The **Nivy Freelancer Network** is for independent freelancers and individual specialists who want to build or grow their careers and collaborate with others.
 
-The Nivy Freelancer Network is the part of this ecosystem intended for independent freelancers, remote professionals and specialists who want to strengthen their capabilities, build credible portfolios, connect with other professionals and explore responsible ways to work with international clients.
+Nivy is intended to be more than a chat group or job-link sharing community. It brings together:
 
-Nivy is designed to be more than a chat group or a place to post job links. Its long-term direction is a structured professional network that brings together career development, peer learning, mentorship, project collaboration, professional relationships and access to suitable opportunities.
+- Career and skill development.
+- Knowledge exchange and professional networking.
+- Mentorship, workshops and peer feedback.
+- Portfolio development and practical learning.
+- Team formation and project collaboration.
+- Exposure to suitable client and business opportunities.
+- Leadership and professional growth.
 
-**Guiding idea:** A community built on contribution, professional standards and mutual growth—not just membership numbers.
+Nivy also has a separate **Nivy Agency Network** for agencies, studios and established service teams. The two networks may collaborate, while freelancers remain independent unless a separate written employment or service agreement says otherwise.
 
-## 2. Why Nivy is being built
+## 2. Who can be part of it?
 
-Independent freelancers often work in isolation. They may have a skill but lack a clear career roadmap, experienced feedback, complementary teammates, reliable project processes or support when a client opportunity becomes larger than their individual capacity.
+Nivy is intended for:
+- Beginners serious about developing a real freelance skill.
+- New and growing freelancers who want guidance and practical experience.
+- Experienced specialists who want to share knowledge and collaborate.
+- Professionals interested in international remote work.
+- People who may contribute as mentors, reviewers, coordinators or community leaders over time.
 
-Nivy aims to address these gaps by creating a shared professional environment in which people can:
+You do not need to know everything or work in every field. You can focus on a primary career path and collaborate with specialists from other fields.
 
-- Understand the range of international freelance career paths.
-- Identify the skills and evidence needed to progress in a chosen path.
-- Learn from peers, mentors and practical experience.
-- Build portfolio projects and improve the quality of their work.
-- Find collaborators with complementary capabilities.
-- Explore suitable project and client opportunities through compliant routes.
-- Improve communication, estimation, proposal writing and client management.
-- Develop leadership, project coordination and business skills over time.
-- Build a professional reputation through genuine contribution and reliable delivery.
+## 3. Explore 20 international freelance career categories
 
-Nivy cannot remove the uncertainty of freelancing or guarantee outcomes. Its purpose is to create better structure, support and professional connections around the journey.
-
-## 3. What Nivy is—and what it is not
-
-### Nivy is intended to be
-
-- A professional freelancer network with a learning and collaboration culture.
-- A place to exchange useful knowledge, feedback and experience.
-- A structured environment for career-path exploration and skill development.
-- A network where members may form teams for suitable projects.
-- A platform for mentorship, workshops, discussions and professional initiatives.
-- An ecosystem that may share relevant opportunities when they are genuinely available and suitable.
-- A place to develop both specialist skills and professional capabilities such as communication, reliability and leadership.
-
-### Nivy is not
-
-- A job guarantee, employment guarantee or guaranteed-income scheme.
-- A promise that every member will receive clients, leads or projects.
-- A freelancing marketplace that guarantees work simply because someone joins.
-- A get-rich-quick, referral-chain, investment or pyramid scheme.
-- A place to buy fake reviews, fabricate portfolios, manipulate metrics or misrepresent experience.
-- A substitute for professional qualifications, licences, legal advice or regulated authorizations.
-- A promise that every learning activity, mentorship session or opportunity will be free or available at all times.
-- A company promising a salaried role to every active contributor.
-
-Membership does not itself create an employment relationship, client contract, agency partnership or entitlement to payment. Those relationships, where they arise, must be separately and clearly agreed.
-
-## 4. Who the Freelancer Network is for
-
-Nivy is intended for people who want to build or grow a professional freelance career, including:
-
-- Beginners who are serious about learning and building real capability.
-- Developing freelancers who need practice, feedback and portfolio evidence.
-- Experienced specialists who can share knowledge and collaborate.
-- Independent professionals who want to work with international clients.
-- Freelancers who want to join project teams when their skills fit.
-- Professionals interested in mentoring, community initiatives or leadership responsibilities.
-- Specialists who may eventually build a small team or an agency.
-
-People do not need to be experts in every area. A member may focus on one primary career path and collaborate with people from other disciplines.
-
-Nivy values demonstrated ability, integrity, willingness to learn and dependable conduct—not inflated claims or titles.
-
-## 5. Nivy's wider ecosystem
-
-Nivy International Network is the parent ecosystem. Its professional structure includes two distinct networks:
-
-### Nivy Freelancer Network
-For independent freelancers and individual specialists who offer services, develop their careers, collaborate and may work on projects independently or as part of a team.
-
-### Nivy Agency Network
-For agencies, studios, firms and established service teams that may contribute larger delivery capacity, specialist services, partnerships or agency-level collaboration.
-
-### Shared central coordination
-Nivy's wider design includes shared coordination functions such as opportunity intake, professional matching, project coordination, community administration and quality support. The exact operating processes will be defined in separate internal documents.
-
-The Freelancer Network and Agency Network are related but not interchangeable. A freelancer does not automatically become an employee, representative or subcontractor of an agency by participating in Nivy.
-
-## 6. Career paths and professional services
-
-Nivy's international freelancing catalogue is organised into 20 major career categories. These are broad families of services, not a requirement that every person learn all 20.
+Nivy's career framework covers 20 broad service areas:
 
 1. AI, Machine Learning & Generative AI
 2. Automation, No-Code & Business Systems
@@ -105,230 +59,72 @@ Nivy's international freelancing catalogue is organised into 20 major career cat
 7. Digital Marketing, Performance Marketing & CPA/Affiliate
 8. Social Media, Influencer & Community Management
 9. Business Development, Sales & Lead Generation
-10. E-commerce, Online Stores & Marketplace Management
+10. E-commerce & Marketplace Management
 11. Virtual Assistance, Administration & Customer Support
 12. Graphic Design, Branding & Visual Communication
-13. UI/UX, Product Design & Web Experience
+13. UI/UX & Product Design
 14. Video Editing, Animation & Motion Graphics
 15. Photography, Audio, Voice & Podcast Production
 16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization, Transcription & Language Services
+17. Translation, Localization & Language Services
 18. Finance, Accounting & Bookkeeping
 19. Human Resources, Recruitment & Talent Operations
 20. Project Management, Product Operations & Business Support
 
-Each category contains different specialisations, deliverables, tools and levels of responsibility. A career path should be chosen according to interest, aptitude, existing experience, market fit and the kind of work a person is prepared to deliver.
+These are career options—not a requirement to learn all 20. Actual demand and earning potential vary by skill, specialization, experience, client and market. Some regulated services require relevant qualifications or authorization.
 
-Some fields require additional qualifications, licences or jurisdiction-specific permissions. For example, regulated financial, legal, tax, healthcare or other professional services must only be offered within the provider's lawful competence and authorization. Cybersecurity work must have explicit authorization and a defined scope.
+## 4. How learning and growth are intended to work
 
-**Important clarification:** The catalogue is a structured map of possible freelance services. It is not a live ranking of global demand and does not guarantee that every listed service currently has equal demand or earning potential.
+Nivy is developing a structured approach that can connect:
 
-## 7. Learning, skill development and professional readiness
+**Choose a path → Develop skills → Practise → Build a portfolio → Get feedback → Demonstrate readiness → Explore suitable opportunities.**
 
-Nivy's direction is to make career growth more structured than simply sharing courses or tutorials.
+The framework includes skill standards and practical assessments. Any Nivy assessment is an internal evaluation of demonstrated capability, not a government licence or externally accredited certification.
 
-The framework is intended to connect:
+Community activities may include knowledge-sharing discussions, workshops, peer reviews, mentorship, practical projects and cross-functional collaboration. Availability will depend on the program and resources.
 
-- Career-path selection.
-- Skill and competency mapping.
-- Learning plans and practice.
-- Practical assignments and project simulations.
-- Portfolio evidence and work samples.
-- Feedback, peer review and mentorship where available.
-- Readiness assessment and development recommendations.
-- Opportunities that match a person's demonstrated skills and experience.
+## 5. Collaboration and project opportunities
 
-Nivy has drafted a common internal skill progression framework from **S0 Explorer** through **S6 Principal/Practice Lead**. These levels are intended to describe demonstrated capability and responsibility, not a person's worth or guaranteed market value.
+Freelancers may work independently, form member-led teams, collaborate jointly, or work with an agency where the project requires it. Nivy may help with suitable opportunity evaluation, professional matching, proposals, planning, communication or coordination where support is available.
 
-Any assessment or recognition by Nivy should be described accurately as an **internal Nivy assessment** unless a separate, recognized external accreditation is actually obtained. Nivy membership or an internal assessment must not be misrepresented as a government licence, university qualification or internationally accredited certification.
+Project selection depends on client requirements, skills, availability, budget and delivery capacity. **Joining Nivy does not guarantee clients, leads, projects, employment or income.**
 
-## 8. Knowledge exchange, mentorship and community activities
+Before paid work starts, the people involved should agree in writing on responsibilities, deliverables, timelines, fees or revenue split, expenses, payment terms, confidentiality and ownership of work. No universal project-sharing percentage or payment entitlement should be assumed.
 
-The community is intended to support meaningful professional interaction, such as:
+## 6. Community rules — the essentials
 
-- Skill-specific discussions and knowledge sharing.
-- Case studies, lessons learned and practical demonstrations.
-- Peer feedback on work samples and portfolios.
-- Workshops, webinars, learning sessions and expert discussions.
-- Mentorship and guidance, subject to mentor availability and agreed scope.
-- Cross-discipline discussions and problem-solving.
-- Collaborative experiments, research and community initiatives.
-- Leadership and coordination opportunities as the network develops.
+Every participant is expected to:
 
-Participation in any particular activity depends on its availability, format and published terms. Mentors and contributors should not be assumed to provide unlimited personal or professional services.
+- **Respect everyone:** No harassment, bullying, discrimination, threats or personal attacks.
+- **Be genuine:** Do not fake skills, experience, certificates, reviews, client results or portfolio work.
+- **Contribute constructively:** Avoid spam, scams, irrelevant promotion, pressure tactics and misleading earning claims.
+- **Work professionally:** Communicate clearly, respect commitments and raise delivery problems early.
+- **Protect privacy:** Do not share private conversations, contact details, client files or personal data without permission.
+- **Respect ownership:** Do not plagiarize, misuse copyrighted work or display client work without authorization.
+- **Follow the rules:** Comply with applicable laws, client contracts and marketplace policies.
+- **Keep accounts secure:** Never share passwords, OTPs or account recovery credentials.
+- **Act ethically:** No fake leads, fabricated metrics, deceptive marketing, unauthorized subcontracting or fraudulent activity.
 
-## 9. Collaboration and project opportunities
+Serious or repeated violations may lead to content removal, restricted access, suspension or removal from community spaces, following the applicable review process.
 
-Nivy aims to make it easier for suitable professionals to work together when a project needs more than one skill set.
+## 7. What you should know before joining
 
-Possible collaboration formats include:
+- Nivy is a professional learning and collaboration network—not a guaranteed job or earning platform.
+- Membership or community activity does not automatically create a paid role or payment entitlement.
+- Mentorship, training, projects and other activities depend on availability and their specific terms.
+- Any compensation, commission, project share or paid responsibility must be agreed separately in writing.
+- Freelancers remain responsible for their own professional commitments, applicable taxes, licences and legal obligations.
+- Nivy's programs and processes will develop in phases; not every proposed feature will necessarily be available at launch.
 
-- **Independent delivery:** A freelancer handles a project directly.
-- **Member-led team:** A freelancer coordinates a team and remains responsible for the agreed work.
-- **Joint delivery:** Two or more professionals divide responsibilities.
-- **Nivy-coordinated collaboration:** Nivy may help identify suitable people, coordinate communication or support project execution.
-- **Agency collaboration:** A suitable agency or service team may participate where the project requires its capacity or structure.
+## Be part of a professional network that grows through contribution.
 
-Project participation depends on client requirements, skills, availability, selection, budget, delivery capacity and applicable platform/client rules. No member is automatically entitled to a project.
+If you believe in learning, sharing knowledge, doing honest work and growing together, Nivy is being built with that spirit in mind.
 
-Before any paid collaboration begins, the relevant parties should document the scope, deliverables, roles, deadlines, approval process, fees or revenue split, expenses, payment milestones, client ownership/communication responsibilities, confidentiality and intellectual-property terms. The agreed written project terms take precedence over informal assumptions.
-
-Nivy may support opportunity evaluation, proposals, technical planning, pricing, client communication, team coordination or delivery where such support is available and separately agreed. The extent of support varies by project.
-
-## 10. International clients, marketplaces and professional conduct
-
-Nivy's freelance direction is not limited to one marketplace. Depending on the opportunity and the parties involved, work may come through compliant freelance platforms, direct clients, referrals, agency partnerships or other legitimate business channels.
-
-Everyone must follow the terms of the relevant marketplace, client contract and applicable law. In particular:
-
-- Keep marketplace accounts under the genuine account holder's control.
-- Never share passwords, one-time passcodes or account recovery credentials.
-- Do not create fake identities, fake reviews, false work histories or misleading portfolios.
-- Do not manipulate platform ranking, tracking, attribution, leads or campaign metrics.
-- Do not move a platform-originated transaction off-platform where the platform rules prohibit it.
-- Do not subcontract, delegate or disclose client work where the client or platform has not permitted it.
-- Do not use client data, assets, code or confidential information outside the authorized purpose.
-- Do not promise a client qualifications, capacity, results or delivery dates that cannot reasonably be supported.
-- Disclose material conflicts of interest and relevant limitations.
-
-For CPA/affiliate marketing, only legitimate, disclosed and properly tracked actions are acceptable. Fake leads, bots, cookie stuffing, misleading claims and traffic manipulation are prohibited.
-
-## 11. Community rules and code of conduct
-
-Every person interacting in Nivy spaces is expected to uphold the following principles. These are community-wide standards; detailed enforcement workflows will be published separately.
-
-### Respect and inclusion
-- Treat members, clients, mentors, partners and administrators respectfully.
-- No harassment, bullying, threats, hate speech, discrimination or targeted humiliation.
-- Debate ideas professionally; do not attack people.
-- Respect cultural, language, professional and personal differences.
-
-### Genuine professional identity
-- Represent your skills, experience, qualifications and availability honestly.
-- Do not fabricate client names, testimonials, case studies, certificates, results or portfolio work.
-- Clearly label practice, sample, simulated or AI-assisted work where relevant.
-- Do not impersonate another person or organization.
-
-### Useful participation
-- Keep discussions relevant and constructive.
-- Share information responsibly and distinguish facts, opinions and unverified claims.
-- Avoid spam, repetitive promotion, unsolicited mass messages and irrelevant links.
-- Do not pressure members to buy services, join schemes or provide referrals.
-- Respect group/channel boundaries and administrator instructions.
-
-### No exploitation or fraud
-- No scams, phishing, malware, deceptive recruitment, pyramid schemes or unauthorized fundraising.
-- No fake job or project postings, advance-fee traps or deceptive earning claims.
-- No plagiarism, stolen work, unauthorized use of assets or false ownership claims.
-- No bribery, kickbacks or undisclosed arrangements that compromise a project.
-
-### Professional reliability
-- Communicate clearly and respectfully.
-- Do not accept work you cannot reasonably perform.
-- Raise delivery risks early and do not disappear from an active commitment.
-- Respect agreed deadlines, quality standards, client requirements and change-control processes.
-- Resolve disagreements through factual, professional discussion.
-
-### No entitlement
-- Membership, activity, referrals, seniority or internal recognition does not guarantee a client, project, income, promotion, leadership position or paid role.
-- Do not present an opportunity as confirmed until the responsible party has actually confirmed it.
-
-## 12. Confidentiality, privacy, intellectual property and security
-
-Trust is essential in a professional network. Members must protect information entrusted to them.
-
-- Do not publish private messages, member contact details, client information, project files or meeting recordings without permission.
-- Share personal data only when there is a legitimate purpose and an appropriate basis/permission.
-- Collect only the information needed for the agreed task and protect it from unauthorized access.
-- Use secure devices, accounts, storage and access practices; promptly report suspected compromise.
-- Do not upload confidential client or member material into public AI tools or third-party services unless authorized and safe to do so.
-- Respect copyright, licences, trademarks, source-code licences, image/audio rights and other intellectual-property restrictions.
-- Ownership, licence, reuse and portfolio-display rights for paid work must be agreed in writing with the relevant client/rights holder.
-- Obtain permission before using a client's name, logo, data, results or deliverables in a public portfolio.
-- Delete or return confidential materials when required by the applicable agreement or law.
-
-These principles apply to community discussions, mentorship, assessments, collaboration and paid projects.
-
-## 13. Opportunities, compensation and financial expectations
-
-Nivy is being designed to help people become more capable and better connected to legitimate professional opportunities. However:
-
-- No income, client, lead, job, project volume, selection or timeline is guaranteed.
-- Freelance earnings depend on skills, portfolio quality, demand, client budgets, competition, communication, availability, delivery and many other factors.
-- Learning participation or community contribution does not automatically create a payment entitlement.
-- A paid role, commission, referral fee, project share, mentorship payment or other compensation must have clear, separately agreed terms.
-- Never assume a revenue split, rate, reimbursement or payment date unless it is documented for the relevant engagement.
-- Any quoted project value should be distinguished from net earnings after platform fees, taxes, refunds, approved expenses, subcontractor costs and other applicable deductions.
-- Members should independently consider tax, invoicing, foreign-exchange, business-registration and other legal obligations that apply to them.
-
-Nivy's broader community-funded financial circulation and allocation model is still deferred for separate consideration. No community-wide payment pool, automatic distribution formula or universal contribution reward should be assumed from this introduction document.
-
-## 14. Quality, accountability and issue resolution
-
-Nivy's intended culture is quality over quantity. Professional credibility should be built through real evidence, responsible conduct and reliable delivery.
-
-If a concern arises, the expected first principles are:
-
-1. Protect people, accounts, client data and project assets from immediate harm.
-2. Preserve relevant factual records without publicly exposing confidential information.
-3. Communicate the concern through the appropriate Nivy contact or channel when available.
-4. Give the relevant parties a fair opportunity to explain and provide evidence, where appropriate.
-5. Seek a proportionate resolution based on facts, agreements, safety and applicable rules.
-
-Serious or repeated misconduct may result in content removal, restricted access, suspension, removal from a project or removal from community spaces, subject to a fair review process and the applicable terms. Nivy may act promptly to protect members, clients, partners or systems where there is a credible safety, fraud, privacy or security risk.
-
-Nivy is not a substitute for courts, regulators, law enforcement, platform dispute systems or independent professional advice. Contractual and legal disputes should be handled through the applicable agreement and lawful channels.
-
-## 15. How Nivy expects the network to grow
-
-The intended approach is to build carefully, test the community model, learn from real participation and improve systems before scaling.
-
-The direction includes:
-- A structured application and verification approach for launch, with final eligibility and onboarding details published separately.
-- A pilot phase to test community activities, collaboration and coordination.
-- Clearer pathway resources, skill standards and practical assessment tools.
-- Better systems for opportunity intake, matching and project coordination.
-- Stronger mentor, reviewer and leadership processes as capacity develops.
-- Expansion based on quality, trust, sustainable operations and demonstrated need.
-
-Not every proposed feature will necessarily be available at launch. The current roadmap and separate policy documents will determine what is active at a given time.
-
-## 16. What makes a strong Nivy community
-
-Nivy's strength will not be measured only by the number of people who join. It will depend on whether people help create a trustworthy and useful professional environment.
-
-A strong Nivy participant:
-- Keeps learning and improves their craft.
-- Shares useful knowledge without pretending to know everything.
-- Respects other people's time, work and boundaries.
-- Gives honest feedback and accepts constructive feedback.
-- Collaborates fairly and communicates reliably.
-- Protects client and community trust.
-- Credits other people's contributions.
-- Focuses on genuine work, evidence and long-term professional growth.
-
-**Nivy's guiding phrase: Learn • Contribute • Collaborate • Grow.**
-
-## 17. Important boundaries and disclaimer
-
-This guide describes Nivy's purpose, intended structure and community-wide principles. It is not an employment offer, client contract, partnership agreement, guarantee of work, guarantee of income, legal/tax advice or promise of access to any specific service.
-
-Specific programs, events, assessments, projects, compensation arrangements, platform processes and eligibility conditions may have separate terms. Where a specific written agreement applies, read it carefully before participating.
-
-Nivy may update its documents as the network develops. The latest published policy or project-specific written agreement should be checked before relying on a particular operational detail.
-
-## 18. Explore the Nivy framework
-
-The following supporting documents provide deeper detail for readers who want to understand the ecosystem:
-
-- [Nivy International Network — Strategy Overview](README.md)
-- [International Freelancing — 20 Major Career Categories](international-freelancing-priority-career-catalogue.md)
-- [Detailed Career Paths](career-paths/README.md)
-- [Nivy Skill Standards & Practical Assessments](skill-standards/README.md)
-- [Nivy Freelancer Network — Strategic Framework](freelancer-network.md)
+**Nivy International Network**  
+**Learn • Contribute • Collaborate • Grow**
 
 ---
 
-**Document owner:** Nivy International Network  
-**Document purpose:** Public-facing introduction and orientation  
-**Companion document to be created separately:** Nivy Freelancer Member Guide
+*This is an introductory overview, not the detailed Member Guide, employment offer, client contract or guarantee of work or income. Specific programs and paid collaborations will have their own terms. Detailed onboarding instructions and member procedures will be covered separately in the Nivy Freelancer Member Guide.*
+
+**Explore more:** [20 Career Categories](international-freelancing-priority-career-catalogue.md) · [Career Paths](career-paths/README.md) · [Skill Standards](skill-standards/README.md)
