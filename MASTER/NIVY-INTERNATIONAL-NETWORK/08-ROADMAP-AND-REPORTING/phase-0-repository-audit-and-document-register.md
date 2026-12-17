@@ -72,7 +72,7 @@ The following ownership is a **proposed role assignment**, not a claim that an i
 - Freelancer-facing ecosystem/product identity used in recent planning: **Nivy Nexus**
 - Shared backend: **Nivy Central Operations**
 
-**Decision required:** Confirm whether “Nivy Nexus” is the public-facing identity for the Freelancer Network experience, a member-facing sub-brand, or a separate platform/product name. Until confirmed, do not mass-rename every NEXUS reference. Use the working naming consistently in new drafts and label legacy documents “brand review pending”.
+**Founder-confirmed working brand architecture (2026-12-18):** Nivy International Network is the parent; Nivy Freelancer Network is the freelancer community; Nivy Nexus is its member-facing ecosystem / experience (sub-brand); Nivy Agency Network is the agency community; Nivy Central Operations is the shared backend. Apply this architecture consistently in new and revised materials. Do not treat this decision as approval of logo, domain, visual identity or unreviewed legal/public brand assets. Legacy documents should be updated during their scheduled review, not mass-renamed blindly.
 
 ## 5. Duplication, gaps and required reconciliation
 
