@@ -365,8 +365,8 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 
 ## 13. Phase-wise execution tracker
 
-**Tracker status:** Phase 0 audit executed; brand architecture confirmed; Phase 0 gate awaiting accountable-owner and approval-route confirmation.  
-**Last tracker update:** 2026-12-18 — Phase 0 repository audit recorded.  
+**Tracker status:** Phase 0 audit and role-level governance approval completed; Phase 1 member promise and handbook architecture drafted for review.  
+**Last tracker update:** 2026-12-18 — Founder approved role ownership / approval matrix; Phase 0 closed and Phase 1 draft created.  
 **How to use:** Update this tracker in the same file whenever work starts, is reviewed, blocked or completed. Do not mark a task complete until its completion evidence is linked or described. Use actual names for owners only after responsibility is accepted.
 
 ### Status definitions
@@ -382,8 +382,8 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 
 | Phase | Outcome / gate | Priority | Status | Owner | Dependency |
 |---|---|---|---|---|---|
-| 0 — Inventory, ownership and decisions | Source-of-truth map completed; founder confirmations still pending | Critical | Blocked | Founder / Project Coordinator (named owners TBD) | None |
-| 1 — Member promise and handbook architecture | Member promise and handbook structure reviewed | Critical | Not Started | TBD | Phase 0 |
+| 0 — Inventory, ownership and decisions | Source-of-truth map and role-level approval framework confirmed | Critical | Done | Founder | None |
+| 1 — Member promise and handbook architecture | Member promise and handbook structure drafted; review pending | Critical | In Review | Membership Operations Lead / Founder review | Phase 0 |
 | 2 — Membership, joining and orientation | Applicant-to-member journey can be tested end-to-end | Critical | Not Started | TBD | Phases 0–1 |
 | 3 — Rules, rights, safety and trust | Rules, reporting, privacy and due-process pack reviewed | Critical | Not Started | TBD | Phases 0–2 |
 | 4 — Participation, learning and career development | Clear participation and development pathways | High | Not Started | TBD | Phases 1–3 |
@@ -400,19 +400,19 @@ Changes to member obligations, privacy, fees, commercial terms, enforcement or e
 | P0-01 | Inventory all existing member, governance, privacy, operations and project documents | Critical | Done | Project Coordinator (role proposed) | None | [Phase 0 Repository Audit & Document Register](phase-0-repository-audit-and-document-register.md); 91 tracked files inventoried |
 | P0-02 | Review existing documents for duplication, outdated naming and gaps | Critical | Done | Project Coordinator (role proposed) | P0-01 | Audit register sections 4–5: legacy naming, overlap and gap analysis |
 | P0-03 | Confirm Nivy Nexus / Nivy Freelancer Network brand relationship | Critical | Done | Founder | P0-02 | Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network on 2026-12-18; recorded in Decision Log and Phase 0 audit register |
-| P0-04 | Assign owner, reviewer and approval route to each required document | High | In Review | Founder (reviewer); functional role-holders TBD | P0-02 | [Phase 0 Role Ownership & Approval Matrix](phase-0-role-ownership-and-approval-matrix.md) created with functional scopes, approval matrix and acceptance checklist; founder confirmation / actual role-holder acceptance pending |
+| P0-04 | Assign owner, reviewer and approval route to each required document | High | Done | Founder | P0-02 | Founder approved the functional role definitions and approval matrix on 2026-12-18; actual role-holders will be named only after they accept responsibility |
 | P0-05 | Classify documents by status: Existing—Review, Draft—Create, Pending Decision, Legal Review, Approved or Implemented | High | Done | Project Coordinator (role proposed) | P0-01 | Audit register sections 3 and 6 include source status and status vocabulary |
 | P0-06 | Move unresolved policy questions into the Decision Log | Critical | Done | Project Coordinator (role proposed) | P0-02 | [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) updated with brand, ownership, approval and platform/data decisions |
-| P0-GATE | Confirm one authoritative source per policy and ownership for every priority document | Critical | Blocked | Founder | P0-01 to P0-06 | Source-of-truth map exists and brand architecture is confirmed; gate awaits accountable role-owner/reviewer acceptance and approval-authority confirmation |
+| P0-GATE | Confirm one authoritative source per policy and ownership for every priority document | Critical | Done | Founder | P0-01 to P0-06 | Founder approved the role-level ownership and approval matrix on 2026-12-18; Phase 0 closed. Individual staffing remains an operational follow-up |
 
 #### Phase 1 — Member promise and handbook architecture
 
 | ID | Task / deliverable | Priority | Status | Owner | Dependency | Completion evidence |
 |---|---|---|---|---|---|---|
-| P1-01 | Draft the member promise: what Nivy provides, facilitates and expects | Critical | Not Started | TBD | P0-GATE | Reviewed member-promise draft |
-| P1-02 | Define service boundaries and clear non-guarantees | Critical | Not Started | TBD | P1-01 | Approved wording or recorded decision |
-| P1-03 | Create the Member Handbook table of contents and navigation | Critical | Not Started | TBD | P0-GATE | Handbook outline |
-| P1-04 | Map the complete member journey from discovery through exit/rejoining | High | Not Started | TBD | P1-03 | Journey map |
+| P1-01 | Draft the member promise: what Nivy provides, facilitates and expects | Critical | In Review | Membership Operations Lead | P0-GATE | [Nivy Nexus Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md), sections 1–2; founder / functional-lead review pending |
+| P1-02 | Define service boundaries and clear non-guarantees | Critical | In Review | Membership Operations Lead | P1-01 | Draft boundaries and non-guarantees in [Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md), sections 3–4; review pending |
+| P1-03 | Create the Member Handbook table of contents and navigation | Critical | In Review | Membership Operations Lead | P0-GATE | Proposed 20-section handbook structure in [Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md), section 7 |
+| P1-04 | Map the complete member journey from discovery through exit/rejoining | High | In Review | Membership Operations Lead | P1-03 | Draft member journey in [Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md), section 6; exit/pause details to be reconciled in Phase 2 |
 | P1-05 | Create plain-language summaries and links to authoritative policies | High | Not Started | TBD | P1-03 | Cross-linked draft pack |
 | P1-06 | Draft member FAQ and glossary | Medium | Not Started | TBD | P1-01 to P1-05 | FAQ and glossary |
 | P1-GATE | Review the handbook architecture for clarity, completeness and consistency | Critical | Not Started | TBD | P1-01 to P1-06 | Review/approval record |
@@ -506,8 +506,10 @@ Use this table whenever a task is blocked or a material implementation decision 
 
 | Date | Related task ID | Blocker / decision / change | Action required | Owner | Status / resolution |
 |---|---|---|---|---|---|
-| 2026-12-18 | P0-03 | Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network. | Apply confirmed naming in new/revised documents; keep logo/domain/visual identity as separate brand tasks. | Founder / Communications Lead (role proposed) | P0-03 Done; see [audit register](phase-0-repository-audit-and-document-register.md) and [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) |
-| 2026-12-18 | P0-04 | Created a detailed functional role ownership and approval matrix. It is a proposal, not an accepted assignment; no staff names have been invented. | Founder to accept/edit the role definitions and approval matrix; record actual role-holders only after acceptance. | Founder | In Review; see [Role Ownership & Approval Matrix](phase-0-role-ownership-and-approval-matrix.md) |\n| 2026-12-18 | P0-GATE | Repository audit complete and brand architecture confirmed; role-owner acceptance and approval authority remain open. | Founder to approve role-based owners/reviewers and confirm approval route. | Founder | Phase 0 gate remains Blocked; see [audit register](phase-0-repository-audit-and-document-register.md) and [role matrix](phase-0-role-ownership-and-approval-matrix.md) |
+| 2026-12-18 | P0-03 | Founder confirmed Nivy Nexus as the member-facing freelancer ecosystem / experience under Nivy Freelancer Network. | Apply confirmed naming in new/revised documents; keep logo/domain/visual identity as separate brand tasks. | Founder / Communications & Brand Lead | P0-03 Done; see [audit register](phase-0-repository-audit-and-document-register.md) and [Decision Log](../00-FOUNDATION/decisions-and-open-items.md) |
+| 2026-12-18 | P0-04 | Founder approved the functional role ownership and approval matrix. Individual role-holders remain unappointed until people accept responsibility. | Appoint actual role-holders as capacity permits; do not assign operational work without an accepted role-holder. | Founder | Done at role-framework level; see [Role Ownership & Approval Matrix](phase-0-role-ownership-and-approval-matrix.md) |
+| 2026-12-18 | P0-GATE | Phase 0 source-of-truth audit, brand architecture and role-level approval framework are complete. | Apply the approved framework; track individual staffing and platform/data readiness as follow-up work. | Founder | Done; see [audit register](phase-0-repository-audit-and-document-register.md) and [role matrix](phase-0-role-ownership-and-approval-matrix.md) |
+| 2026-12-18 | P1-01 to P1-04 | Drafted the member promise, service boundaries, handbook outline and member journey. | Functional leads and Founder to review the draft before public/member-facing use. | Membership Operations Lead / Founder | In Review; see [Member Promise & Handbook Architecture](../01-STRATEGY/nivy-nexus-member-promise-and-handbook-architecture.md) |
 
 ### Execution update rules
 
