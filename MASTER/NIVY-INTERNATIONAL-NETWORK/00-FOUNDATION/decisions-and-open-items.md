@@ -75,6 +75,30 @@ The separate [International Project Collaboration Terms — Draft](../05-OPPORTU
 18. Test the complete member journey before public promotion.
 19. Complete appropriate legal, privacy, tax, IP, and cross-border reviews.
 
+
+
+## Phase 0 audit additions — 2026-12-18
+
+The repository audit is recorded in [Phase 0 — Repository Audit & Document Register](../08-ROADMAP-AND-REPORTING/phase-0-repository-audit-and-document-register.md).
+
+### Confirmed working architecture from existing strategy records
+- Parent network: **Nivy International Network**.
+- Agency community: **Nivy Agency Network**.
+- Freelancer community: **Nivy Freelancer Network**.
+- Shared backend: **Nivy Central Operations**.
+- **Nivy Nexus** is the current freelancer-facing ecosystem identity used in the member-experience workstream; its exact formal relationship to Nivy Freelancer Network still requires founder confirmation before a mass rename or public launch.
+
+### New / clarified open decisions
+1. **Brand architecture:** Confirm whether Nivy Nexus is the Freelancer Network member experience/sub-brand, a standalone platform/product, or simply a working name. Recommended default: member experience/sub-brand under Nivy Freelancer Network.
+2. **Accountable document owners:** Approve role-based ownership in the Phase 0 register and assign actual people only after they accept the responsibility.
+3. **Approval authority:** Confirm who may approve member-facing guidance and who must review governance, privacy, legal, tax, platform and commercial documents.
+4. **Platform/data readiness:** Confirm actual production tools and data controls before collecting live member data; current platform references are not proof of configuration.
+
+### Phase 0 disposition
+- Repository inventory, overlap review, source-of-truth map and status vocabulary: completed and documented.
+- Brand decision and named owner acceptance: pending founder confirmation.
+- Phase 0 gate: **not passed yet**. Do not mark Phase 1 dependency gate complete until the pending confirmations are recorded.
+
 ## Version history
 
 - v0.1 — Initial rough master blueprint consolidated from planning discussions.
