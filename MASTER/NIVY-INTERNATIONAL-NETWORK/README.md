@@ -97,8 +97,8 @@ Members may participate at different levels. No daily posting quota or forced ac
 | Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Ecosystem blueprint, Agency, Freelancer and career framework |
 | Platforms and systems | [02-PLATFORM-AND-SYSTEMS](02-PLATFORM-AND-SYSTEMS/README.md) | Platform, CRM and technical architecture |
 | Membership | [03-MEMBERSHIP-AND-ONBOARDING](03-MEMBERSHIP-AND-ONBOARDING/README.md) | Eligibility, applications, SOP and member guide |
-| Community operations | [04-COMMUNITY-OPERATIONS](04-COMMUNITY-OPERATIONS/README.md) | Engagement, contribution and recognition |
-| Opportunities | [05-OPPORTUNITIES-AND-COLLABORATION](05-OPPORTUNITIES-AND-COLLABORATION/README.md) | Intake, matching and project governance |
+| Community operations | [04-COMMUNITY-OPERATIONS](04-COMMUNITY-OPERATIONS/README.md) | Engagement, contribution, programs and recognition |
+| Opportunities | [05-OPPORTUNITIES-AND-COLLABORATION](05-OPPORTUNITIES-AND-COLLABORATION/README.md) | Opportunity Desk, project collaboration and commercial terms |
 | Communications | [06-COMMUNICATIONS](06-COMMUNICATIONS/README.md) | Outreach and member communications |
 | Templates | [07-TEMPLATES-AND-TRACKERS](07-TEMPLATES-AND-TRACKERS/README.md) | Reusable operational assets |
 | Roadmap | [08-ROADMAP-AND-REPORTING](08-ROADMAP-AND-REPORTING/README.md) | Launch planning and KPIs |
@@ -106,14 +106,13 @@ Members may participate at different levels. No daily posting quota or forced ac
 
 ## Core strategy documents
 
-- [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — integrated mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
+- [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
 - [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, portfolio and readiness requirements, and guided project teams.
 - [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition, initiatives, and pilot engagement.
-- [Programs & Initiatives Operating Framework](04-COMMUNITY-OPERATIONS/programs-and-initiatives-operating-framework.md) — how Nivy programs are proposed, approved, prepared, delivered, reviewed, and improved.
+- [Programs & Initiatives Operating Framework](04-COMMUNITY-OPERATIONS/programs-and-initiatives-operating-framework.md) — proposal, approval, preparation, delivery, review, and improvement of learning, mentorship, events, research, innovation, chapters, and other programs.
 - [Nivy Central Opportunity and Project Desk](05-OPPORTUNITIES-AND-COLLABORATION/opportunity-and-project-desk.md) — intake, qualification, matching, project governance, and commercial safeguards.
-- [International Project Collaboration Program](05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-program.md) — generalized marketplace and direct-client support, proposal/bidding guidance, team formation, execution models, and project-specific terms.
-
-Career growth and community contribution are connected but distinct systems: professional capability supports career progress; community contribution builds knowledge, trust, collaboration, and leadership.
+- [International Project Collaboration Program](05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-program.md) — marketplace and direct-client support, proposal/bidding guidance, team formation, execution models, and project-specific terms.
+- [International Project Collaboration Terms — Draft](05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-terms-draft.md) — draft project-level terms based on the initial proposal; not a signed or universal agreement.
 
 ## Governance and change control
 
@@ -127,7 +126,7 @@ Career growth and community contribution are connected but distinct systems: pro
 
 ## Explicitly deferred
 
-Community-funded revenue circulation, central pool allocation, and payment/incentive formulas for teaching, mentorship, leadership, management, and other contribution roles are intentionally deferred to a later workstream. This does not change any already agreed project-specific commercial arrangement.
+Community-funded revenue circulation, central pool allocation, and payment/incentive formulas for teaching, mentorship, leadership, management, and other contribution roles are intentionally deferred to a later workstream. This does not change any separately agreed project-specific commercial arrangement.
 
 ## Implementation status
 
