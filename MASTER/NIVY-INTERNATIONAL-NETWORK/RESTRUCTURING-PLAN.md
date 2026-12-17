@@ -2,7 +2,7 @@
 
 **Repository:** nivynexus/Rough  
 **Branch:** main  
-**Status:** Approved restructuring plan; migration in progress  
+**Status:** Implemented — folder migration and navigation verification completed  
 **Principle:** Preserve source content, reorganize by purpose, repair navigation, and archive rather than discard useful history.
 
 ## Target structure
@@ -68,14 +68,17 @@ Rough/
 - Keep one authoritative document per topic; link to it instead of copying the same policy into multiple places.
 - Do not treat a discussion proposal as adopted policy until the Decision Log records approval.
 
-## Safe migration sequence
+## Migration completion record
 
-1. Inventory source files and preserve their contents.
-2. Create destination folders using README index files.
-3. Copy content to destination paths and verify each new file.
-4. Update root and master navigation and all internal relative links.
-5. Verify the final directory tree and cross-links.
-6. Remove old paths only after successful destination verification; preserve superseded material in 99-ARCHIVE when historically useful.
+- [x] Inventory existing source files and preserve their contents.
+- [x] Create destination folders with README navigation indexes.
+- [x] Copy all active documents to their new paths.
+- [x] Compare migrated file contents against the original files before removing old paths.
+- [x] Update the repository root README and master project index.
+- [x] Verify the target directory tree and README navigation links.
+- [x] Remove old paths only after destination verification.
+
+No content was intentionally discarded. The original paths were removed after byte-for-byte text comparison against the new copies. The archive folder is ready for future superseded drafts; no current document needed to be archived during this migration.
 
 ## Known cleanup items
 
