@@ -483,3 +483,351 @@ Pilot measures: completed profiles and development plans; pathway-wise participa
 ---
 
 **Version note:** This is a proposed Nivy framework for review and piloting. Rate bands and project quote examples are planning estimates, not guarantees or approved fee schedules. Update the Decision Log when the founder/core team formally approves any element.
+
+
+## 17. Mandatory freelance business-development skills
+
+Technical ability alone does not create a sustainable freelance business. Every member, regardless of career family, should develop baseline commercial capability. The required depth differs by pathway: a specialist may focus on positioning, conversations, proposals and referrals, while a BD professional must master the full acquisition pipeline.
+
+### Universal must-have skills
+
+1. **Niche and positioning:** identify the buyer, industry, problem, service and outcome. Avoid presenting as "I can do everything."
+2. **Offer design:** turn a skill into a clear service with deliverables, scope, timeline, assumptions and a sensible starting package.
+3. **Portfolio and proof:** demonstrate relevant work, process, outcomes, testimonials and credibility honestly.
+4. **Prospecting:** identify businesses with a plausible need; research before contacting them.
+5. **Professional communication:** write concise, tailored messages and communicate confidently on calls.
+6. **Discovery and qualification:** understand the problem, urgency, budget, decision-maker, current solution and success criteria.
+7. **Proposal and pricing:** define solution, scope, milestones, price, exclusions and next step.
+8. **Negotiation and closing:** handle questions, objections, risks and agreement without pressure or false promises.
+9. **Client onboarding:** confirm contract, payment, access, kickoff, responsibilities and communication cadence.
+10. **Delivery and retention:** meet commitments, report progress, manage changes, request feedback and identify appropriate follow-on work.
+11. **Business administration:** track leads, proposals, contracts, invoices, expenses, cash flow and taxes with suitable professional advice.
+12. **Reputation and referrals:** request permission-based testimonials, reviews, introductions and case-study approvals.
+
+### Specialist versus BD expectations
+
+- **Every freelancer:** can explain their offer, show relevant proof, respond to an inquiry, qualify fit, estimate work, send/understand a proposal, protect scope and manage a client professionally.
+- **BD / acquisition specialist:** can research ICPs, build qualified lists, run multi-channel outreach, manage CRM/pipeline, conduct discovery, qualify opportunities, coordinate proposals, negotiate and report conversion.
+- **Practice lead / agency partner:** can forecast pipeline, design acquisition systems, manage account relationships, coordinate delivery capacity, build partnerships and improve retention.
+
+## 18. Client acquisition channels and platforms
+
+Use a portfolio of channels rather than depending on one marketplace. Platform availability, eligibility, fees, ranking systems and terms can change; members must re-check official rules before using a platform. Do not automate, scrape, spam, misrepresent identity, buy reviews, or move a protected marketplace transaction off-platform in violation of its rules.
+
+### A. Freelance marketplaces — capture existing buying intent
+
+| Platform / channel | Best use | Member operating method |
+|---|---|---|
+| Upwork | Project briefs across technology, marketing, creative, admin and business services | Complete a focused profile, select genuinely relevant jobs, study the brief, send tailored proposals, attach matching portfolio proof and use platform contracts/payment protections. |
+| Fiverr | Productized, clearly scoped services | Build focused Gigs with clear packages, requirements, FAQs, samples and delivery limits; respond professionally and protect scope. |
+| Contra | Portfolio-led independent work, opportunities, proposals and client payments | Build a strong profile and portfolio, list services, request recommendations and share the profile with relevant prospects. |
+| Freelancer.com | Competitive project bids and contests where suitable | Bid selectively; assess client/project credibility, fees, competition and scope before investing time. |
+| PeoplePerHour | Service offers and project proposals in supported markets | Use a specialized offer and tailored proposals; review eligibility and payment terms. |
+| Toptal / vetted talent networks | Experienced specialists who can pass screening | Apply only when experience and assessment readiness fit; do not present as a beginner route. |
+| Industry-specific job boards / talent networks | Specialized remote contract work | Choose boards relevant to design, writing, development, marketing, research or operations; verify employer and contract legitimacy. |
+
+Platform choice should be pathway-specific. For example, a web developer may prioritize Upwork, Contra and direct agency partnerships; a productized designer may test Fiverr and Contra; an executive VA may prioritize Upwork and direct outreach. Do not create low-quality profiles on every platform just to increase platform count.
+
+### B. Professional networking and social platforms
+
+| Channel | Best use | Practical method |
+|---|---|---|
+| LinkedIn personal profile | Credibility, professional discovery and relationship building | Clear headline, niche-focused About section, featured case studies, relevant skills, recommendations, thoughtful comments and targeted connection building. |
+| LinkedIn Services Page | Present services and receive service inquiries | Add accurate services, description and relevant proof; use the official Service Page features where available. |
+| LinkedIn groups and professional communities | Peer relationships and niche visibility | Answer questions, share useful insights and participate before making a relevant, permitted offer. |
+| X (Twitter) | Public expertise and founder/creator relationships in suitable niches | Publish useful observations, examples and mini case studies; engage with likely buyers without mass unsolicited DMs. |
+| Reddit and specialist forums | Problem discovery and reputation in topic communities | Follow community rules, provide genuinely helpful answers, disclose commercial interest and avoid unsolicited promotion. |
+| Behance / Dribbble | Visual design discovery | Curate work by niche and outcome; include clear service positioning and contact route where permitted. |
+| GitHub | Developer credibility and proof of technical practice | Maintain readable repositories, documentation, demos, contribution history and case-study explanations. |
+| YouTube / Instagram / TikTok | Demonstrate expertise visually or through education | Publish relevant walkthroughs, before/after work, short explainers and client-safe case studies; direct interested buyers to a clear service page. |
+
+### C. Direct outbound acquisition
+
+Direct outreach means approaching a carefully selected business because there is a relevant reason to believe the service may help. It is not bulk messaging.
+
+1. **LinkedIn prospecting:** identify the right company and decision-maker; review business context; send a short personalized connection or message.
+2. **Cold email:** build a targeted, lawful contact list; use relevant personalization; explain the reason for contact and likely value; include required sender identity and opt-out; respect suppression requests.
+3. **Business website research:** identify a specific gap or business need (for example, broken conversion flow, slow website, missing case studies, poor mobile experience) and make a concise, evidence-based approach.
+4. **Agency partnership outreach:** approach agencies whose service mix or capacity creates a logical white-label, specialist or overflow partnership.
+5. **Founder / operator outreach:** engage founders, consultants and small-business owners with a specific relevant offer, not a generic "need a freelancer?" message.
+6. **Warm introductions:** ask existing contacts, former colleagues, mentors and satisfied clients for permission-based introductions.
+7. **Local-to-global positioning:** use local market experience as a strength where relevant, but make the service, communication, availability and proof legible to international buyers.
+
+### D. Inbound acquisition
+
+- Search-optimized personal portfolio or service website.
+- Helpful articles, tutorials, case studies and downloadable resources.
+- Webinars, workshops and expert sessions.
+- Public demos, open-source work and useful templates.
+- Client referrals, testimonials and partner referrals.
+- Consistent specialist content on the platform where target buyers actually spend time.
+
+### E. Partnership and ecosystem acquisition
+
+- White-label delivery partnerships with marketing, web and creative agencies.
+- Specialist subcontracting for agencies with overflow work.
+- Complementary freelancer alliances (e.g. designer + developer, SEO + writer, automation + CRM consultant).
+- Consultants, fractional executives, software implementation partners and niche communities.
+- Referral arrangements with written attribution, disclosure and payment terms.
+
+Nivy Central Operations can help members understand and pursue these channels, facilitate introductions with consent and coordinate suitable partner groups when an actual qualified opportunity exists. It must not promise leads or guaranteed introductions.
+
+## 19. A repeatable client acquisition workflow
+
+Use the following pipeline for each freelancer's own business development and adapt it for Nivy's central Opportunity Desk.
+
+1. **Choose a niche:** select an industry, buyer type and problem the member understands.
+2. **Define ICP (Ideal Customer Profile):** industry, company size/stage, geography, decision-maker, likely need, budget signals and disqualifiers.
+3. **Build a focused offer:** one primary service, a clear outcome, scope, delivery process and proof.
+4. **Find prospects:** use marketplaces, LinkedIn, directories, search, communities, referrals and partner networks lawfully.
+5. **Research and qualify:** check fit, business legitimacy, decision-maker, need, urgency, budget plausibility and ability to pay.
+6. **Prioritize:** rank by fit and evidence; do not contact every discovered company.
+7. **Personalize outreach:** reference a real, relevant observation and propose a useful next step.
+8. **Follow up respectfully:** use a limited, pre-planned sequence; stop when declined or opted out.
+9. **Run discovery:** listen, clarify problem, impact, desired outcome, constraints, stakeholders, timeline and budget.
+10. **Propose:** provide solution, deliverables, schedule, price, assumptions, exclusions, milestones and terms.
+11. **Close safely:** verify contracting party and authority; agree contract and initial payment/milestone before substantive work.
+12. **Onboard and deliver:** kickoff, access controls, communication rhythm, QA and status updates.
+13. **Retain and expand:** review outcomes, ask for feedback, suggest relevant next work only where useful.
+14. **Request proof:** seek a truthful review, testimonial, referral or case-study permission.
+15. **Review pipeline:** identify where leads stall and improve targeting, message, offer, qualification or delivery.
+
+### Discovery call structure
+
+- Context: "Tell me about the business and what prompted you to explore this now."
+- Problem: "What is not working or what outcome are you trying to achieve?"
+- Impact: "How does this affect revenue, time, quality, risk or customer experience?"
+- Current approach: "What have you tried so far?"
+- Desired outcome: "What would success look like and how will you measure it?"
+- Constraints: timeline, budget range, stakeholders, tools, access and dependencies.
+- Decision process: who approves, when and what information is needed?
+- Fit: summarize the need and confirm whether the freelancer can genuinely help.
+- Next step: paid discovery, proposal, scoped pilot, referral elsewhere or polite decline.
+
+Do not pressure a buyer, invent scarcity, guarantee outcomes outside your control, or give professional advice outside your competence.
+
+## 20. Portfolio and credibility system — mandatory readiness gate
+
+A portfolio is not just a gallery. It is evidence that the freelancer can solve a specific buyer problem. A member should not be marked "client-ready" for a service until the required proof has been reviewed.
+
+### Minimum portfolio package
+
+1. **Positioning statement:** who the freelancer helps, what problem they solve and what service they provide.
+2. **Service menu:** 1–3 clear services with scope, deliverables and buyer fit.
+3. **Three strong, relevant samples where practical:** prioritize quality and relevance; a different count may be appropriate for a narrow or regulated specialty.
+4. **Case-study format:** client/context (or clearly labelled simulated brief), challenge, role, approach, tools, deliverables and outcome.
+5. **Visual or working proof:** screenshots, live demos, repository, dashboards, designs, edited clips, writing samples or anonymized documents as appropriate.
+6. **Process explanation:** discovery, delivery stages, QA and handover.
+7. **Clear contact / inquiry route:** professional email or permitted platform messaging.
+8. **Credibility evidence:** truthful work history, relevant qualifications, certifications, references or recommendations where available.
+9. **Updated professional profiles:** consistent positioning and links across chosen platforms.
+10. **Permission and privacy check:** written permission for client names, logos, work samples, data and results; anonymize confidential material.
+
+### What counts when the member has no paying clients?
+
+- Clearly labelled self-initiated sample project.
+- A simulated client brief created for practice.
+- A redesign concept using public information, with no implication that the company hired or endorsed the freelancer.
+- Open-source or community contribution.
+- Volunteer/nonprofit work with permission and accurate description.
+- Academic, internship or previous employment work where sharing is authorized.
+
+Never fabricate clients, reviews, revenue outcomes, campaign results, credentials, team roles or years of experience. Do not publish client data, private dashboards, credentials or confidential materials. If results are not measured, describe the deliverable and method instead of inventing metrics.
+
+### Portfolio review rubric
+
+| Criterion | Review question |
+|---|---|
+| Relevance | Does the sample match the service and target client? |
+| Quality | Is the work technically and professionally sound? |
+| Clarity | Can a buyer understand the problem, role and deliverable quickly? |
+| Process | Is the approach repeatable and explained? |
+| Outcome | Are real results supported, or are limitations honestly stated? |
+| Ownership | Is the member's contribution clear? |
+| Trust | Are claims accurate and permissions/privacy respected? |
+| Presentation | Are samples organized, readable and current? |
+
+## 21. Professional profile and sales assets
+
+Every member should prepare and maintain the following assets before active acquisition:
+
+- One-line positioning statement and a clear professional headline.
+- Professional profile photo or appropriate brand identity.
+- Focused About / bio describing buyer, problem, service, evidence and working style.
+- Skills and tools listed honestly and relevantly.
+- Portfolio link with selected case studies.
+- Service packages / capability sheet or one-page PDF.
+- Short introduction / elevator pitch (15–30 seconds).
+- Proposal template customized for each brief, never sent as generic spam.
+- Discovery-call question guide.
+- Pricing calculator and scope / change-request template.
+- Professional email signature and scheduling method.
+- Contract, invoice and payment workflow appropriate to jurisdiction and platform.
+- Testimonial / review request template.
+- CRM or lead tracker.
+
+## 22. Outreach messaging and proposal standards
+
+### Personalized outreach structure
+
+1. Relevant observation about the prospect's business.
+2. Why that observation may matter to their goal.
+3. A specific way the freelancer could help.
+4. One relevant proof point or sample.
+5. A low-friction next step.
+6. Accurate sender identity and required opt-out route where applicable.
+
+Keep the first message concise. Avoid generic praise, exaggerated claims, attachments the recipient did not ask for, deceptive subject lines, false familiarity and repeated follow-ups after a decline.
+
+### Proposal structure
+
+- Client's stated goal and current problem.
+- Freelancer's understanding and assumptions.
+- Proposed approach and why it fits.
+- Deliverables and explicit exclusions.
+- Timeline, milestones and client dependencies.
+- Price, payment schedule and validity period.
+- Revision, acceptance and change-request terms.
+- Relevant portfolio links / evidence.
+- Risks, access/security and communication plan.
+- Clear next step and contract process.
+
+### Follow-up discipline
+
+A practical sequence may include an initial message and a small number of spaced, useful follow-ups. The exact cadence depends on channel, relationship, applicable law and platform rules. Stop promptly on an opt-out, rejection or request not to be contacted. Do not use fake reply chains or misleading automation.
+
+## 23. CRM and pipeline management
+
+Every member who actively seeks clients should maintain a simple CRM. Nivy may provide a shared template or approved CRM process, but personal client records must be access-controlled and must not be placed in public community spaces.
+
+Minimum fields:
+- Company / prospect name and official website.
+- Contact person and role, with lawful source and contact basis.
+- Industry, geography and ICP fit.
+- Problem / service hypothesis and research note.
+- Acquisition source and first-contact date.
+- Last interaction, next action and due date.
+- Stage: researched → qualified → contacted → replied → discovery → proposal → negotiation → won / lost / nurture.
+- Estimated value and confidence (not booked revenue).
+- Proposal and contract status.
+- Reason lost / disqualified.
+- Opt-out / do-not-contact status.
+- Data retention / deletion review date.
+
+Review weekly: new qualified prospects, replies, discovery meetings, proposals, wins, losses, pipeline value, average sales cycle, source quality and delivery capacity. Do not optimize for raw message volume.
+
+## 24. Freelance business readiness checklist
+
+A member is "market-ready" only when the minimum requirements for their chosen service are met. A member may still be learning or contributing in the community without passing this gate.
+
+### A. Service readiness
+- [ ] One primary niche/service selected.
+- [ ] Required technical competency demonstrated through a practical task.
+- [ ] Scope, deliverables, quality criteria and limitations understood.
+- [ ] Tools, security and communication requirements understood.
+- [ ] Delivery time can be estimated realistically.
+
+### B. Proof and positioning
+- [ ] Clear headline and positioning statement.
+- [ ] Professional profile completed on at least one chosen acquisition channel.
+- [ ] Relevant portfolio with credible samples.
+- [ ] Case-study descriptions accurately distinguish real, simulated and volunteer work.
+- [ ] Client permissions and confidentiality reviewed.
+- [ ] Service menu and starting pricing prepared.
+
+### C. Client acquisition
+- [ ] Target client profile and decision-maker defined.
+- [ ] At least two relevant acquisition channels selected.
+- [ ] Prospect research and qualification method understood.
+- [ ] Personalized outreach message prepared.
+- [ ] Tailored proposal and discovery-call practice completed.
+- [ ] Follow-up, objection handling and CRM process understood.
+
+### D. Commercial and delivery operations
+- [ ] Scope, exclusions, revisions and change control documented.
+- [ ] Contract / platform terms and payment milestones understood.
+- [ ] Invoice, payment receipt and expense tracking process available.
+- [ ] Onboarding, status updates, QA and handover process ready.
+- [ ] Data protection, IP, tax and cross-border responsibilities reviewed.
+- [ ] Capacity and availability stated honestly.
+
+## 25. Acquisition activity and performance metrics
+
+Do not set universal activity quotas for all members; a high-value specialist sale and a high-volume lead-generation role have different cycles. Use a weekly review and establish baselines.
+
+Core funnel metrics:
+- Prospects researched and ICP-qualified.
+- Personalized contacts sent by channel.
+- Positive replies and meaningful conversations.
+- Discovery calls booked and attended.
+- Qualified opportunities.
+- Proposals sent.
+- Proposal-to-win conversion.
+- New clients and collected revenue.
+- Average project value and gross margin where measurable.
+- Repeat clients, referrals and retention.
+- Delivery quality, on-time completion and client satisfaction.
+
+Use conversion rates to diagnose the funnel:
+- Low positive replies may indicate weak targeting, offer or message.
+- Replies but few discovery calls may indicate unclear next step or low buyer intent.
+- Discovery calls but few proposals may indicate poor qualification or weak fit.
+- Proposals but few wins may indicate scope, proof, pricing, trust or decision-process issues.
+- Wins but weak retention may indicate delivery, communication or expectation-setting problems.
+
+Do not promise members a target number of leads, clients or earnings. Any pilot targets should be set from observed baseline data and reviewed by pathway.
+
+## 26. Client safety, platform rules and outreach compliance
+
+- Follow each marketplace's current terms, fee schedule, identity checks, communication and payment rules. On protected marketplaces, keep communication and payment on-platform where required.
+- Verify the client, business domain, project authority, scope and payment arrangements before starting.
+- Do not pay a client to receive work, buy fake reviews, accept suspicious overpayments, cash checks for strangers, share one-time passwords, or install untrusted remote-access software.
+- Avoid unpaid custom work that could be used commercially; use a short simulated test or paid discovery instead.
+- For email and direct outreach, identify the sender truthfully, use accurate subject lines, respect opt-outs and suppression lists, and check applicable rules in the sender's and recipient's jurisdictions. Data protection and electronic-marketing rules differ by country; seek appropriate legal advice for scale.
+- Do not scrape restricted personal data, harvest emails in violation of platform/site terms, or use bots to mass-message prospects.
+- Store only necessary prospect data, restrict access, and honor deletion/objection requests as required.
+
+## 27. Nivy support model for client acquisition
+
+Nivy can develop a shared support layer, subject to actual staff and budget capacity:
+
+1. **Career and niche guidance:** help members select a focused service and target buyer.
+2. **Portfolio clinic:** peer and mentor review using the same rubric.
+3. **Profile clinic:** review LinkedIn, marketplace and portfolio positioning.
+4. **BD learning sessions:** prospect research, outreach, discovery, proposals, negotiation and CRM.
+5. **Shared templates:** proposal, discovery questions, scope, pricing, follow-up, case-study and CRM templates.
+6. **Practice sessions:** mock client calls, role plays and proposal reviews.
+7. **Partner directory:** searchable, consent-based member skills and availability.
+8. **Opportunity Desk:** qualify genuine opportunities and match suitable members when possible.
+9. **Team formation:** coordinate multi-skill delivery where scope and capacity justify it.
+10. **Performance reviews:** assess evidence, conversion, client feedback and delivery quality.
+
+Nivy must distinguish member-led client acquisition from opportunities sourced by Nivy. Define lead ownership, account ownership, non-circumvention expectations, revenue share, client communication and data access in writing before a commercial collaboration.
+
+## 28. Suggested staged launch for this system
+
+| Stage | Member outcome | Nivy activity |
+|---|---|---|
+| 1. Skill foundation | Demonstrates chosen service skill | Pathway training and practical assessment |
+| 2. Proof foundation | Builds portfolio and case studies | Portfolio clinic and permission review |
+| 3. Market identity | Has clear niche, profile and offer | Profile, positioning and service-package clinic |
+| 4. Acquisition foundation | Can research and approach prospects | Channel training, outreach practice and CRM setup |
+| 5. Sales readiness | Can run discovery and submit proposals | Mock calls, proposal review and pricing practice |
+| 6. Delivery readiness | Can contract, onboard and deliver | Scope, QA, payment and client communication training |
+| 7. Market execution | Runs their own acquisition or receives a suitable match | Weekly pipeline review and consent-based opportunity matching |
+| 8. Growth | Builds repeat clients, referrals and specialization | Advanced pricing, retention, partnerships and mentoring |
+
+The sequence is a readiness pathway, not a guaranteed timeline. Some experienced professionals may demonstrate evidence and enter at a later stage after assessment.
+
+## 29. External platform guidance and reference links
+
+Official platform guidance reviewed for this draft:
+- [Upwork — Build a complete freelancer profile](https://support.upwork.com/hc/en-us/articles/34924882793107-Build-a-100-complete-profile)
+- [Upwork — Getting started as a freelancer](https://support.upwork.com/hc/en-us/articles/211067578-How-to-get-started-as-a-freelancer-on-Upwork)
+- [Upwork — Portfolio guide](https://www.upwork.com/resources/portfolio-guide)
+- [LinkedIn — Services Pages FAQs](https://www.linkedin.com/help/linkedin/answer/a569534)
+- [Fiverr — Using your Fiverr Portfolio](https://help.fiverr.com/hc/en-us/articles/4413134063633-Using-your-Fiverr-Portfolio)
+- [Fiverr — Gig best practices](https://help.fiverr.com/hc/en-us/articles/360010452317-Gigs-best-practices)
+- [Contra — Get discovered as a freelancer](https://contra.com/features/get-discovered)
+
+Platform features, rules, fees and access vary by location and can change. Re-check the official platform source before training members or publishing operational instructions.
