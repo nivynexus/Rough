@@ -42,6 +42,8 @@ This blueprint is a consolidated working draft, not blanket approval of every pr
 
 These topics are intentionally postponed and must not be treated as approved operating rules.
 
+The separate [International Project Collaboration Terms — Draft](../05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-terms-draft.md) records proposed project-specific terms (including the initially discussed 80:20 and 30:70 execution splits). Those figures and clauses are not universal Nivy policy, are not approved for automatic use, and require project-specific written agreement plus marketplace, legal, and tax review.
+
 ## Open items before public launch
 
 ### Brand and member experience
@@ -77,3 +79,4 @@ These topics are intentionally postponed and must not be treated as approved ope
 
 - v0.1 — Initial rough master blueprint consolidated from planning discussions.
 - v0.2 — Added integrated ecosystem architecture and separated agreed directions, proposed program architecture, deferred items, and launch decisions.
+- v0.3 — Indexed the programs and international project collaboration documents; added a separate project-terms draft while keeping community-funded revenue circulation and contribution payout formulas deferred.
