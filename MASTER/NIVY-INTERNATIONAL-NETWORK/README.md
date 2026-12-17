@@ -1,55 +1,68 @@
 # Nivy International Network
 
 **Working title:** Nivy International Network  
-**Status:** Rough master blueprint — approved core model; implementation details pending  
+**Status:** Rough master blueprint — agreed core direction; implementation and policy approvals pending  
 **Owner/operator:** Nivy
 
 ## Executive summary
 
-Nivy International Network is a centrally managed international business networking and collaboration ecosystem with two distinct communities:
+Nivy International Network is a structured international professional growth, networking, learning, contribution, and collaboration ecosystem. It is broader than a freelancer marketplace, a business-development group, or a conventional networking community.
 
-1. **Nivy Agency Network** — agency owners, firms and business service providers.
-2. **Nivy Freelancer Network** — independent freelancers and specialist professionals.
+It supports professional development, knowledge exchange, networking, mentorship, practical experience, project collaboration, business growth, innovation, and leadership.
 
-The two communities have separate identities, membership criteria, discussions and engagement activities. They share a central operating backbone for administration, CRM, opportunity intake, partner matching, project coordination and selected joint events.
+The ecosystem has two distinct professional communities:
+1. **Nivy Agency Network** — agency owners, firms, and business service providers.
+2. **Nivy Freelancer Network** — independent freelancers, consultants, and specialist professionals.
+
+They share Nivy Central Operations for administration, CRM, community governance, learning coordination, opportunity intake, partner matching, project coordination, and reporting.
 
 ## Mission and objectives
 
-Help international agencies and independent professionals build meaningful relationships, exchange practical knowledge, solve business and delivery challenges, and discover mutually agreed collaboration opportunities.
+Help individuals and organizations develop capabilities, exchange practical knowledge, build meaningful relationships, collaborate on initiatives and projects, and pursue suitable professional and business opportunities.
 
 Core objectives:
-- Build a trusted international network of agencies and freelancers.
-- Prioritize useful professional relationships over vanity member counts.
-- Facilitate knowledge sharing, learning and problem-solving.
+- Build a trusted international professional network.
+- Prioritize quality, contribution, and meaningful relationships over vanity member counts.
+- Support career and business development across multiple professional pathways.
+- Facilitate learning, mentoring, knowledge exchange, and practical experience.
 - Qualify genuine project and partnership opportunities.
-- Match opportunities with suitable, consenting delivery partners.
-- Build long-term relationships and a reliable partner ecosystem around Nivy.
+- Match opportunities with suitable, consenting collaborators.
+- Develop future experts, mentors, program owners, and community leaders.
+
+## Seven ecosystem pillars
+
+**Learn • Connect • Contribute • Create • Collaborate • Grow • Lead**
+
+These pillars organize Nivy's programs and member journey. They do not create seven separate membership tiers. See the [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) for the integrated architecture.
 
 ## Brand and operating architecture
 
-```text
+```
 NIVY INTERNATIONAL NETWORK
 ├── Nivy Agency Network
 ├── Nivy Freelancer Network
 └── Nivy Central Operations
-    ├── Administration and moderation
+    ├── Administration, membership and governance
+    ├── Community, learning and events
     ├── CRM and relationship management
+    ├── Career, talent and mentorship support
     ├── Opportunity and project intake
-    ├── Partner verification and matching
-    ├── Project coordination and quality
-    └── Reporting and continuous improvement
+    ├── Partner matching and project coordination
+    └── Quality, reporting and continuous improvement
 ```
 
 ## Shared principles
 
 1. Value before promotion.
-2. Trust, transparency and professional conduct.
+2. Trust, transparency, and professional conduct.
 3. Voluntary participation and consent-based introductions.
-4. Privacy by default.
-5. Clear project ownership, roles, scope, pricing and payment terms.
-6. No spam, misleading profiles, fake opportunities or unauthorized solicitation.
+4. Privacy by default and data minimization.
+5. Clear project ownership, roles, scope, pricing, and payment terms.
+6. No spam, misleading profiles, fake opportunities, or unauthorized solicitation.
 7. Nivy coordinates opportunities only where its role is understood and accepted.
-8. Members remain free to maintain their own professional relationships and clients.
+8. Members retain their independent professional relationships unless they agree otherwise.
+9. Career progression and recognition are evidence-based, not automatic.
+10. No guaranteed jobs, clients, projects, income, or commercial outcomes.
 
 ## Initial operating decisions
 
@@ -68,18 +81,20 @@ NIVY INTERNATIONAL NETWORK
 | Opportunity intake | Nivy Central Opportunity Desk | Agreed |
 | Launch approach | Small pilot, then scale | Agreed |
 
-The Decision Log is authoritative if any summary here conflicts with a later approved decision.
+The Decision Log is authoritative if any summary here conflicts with a later approved decision. Skool, Telegram, and HumHub remain alternatives/evaluation items, not approved replacements.
 
 ## Member journey
 
-Discover Nivy → review community purpose → submit application → verification → community access → profile completion → introductions and engagement → events and discussions → optional opportunity submission → consent-based matching → feedback and retention.
+Discover → Apply → Review → Join → Build profile → Orient → Engage → Learn and contribute → Develop capabilities → Collaborate → Review progress → Specialize or lead.
+
+Members may participate at different levels. No daily posting quota or forced activity should be imposed.
 
 ## Navigation
 
 | Area | Folder | Purpose |
 |---|---|---|
 | Foundation | [00-FOUNDATION](00-FOUNDATION/README.md) | Vision, governance, privacy and decisions |
-| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Agency, Freelancer and career framework |
+| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Ecosystem blueprint, Agency, Freelancer and career framework |
 | Platforms and systems | [02-PLATFORM-AND-SYSTEMS](02-PLATFORM-AND-SYSTEMS/README.md) | Platform, CRM and technical architecture |
 | Membership | [03-MEMBERSHIP-AND-ONBOARDING](03-MEMBERSHIP-AND-ONBOARDING/README.md) | Eligibility, applications, SOP and member guide |
 | Community operations | [04-COMMUNITY-OPERATIONS](04-COMMUNITY-OPERATIONS/README.md) | Engagement, contribution and recognition |
@@ -89,23 +104,29 @@ Discover Nivy → review community purpose → submit application → verificati
 | Roadmap | [08-ROADMAP-AND-REPORTING](08-ROADMAP-AND-REPORTING/README.md) | Launch planning and KPIs |
 | Archive | [99-ARCHIVE](99-ARCHIVE/README.md) | Superseded historical drafts |
 
-## Strategy and growth framework
+## Core strategy documents
 
-- [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, and guided project teams.
-- [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition and initiatives.
+- [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — integrated mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
+- [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — career families, international freelance USD planning rates, pricing models, competency levels, learning journey, BD pathway, portfolio and readiness requirements, and guided project teams.
+- [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition, initiatives, and pilot engagement.
+- [Nivy Central Opportunity and Project Desk](05-OPPORTUNITIES-AND-COLLABORATION/opportunity-and-project-desk.md) — intake, qualification, matching, project governance, and commercial safeguards.
 
-These are connected systems: career growth develops professional capability and earning readiness; community contribution develops knowledge, trust, collaboration and leadership. The community playbook remains the detailed operating guide for engagement.
+Career growth and community contribution are connected but distinct systems: professional capability supports career progress; community contribution builds knowledge, trust, collaboration, and leadership.
 
-## Governance starting point
+## Governance and change control
 
-- [Community Constitution & Governance SOP](00-FOUNDATION/community-constitution-and-governance-sop.md) — network-wide draft covering member rights, leadership authority, decision-making, moderation, appeals, privacy and commercial fairness.
-- [Foundation index](00-FOUNDATION/README.md)
-- [Restructuring plan and migration map](RESTRUCTURING-PLAN.md)
+- [Community Constitution & Governance SOP](00-FOUNDATION/community-constitution-and-governance-sop.md) — network-wide working draft.
+- [Governance, Privacy, and Commercial Rules](00-FOUNDATION/governance-privacy-and-commercial-rules.md).
+- [Decision Log and Open Items](00-FOUNDATION/decisions-and-open-items.md).
 - Keep Agency and Freelancer communities distinct, with shared central operations.
-- Treat draft targets, contribution points, rate bands and recognition levels as proposals until approved.
+- Treat proposed programs, targets, points, recognition levels, and rate bands as drafts until approved.
 - Do not store live member personal data or confidential client information in this repository.
-- Validate platform configuration, legal terms, privacy notices, commercial agreements and integrations before launch.
+- Validate platform configuration, legal terms, privacy notices, commercial agreements, and integrations before launch.
+
+## Explicitly deferred
+
+Community-funded revenue circulation, central pool allocation, and payment/incentive formulas for teaching, mentorship, leadership, management, and other contribution roles are intentionally deferred to a later workstream. This does not change any already agreed project-specific commercial arrangement.
 
 ## Implementation status
 
-This repository is a planning baseline, not evidence that the platform, pricing, legal terms, integrations or operating processes are already configured. Validate through a controlled pilot before public launch.
+This repository is a planning baseline, not evidence that the platform, legal terms, integrations, or operating processes are configured. Pilot and validate before public launch.
