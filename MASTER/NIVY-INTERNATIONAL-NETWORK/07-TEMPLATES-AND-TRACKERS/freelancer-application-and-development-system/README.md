@@ -88,11 +88,11 @@ Suggested review roles: application reviewer, technical assessor, community/onbo
 
 ## 7. Related source documents
 
-- [20 Major Freelancing Career Categories](../../../01-STRATEGY/international-freelancing-priority-career-catalogue.md)
-- [Career Paths](../../../01-STRATEGY/career-paths/README.md)
-- [Skill Standards & Practical Assessments](../../../01-STRATEGY/skill-standards/README.md)
-- [BDE Development & Business Generation Framework](../../../01-STRATEGY/nivy-bde-development-and-business-generation-framework.md)
-- [General membership application specification](../../../03-MEMBERSHIP-AND-ONBOARDING/membership-sop/02-google-form-application-specification.md)
+- [20 Major Freelancing Career Categories](../../01-STRATEGY/international-freelancing-priority-career-catalogue.md)
+- [Career Paths](../../01-STRATEGY/career-paths/README.md)
+- [Skill Standards & Practical Assessments](../../01-STRATEGY/skill-standards/README.md)
+- [BDE Development & Business Generation Framework](../../01-STRATEGY/nivy-bde-development-and-business-generation-framework.md)
+- [General membership application specification](../../03-MEMBERSHIP-AND-ONBOARDING/membership-sop/02-google-form-application-specification.md)
 - [Templates and Trackers index](../README.md)
 
 ## 8. Approval note
