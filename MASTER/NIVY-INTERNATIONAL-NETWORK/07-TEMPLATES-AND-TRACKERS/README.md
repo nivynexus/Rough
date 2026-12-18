@@ -2,7 +2,17 @@
 
 Home for reusable operational templates and tracker specifications. These are working drafts unless a document explicitly states otherwise.
 
-## Templates
+## Freelancer application and development system
+
+- [Freelancer Application & Development System](freelancer-application-and-development-system/README.md) — staged applicant journey, form routing and operating rules.
+  - [Stage 1 — Freelancer Project Application](freelancer-application-and-development-system/01-project-application-form.md)
+  - [Stage 2 — Community Interest & Onboarding](freelancer-application-and-development-system/02-community-interest-and-onboarding-form.md)
+  - [Stage 3 — Skill Development Assessment](freelancer-application-and-development-system/03-skill-development-assessment-form.md)
+  - [Stage 4 — Training Interest & Enrollment](freelancer-application-and-development-system/04-training-interest-and-enrollment-form.md)
+  - [Stage 5 — Project-Specific Assessment](freelancer-application-and-development-system/05-project-specific-assessment-form.md)
+  - [Applicant Tracking Register](freelancer-application-and-development-system/06-applicant-tracking-register.md)
+
+## Other templates
 
 1. [Membership Review Checklist](membership-review-checklist.md) — consistent, fair application screening.
 2. [Member Profile and Verification Register Schema](member-profile-and-verification-register-schema.md) — proposed field definitions and access model.
