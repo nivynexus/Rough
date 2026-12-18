@@ -97,6 +97,6 @@ Received → Under Review → More Information Required → Permission Pending �
 
 ## Related documents
 
-- [BDE Development & Business Generation Framework](../../../01-STRATEGY/nivy-bde-development-and-business-generation-framework.md)
-- [International Project Collaboration Program](../../../05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-program.md)
+- [BDE Development & Business Generation Framework](../../01-STRATEGY/nivy-bde-development-and-business-generation-framework.md)
+- [International Project Collaboration Program](../../05-OPPORTUNITIES-AND-COLLABORATION/international-project-collaboration-program.md)
 - [Project Delivery Tracker](../project-delivery-tracker-template.md)
