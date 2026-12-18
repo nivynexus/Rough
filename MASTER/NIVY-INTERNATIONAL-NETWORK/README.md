@@ -108,6 +108,7 @@ Members may participate at different levels. No daily posting quota or forced ac
 
 - [Nivy Master Ecosystem Blueprint](01-STRATEGY/nivy-master-ecosystem-blueprint.md) — mission, seven pillars, network architecture, program portfolio, member journey, career pathways, leadership roles, project model, governance, measurement, and phased implementation.
 - [Nivy Freelance Career & Earning Framework](01-STRATEGY/nivy-freelance-career-and-earning-framework.md) — shared competency progression, international freelance USD planning rates, pricing models, learning and readiness principles.
+- [Nivy BDE Development & Business Generation Framework](01-STRATEGY/nivy-bde-development-and-business-generation-framework.md) — freelancer-to-BDE progression, Nivy/member business-development routes, lead workflow, project handover and commercial safeguards.
 - [International Freelancing — 20 Major Career Categories](01-STRATEGY/international-freelancing-priority-career-catalogue.md) — 20 major remote-service categories, including CPA/affiliate marketing and HR/recruitment.
 - [Detailed Nivy Career Paths](01-STRATEGY/career-paths/README.md) — nine existing standalone deep-dive guides, with further guides to be developed in phases.
 - [Community Engagement & Contribution Playbook](04-COMMUNITY-OPERATIONS/community-engagement-and-contribution-playbook.md) — discussions, knowledge exchange, peer learning, mentorship, recognition, initiatives, and pilot engagement.
