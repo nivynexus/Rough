@@ -11,4 +11,4 @@ Outreach, public brand communication and member communications. Campaign assets 
 - [Freelancer Network email sequence](outreach-campaigns/freelancer-network-email-sequence.md)
 
 ## Content governance
-Public copy must be derived from the approved master introduction, must not promise guaranteed projects/clients/income, and must distinguish active programs from proposed or future initiatives.
+Public copy must be derived from the approved Master Introduction, must not promise guaranteed projects, clients or income, and must distinguish available activities from proposed or future initiatives.
