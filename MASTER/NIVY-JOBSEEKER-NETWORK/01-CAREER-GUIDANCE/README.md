@@ -11,6 +11,7 @@ This section helps Indian freshers discover realistic career options, compare en
 6. [Qualifications, English and 18-category eligibility matrix](06-QUALIFICATIONS-ENGLISH-AND-ELIGIBILITY-MATRIX.md)
 7. [Common English, digital literacy and workplace readiness](07-COMMON-ENGLISH-AND-WORKPLACE-READINESS.md)
 8. [Laptop, equipment and technical setup](08-LAPTOP-EQUIPMENT-AND-TECHNICAL-SETUP.md)
+9. [Free online learning resources for all 18 career categories](09-FREE-ONLINE-LEARNING-RESOURCES.md)
 
 ## Scope
 - Geography: India; city-level differences must be checked before making an individual recommendation.
