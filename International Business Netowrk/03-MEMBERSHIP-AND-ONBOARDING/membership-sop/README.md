@@ -1,11 +1,13 @@
-# Membership and Onboarding SOP
+# Business Network Membership and Onboarding SOP
 
-Internal operating documents for membership structure, application design and review.
+Internal operating documents for Business Network eligibility, application design, review, and onboarding.
 
 ## Documents
-- [Membership structure and eligibility](01-membership-structure-and-eligibility.md)
-- [General Google Form membership application specification](02-google-form-application-specification.md)
-- [Membership review and onboarding SOP](03-membership-review-and-onboarding-sop.md)
-- [Freelancer Application & Development System](../../07-TEMPLATES-AND-TRACKERS/freelancer-application-and-development-system/README.md) — separate staged route for freelancers applying for Nivy projects, including community opt-in, optional skill development, optional paid training and project-specific assessment.
 
-These documents are internal process specifications. The NEXUS member guide is maintained separately for prospective and approved members. The freelancer project-application route is intentionally kept short at first contact and must not be merged into the general membership form.
+- [Membership structure and eligibility](01-membership-structure-and-eligibility.md)
+- [Business Partner and Membership Form Funnel](../../07-TEMPLATES-AND-TRACKERS/business-network-partner-and-membership-funnel.md) — active staged workflow: outsourcing partner registration, optional business-growth assessment, and voluntary Business Network membership.
+- [Membership review and onboarding SOP](03-membership-review-and-onboarding-sop.md)
+
+The form funnel is the active Business Network application route. Do not direct Business Network applicants to the freelancer application system. Keep outsourcing-only partners separate from community members; joining the community is voluntary and is not a condition for commercial partnership.
+
+These are internal process specifications. The Business Network Member Handbook is maintained separately for prospective and approved members.
