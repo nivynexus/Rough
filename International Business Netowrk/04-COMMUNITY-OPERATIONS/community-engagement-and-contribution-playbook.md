@@ -1,7 +1,7 @@
 # Community Engagement, Contribution and Recognition Playbook
 
-**Status:** Rough working draft — discussion-derived proposals; validate in the Agency and Freelancer pilots before adopting as policy.  
-**Scope:** Shared operating guidance for Nivy Agency Network and Nivy Freelancer Network. Each community should adapt examples and activities to its audience while retaining the shared governance, privacy, and consent standards.
+**Status:** Rough working draft — discussion-derived proposals; validate in the Business Network and Freelancer pilots before adopting as policy.  
+**Scope:** Shared operating guidance for Nivy International Business Network and Nivy Freelancer Network. Each community should adapt examples and activities to its audience while retaining the shared governance, privacy, and consent standards.
 
 ## 1. Community identity
 
@@ -14,9 +14,9 @@ The goal is a trusted network of relevant, active professionals who exchange pra
 
 ## 2. Fit with the existing Nivy structure
 
-This playbook supplements — it does not replace — the master blueprint, separate Agency/Freelancer charters, Community Operations, Membership SOP, Governance rules, and Central Opportunity Desk.
+This playbook supplements — it does not replace — the master blueprint, separate Business Network/Freelancer charters, Community Operations, Membership SOP, Governance rules, and Central Opportunity Desk.
 
-- Keep Agency and Freelancer communities distinct in identity, eligibility, discussions, and activities.
+- Keep Business Network and Freelancer communities distinct in identity, eligibility, discussions, and activities.
 - Share central administration, CRM, moderation standards, opportunity intake, matching, reporting, and selected joint events.
 - Use Circle as the preferred central community platform, subject to the pilot and feature/pricing validation already recorded in the decision log.
 - Use LinkedIn as the primary discovery/acquisition channel. Other professional communities and events are supporting discovery channels; participate authentically and avoid unsolicited promotion.
@@ -32,7 +32,7 @@ Assess applicants on relevant professional interest, skills or experience, profi
 - Do not treat application submission as acceptance.
 - Use proportionate checks and collect only information needed for the membership decision.
 - Explain expectations before approval; do not promise projects, clients, income, or guaranteed introductions.
-- Keep Agency and Freelancer eligibility criteria separate and consistent with their respective charters and Membership SOP.
+- Keep Business Network and Freelancer eligibility criteria separate and consistent with their respective charters and Membership SOP.
 
 ## 4. Suggested first-week onboarding journey
 
@@ -117,7 +117,7 @@ Members may propose small, purpose-led initiatives such as:
 - Industry or skill learning circles.
 - Design, portfolio, or business peer-review sessions.
 - Mentorship circles.
-- Agency growth or freelancer development groups.
+- Business-owner growth or freelancer development groups.
 - Open-source or shared learning projects.
 - Carefully scoped client-acquisition or co-delivery initiatives.
 
@@ -133,7 +133,7 @@ Suggested operating roles (combine roles during the pilot if needed):
 - Project / Opportunity Coordinators: route qualified requests through the Central Opportunity Desk.
 - Growth Ambassadors: support authentic outreach and member referrals.
 
-A small pilot team of 3–5 responsible people may be sufficient, subject to actual workload. Define permissions, decision rights, term/review, conflicts of interest, confidentiality, and escalation before granting elevated access. Agency and Freelancer moderation can be separate while following shared standards.
+A small pilot team of 3–5 responsible people may be sufficient, subject to actual workload. Define permissions, decision rights, term/review, conflicts of interest, confidentiality, and escalation before granting elevated access. Business Network and Freelancer moderation can be separate while following shared standards.
 
 ## 11. Conduct and enforcement
 
@@ -171,7 +171,7 @@ Track quality and outcomes, not vanity metrics.
 
 | KPI | Definition / measurement note |
 |---|---|
-| Approved and verified members | Report Agency and Freelancer separately. |
+| Approved and verified members | Report Business Network and Freelancer separately. |
 | Monthly active contributors | Members with at least one meaningful contribution or helpful interaction. |
 | Meaningful discussions | Discussions with substantive replies or a useful outcome. |
 | Helpful responses | Questions receiving a useful answer or follow-up. |
@@ -191,7 +191,7 @@ Possible initial hypotheses to test after the baseline is known:
 - 3 successful collaboration outcomes per month.
 - 2 expert/peer-learning sessions per month.
 
-These are provisional planning targets, not historical results or commitments. Set separate Agency and Freelancer targets after the pilot reveals cohort size, capacity, and participation patterns.
+These are provisional planning targets, not historical results or commitments. Set separate Business Network and Freelancer targets after the pilot reveals cohort size, capacity, and participation patterns.
 
 ## 14. Suggested 90-day pilot sequence
 
@@ -202,7 +202,7 @@ These are provisional planning targets, not historical results or commitments. S
 | Days 31–60 | Contribution | Pilot recognition, learning circles, problem-solving sessions, and qualified opportunity intake; review moderation workload. |
 | Days 61–90 | Improvement and expansion | Review KPIs and member feedback, publish consented case studies, test referrals/ambassadors, refine the operating model before expanding. |
 
-The master blueprint's separate Agency/Freelancer identities and central operations remain in force. Do not impose a fixed member-count target before capacity, acceptance criteria, and pilot conversion are understood.
+The master blueprint's separate Business Network/Freelancer identities and central operations remain in force. Do not impose a fixed member-count target before capacity, acceptance criteria, and pilot conversion are understood.
 
 ## 15. Supporting internal trackers
 
@@ -218,7 +218,7 @@ Apply data minimization, access controls, retention rules, correction/removal pr
 ## 16. Open decisions before adoption
 
 1. Approve or revise the positioning and member-facing language for each community.
-2. Finalize eligibility and participation expectations separately for Agency and Freelancer members.
+2. Finalize eligibility and participation expectations separately for Business Network and Freelancer members.
 3. Confirm Circle spaces, roles, notifications, and event settings in the pilot.
 4. Confirm WhatsApp Channel use and whether any moderated discussion group is genuinely needed.
 5. Select the email/digest process and consent/preferences workflow.
