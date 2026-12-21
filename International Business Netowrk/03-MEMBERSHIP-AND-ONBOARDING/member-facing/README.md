@@ -1,9 +1,11 @@
-# Member-Facing Documents
+# Business Network Member-Facing Documents
 
-This folder contains practical information intended for Nivy Nexus members.
+This folder contains practical information for prospective and approved members of Nivy International Business Network.
 
 ## Current document
-- [Nivy Nexus Member Handbook](nivy-nexus-member-handbook.md) — joining-time guide to the community, first steps, career paths, participation, opportunities, rules and help.
+
+- [Nivy International Business Network Member Handbook](nivy-nexus-member-handbook.md) — member benefits, joining steps, contribution, business opportunities, collaboration safeguards, and community participation.
 
 ## Principles
-Keep member-facing documents clear, practical and focused on community value. Keep internal operating procedures and commercial administration separate.
+
+Keep member-facing documents clear, practical, and focused on business-owner value. Keep internal operating procedures, applicant review, and commercial administration separate.
