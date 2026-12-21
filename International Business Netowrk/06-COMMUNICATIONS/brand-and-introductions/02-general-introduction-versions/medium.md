@@ -1,42 +1,24 @@
 # Medium Introduction
 
-Welcome to **Nivy Nexus**, the member-facing community of the Nivy Freelancer Network within Nivy International Network.
+Welcome to **Nivy International Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
 
-Nivy Nexus brings freelancers and independent specialists together to explore international project opportunities, get client-acquisition support, discover more earning possibilities, solve career-specific problems, develop skills and collaborate in teams. Members exchange knowledge, share useful resources and support one another.
-
-**The more meaningful contribution you make, the more pathways can open** to learning, mentorship, collaboration, recognition and leadership. Opportunities depend on availability and suitability; no project, client, income or job is guaranteed.
+A professional community for business owners, founders, agencies, companies, and service firms to build international connections, exchange business knowledge, discuss challenges, discover opportunities, and explore collaborations.
 
 ## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+1. **New Business & Client Opportunities** — Discover relevant client, project, and market opportunities.
+2. **Outsourcing & White-label Opportunities** — Find delivery partners and explore additional capacity.
+3. **Business Referrals & Lead Sharing** — Build mutual referral relationships under clear, agreed terms.
+4. **International Business Network** — Connect with companies and owners across countries and industries.
+5. **Strategic Partnerships & Joint Ventures** — Explore long-term partnerships and co-delivery.
+6. **Hiring & Skilled Workforce Support** — Connect with relevant professionals and teams.
+7. **Business Knowledge & Problem Discussion** — Discuss real challenges and learn from peers.
+8. **Technology & Business Development Support** — Explore automation, software, digital transformation, and business-development support.
+9. **Business Visibility & Promotion** — Present your company's capabilities and expertise.
+10. **Learning & Business Growth** — Join workshops, expert discussions, and peer learning.
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+**The more meaningful value you contribute, the more pathways can open** to visibility, relevant introductions, collaboration, recognition, and leadership consideration.
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+Membership does not guarantee clients, revenue, contracts, referrals, hiring, or business results. Opportunities depend on availability, suitability, due diligence, consent, and separately agreed terms.
+
+**Connect • Collaborate • Contribute • Grow**
