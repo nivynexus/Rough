@@ -3,7 +3,7 @@
 **Status:** Draft campaign assets — review and test before launch.
 
 ## Sequences
-- [Agency Network email sequence](agency-network-email-sequence.md)
-- [Freelancer Network email sequence](freelancer-network-email-sequence.md)
+- [Business Network partner outreach sequence](business-network-outreach-sequence.md) — starts with outsourcing partner registration, then business growth assessment, then optional community membership.
+- [Freelancer Network email sequence](freelancer-network-email-sequence.md) — separate freelancer-specific outreach.
 
-Use the campaign cadence, personalization fields, automation stop rules, Odoo fields and responsible-sending checklist in the sequences and their parent communications guidance. Stop promptly on reply, opt-out, invalid address or application.
+Use the cadence, personalization fields, automation stop rules, Odoo fields, and responsible-sending checklist in each sequence and its parent communications guidance. Stop promptly on reply, opt-out, invalid address, or application.
