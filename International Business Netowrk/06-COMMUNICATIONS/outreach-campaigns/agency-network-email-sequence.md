@@ -1,143 +1,161 @@
-# Nivy Agency Network — 6-Email Outreach Sequence
+# Nivy International Business Network — Business Partner Outreach Sequence
 
-**Audience:** Agency owners, founders, managing directors, and leaders of digital, creative, technology, and professional-service agencies.  
-**Goal:** Start a professional conversation, introduce Nivy Agency Network, and invite suitable agency leaders to join.  
+**Audience:** Business owners, founders, agency leaders, managing partners, and professional service firms.  
+**Primary entry offer:** Explore outsourcing and delivery-partner opportunities with Nivy.  
+**Secondary journey:** Invite interested businesses to complete a Business Growth & Partnership Assessment, then offer voluntary Business Network membership.  
 **Cadence:** Day 1, 3, 6, 10, 15, and 22.
 
-> Personalize each message with a real observation about the agency. Keep the tone conversational; these are relationship-building emails, not hard-sell pitches.
+Personalize each message with a real observation. Keep the tone conversational and respectful. Stop the sequence if the recipient declines or opts out.
 
 ---
 
-## Email 1 — Day 1: Initial connection
+## Email 1 — Day 1: Outsourcing partner invitation
 
-**Subject:** Connecting with Agency Owners Across the Globe
+**Subject:** Exploring a Potential Outsourcing Partnership
 
 Hi {{FirstName}},
 
-I came across {{AgencyName}} and wanted to reach out. It is always valuable to connect with agency owners who are building and growing service businesses in different markets.
+I came across {{CompanyName}} and wanted to connect.
 
-I’m reaching out as part of Nivy, where we are building an international network for agency owners and professional service firms. The idea is to create a space where people can exchange practical experience, discuss business challenges, and build meaningful professional relationships.
+Nivy is building relationships with capable businesses and service firms that may be interested in handling suitable outsourced projects. We would like to understand the services your team provides, the types of work you can deliver, your team capacity, and the markets or industries you have served.
 
-I’d be interested to learn a little about your agency and the services or markets you are currently focused on.
+If you are open to exploring outsourcing opportunities, you can share your service and delivery capabilities here:
 
-Would you be open to connecting?
+{{OutsourcingPartnerFormLink}}
+
+This is an initial capability assessment, not a commitment to accept work. Any suitable project would be discussed separately with clear scope and terms.
 
 Best regards,  
 {{SenderName}}  
-Nivy International Network  
+Nivy International Business Network  
 {{NivyWebsite}}
 
 ---
 
-## Email 2 — Day 3: Understand agency challenges
+## Email 2 — Day 3: Understand delivery capabilities
 
-**Subject:** What Are the Biggest Challenges Agencies Face Today?
+**Subject:** What Services and Projects Can Your Team Handle?
 
 Hi {{FirstName}},
 
-I wanted to follow up on my earlier note.
+I wanted to follow up on my invitation.
 
-Agency owners often deal with similar challenges, even when they operate in different countries — finding consistent clients, building reliable delivery teams, managing operations, retaining talent, and scaling without increasing overhead too quickly.
+We are interested in understanding the work your business can confidently handle, the industries and countries you have served, and the additional project capacity you may have.
 
-We are interested in creating a practical peer network where agency leaders can openly exchange ideas and learn from each other's experiences.
+If you have not already done so, you can share these details through the short partner registration form:
 
-What is the biggest area your agency is currently working to improve — client acquisition, delivery capacity, operations, or something else?
+{{OutsourcingPartnerFormLink}}
 
-I’d genuinely value your perspective.
+We will review the information for potential fit with relevant outsourcing requirements. There is no obligation to accept a project.
 
 Best regards,  
 {{SenderName}}
 
 ---
 
-## Email 3 — Day 6: Introduce Nivy Agency Network
+## Email 3 — Day 6: Explain the partner opportunity
 
-**Subject:** Introducing Nivy Agency Network
+**Subject:** Building Reliable International Delivery Partnerships
 
 Hi {{FirstName}},
 
-Based on the idea of connecting agency leaders around shared challenges and opportunities, we are developing the **Nivy Agency Network**.
+Nivy wants to build a reliable network of businesses that can support suitable client work through outsourcing, subcontracting, and white-label delivery.
 
-It is intended for agency owners, founders, and service-business leaders who want to:
-- Connect with agency professionals across countries and markets.
-- Share practical knowledge about growth, operations, sales, and delivery.
-- Discuss challenges and learn from other agency experiences.
-- Explore suitable white-label, outsourcing, referral, and joint-delivery partnerships.
-- Build professional relationships beyond one-off transactions.
+Depending on the project and business fit, this may help a company use its existing team capacity, access additional work, or develop relationships with other service providers.
 
-The focus is on useful conversations and mutual value rather than promotional posts or a directory of names.
+If this is relevant to your business, please complete the capability form:
 
-Would this kind of network be relevant to you?
+{{OutsourcingPartnerFormLink}}
+
+We will contact you if a suitable requirement arises or if clarification is needed.
 
 Best regards,  
 {{SenderName}}  
-Nivy Agency Network
+Nivy International Business Network
 
 ---
 
-## Email 4 — Day 10: Collaboration opportunities
+## Email 4 — Day 10: Invite business growth discussion
 
-**Subject:** Exploring Agency Collaboration Opportunities
+**Subject:** Would You Also Explore New Business Growth Opportunities?
 
 Hi {{FirstName}},
 
-One area we believe can make an agency network genuinely useful is collaboration.
+Apart from outsourcing, we are also exploring ways to help businesses build useful relationships and discover new growth opportunities.
 
-For example, agencies may occasionally need specialist delivery support, additional capacity, a trusted partner in another market, or a reliable agency to refer a project to. Others may be interested in white-label arrangements, referrals, or joint ventures.
+This may include client acquisition, international market connections, referrals, hiring support, business problem-solving, and potential partnerships.
 
-Nivy Agency Network aims to help members discover these possibilities through transparent introductions and mutually agreed terms. Any project coordination or partner introduction would happen with the relevant parties' consent.
+Would you be interested in exploring these areas with Nivy as well?
 
-Are you currently open to exploring partnerships with agencies in other countries, or are you mainly focused on growing your own in-house capacity?
+{{BusinessGrowthAssessmentLink}}
+
+The assessment helps us understand your business goals and the type of support or partnerships that may be relevant. It is optional and separate from outsourcing registration.
 
 Best regards,  
 {{SenderName}}
 
 ---
 
-## Email 5 — Day 15: Direct invitation
+## Email 5 — Day 15: Introduce the Business Network
 
-**Subject:** An Invitation to Join Nivy Agency Network
+**Subject:** An Invitation to Nivy International Business Network
 
 Hi {{FirstName}},
 
-I’d like to personally invite you to join the **Nivy Agency Network**.
+I would also like to introduce **Nivy International Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
 
-We are bringing together agency owners and leaders who want to exchange knowledge, discuss real business challenges, build international connections, and explore collaboration where there is a good fit.
+It is being developed for business owners and companies who want to:
+- Discover new business and client opportunities.
+- Explore outsourcing and white-label partnerships.
+- Build business referrals and lead-sharing relationships.
+- Connect with companies across international markets.
+- Explore strategic partnerships and joint ventures.
+- Find hiring and skilled-workforce support.
+- Exchange business knowledge and solve practical challenges.
+- Explore technology, business-development, and learning opportunities.
 
-Membership is free during our initial community-building phase. We are keeping the network focused on relevant professionals and meaningful participation.
+Members are encouraged to contribute useful knowledge, share relevant opportunities, make introductions with consent, and collaborate professionally.
 
-You can learn more and apply here:  
-{{AgencyCommunityLink}}
+Would you like to become part of the network?
 
-It would be great to have your agency's perspective represented in the network.
+{{BusinessNetworkMembershipLink}}
+
+Membership is voluntary. Businesses may work with Nivy on outsourcing or partnerships without joining the community, and members are not required to enter commercial partnerships.
 
 Best regards,  
 {{SenderName}}  
-Nivy Agency Network
+Nivy International Business Network
 
 ---
 
 ## Email 6 — Day 22: Final follow-up
 
-**Subject:** One Last Invitation — Nivy Agency Network
+**Subject:** Final Follow-up — Nivy Business Network
 
 Hi {{FirstName}},
 
-This will be my final follow-up regarding the Nivy Agency Network.
+This is my final follow-up regarding Nivy.
 
-We are building the community for agency owners who value practical knowledge-sharing, trusted international connections, and potential collaboration with other service businesses.
+If your business is interested in outsourcing opportunities, you can share its capabilities here:
 
-If this sounds useful, you can review the community and submit your application here:
+{{OutsourcingPartnerFormLink}}
 
-{{AgencyCommunityLink}}
+If you would also like to explore business growth and partnership possibilities, you can complete the optional assessment:
 
-If it is not a priority at the moment, no problem at all. Thank you for your time, and I wish you and your team continued success.
+{{BusinessGrowthAssessmentLink}}
+
+And if you would like to join the business-owner community, you can review the membership details here:
+
+{{BusinessNetworkMembershipLink}}
+
+If none of these is a priority at the moment, no problem at all. Thank you for your time, and I wish you and your team continued success.
 
 Best regards,  
 {{SenderName}}  
-Nivy Agency Network
+Nivy International Business Network
 
 ---
 
 ## Sequence completion
-After Email 6, close the sequence. Do not send additional automated follow-ups unless the recipient replies or separately opts into further communication.
+
+After Email 6, close the sequence. Do not send additional automated follow-ups unless the recipient replies or separately opts into further communication. Respect all opt-outs immediately.
