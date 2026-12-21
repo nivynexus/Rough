@@ -11,7 +11,7 @@ Nivy International Network is a structured international professional growth, ne
 It supports professional development, knowledge exchange, networking, mentorship, practical experience, project collaboration, business growth, innovation, and leadership.
 
 The ecosystem has two distinct professional communities:
-1. **Nivy International Business Network** — agency owners, firms, and business service providers.
+1. **Nivy International Business Network** — business owners, founders, agencies, companies, startups, SMEs, and professional service firms.
 2. **Nivy Freelancer Network** — independent freelancers, consultants, and specialist professionals.
 
 They share Nivy Central Operations for administration, CRM, community governance, learning coordination, opportunity intake, partner matching, project coordination, and reporting.
