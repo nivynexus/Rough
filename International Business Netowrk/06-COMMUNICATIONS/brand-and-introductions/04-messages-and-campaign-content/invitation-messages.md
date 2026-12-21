@@ -1,42 +1,28 @@
 # Invitation Messages
 
 ## Short invitation
-Hi! I’d like to invite you to **Nivy Nexus**, a freelancer learning, collaboration and growth ecosystem. Members explore international project opportunities, exchange knowledge, solve career-specific problems, develop skills and collaborate. It is contribution-driven: the more meaningful contribution you make, the more pathways can open.
+
+Hi! I'd like to invite you to **Nivy International Business Network**, a business growth, collaboration, and partnership ecosystem. It brings business owners and companies together to discover opportunities, explore outsourcing and white-label partnerships, exchange referrals, build international connections, and share practical business knowledge.
 
 ## Detailed invitation
-Nivy Nexus brings freelancers and independent specialists together to explore international opportunities, get client-acquisition support, develop skills, solve professional challenges and collaborate across career fields. Members grow by sharing knowledge and helping one another. Projects, clients, income and jobs are not guaranteed; opportunities depend on availability and suitability.
 
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+Nivy International Business Network is being built for business owners, founders, agencies, and professional service firms who want to grow through meaningful business relationships. Members can explore new client and market opportunities, outsourcing and white-label collaborations, referrals, international connections, strategic partnerships, hiring support, business problem-solving, and peer learning.
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+The network is contribution-driven: members are encouraged to share useful knowledge, offer relevant support, make introductions with consent, and collaborate professionally. **The more meaningful value you contribute, the more pathways can open.**
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+Membership does not guarantee clients, revenue, contracts, referrals, or business results. Opportunities depend on availability, fit, due diligence, consent, and separately agreed terms.
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+## Core benefits
+
+- New business and client opportunities.
+- Outsourcing and white-label opportunities.
+- Business referrals and lead sharing.
+- International business network.
+- Strategic partnerships and joint ventures.
+- Hiring and skilled workforce support.
+- Business knowledge and problem discussion.
+- Technology and business-development support.
+- Business visibility and promotion.
+- Learning and business growth.
+
+**Connect • Collaborate • Contribute • Grow**
