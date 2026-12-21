@@ -11,7 +11,7 @@ Nivy International Network is a structured international professional growth, ne
 It supports professional development, knowledge exchange, networking, mentorship, practical experience, project collaboration, business growth, innovation, and leadership.
 
 The ecosystem has two distinct professional communities:
-1. **Nivy Agency Network** — agency owners, firms, and business service providers.
+1. **Nivy International Business Network** — agency owners, firms, and business service providers.
 2. **Nivy Freelancer Network** — independent freelancers, consultants, and specialist professionals.
 
 They share Nivy Central Operations for administration, CRM, community governance, learning coordination, opportunity intake, partner matching, project coordination, and reporting.
@@ -39,7 +39,7 @@ These pillars organize Nivy's programs and member journey. They do not create se
 
 ```
 NIVY INTERNATIONAL NETWORK
-├── Nivy Agency Network
+├── Nivy International Business Network
 ├── Nivy Freelancer Network
 └── Nivy Central Operations
     ├── Administration, membership and governance
@@ -69,7 +69,7 @@ NIVY INTERNATIONAL NETWORK
 | Area | Working decision | Status |
 |---|---|---|
 | Parent network | Nivy International Network | Agreed working name |
-| Agency community | Nivy Agency Network | Agreed |
+| Business Network community | Nivy International Business Network | Agreed |
 | Freelancer community | Nivy Freelancer Network | Agreed |
 | Community platform | Circle | Preferred candidate; validate trial, pricing and features |
 | Acquisition | LinkedIn primary | Agreed direction |
@@ -94,7 +94,7 @@ Members may participate at different levels. No daily posting quota or forced ac
 | Area | Folder | Purpose |
 |---|---|---|
 | Foundation | [00-FOUNDATION](00-FOUNDATION/README.md) | Vision, governance, privacy and decisions |
-| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Ecosystem blueprint, Agency, Freelancer and career framework |
+| Strategy | [01-STRATEGY](01-STRATEGY/README.md) | Ecosystem blueprint, Business Network, Freelancer and career framework |
 | Platforms and systems | [02-PLATFORM-AND-SYSTEMS](02-PLATFORM-AND-SYSTEMS/README.md) | Platform, CRM and technical architecture |
 | Membership | [03-MEMBERSHIP-AND-ONBOARDING](03-MEMBERSHIP-AND-ONBOARDING/README.md) | Eligibility, applications, SOP and member guide |
 | Community operations | [04-COMMUNITY-OPERATIONS](04-COMMUNITY-OPERATIONS/README.md) | Engagement, contribution, programs and recognition |
@@ -103,6 +103,13 @@ Members may participate at different levels. No daily posting quota or forced ac
 | Templates | [07-TEMPLATES-AND-TRACKERS](07-TEMPLATES-AND-TRACKERS/README.md) | Reusable operational assets |
 | Roadmap | [08-ROADMAP-AND-REPORTING](08-ROADMAP-AND-REPORTING/README.md) | Launch planning and KPIs |
 | Archive | [99-ARCHIVE](99-ARCHIVE/README.md) | Superseded historical drafts |
+
+## Business Network source documents
+
+- [Business Network Strategy](01-STRATEGY/agency-network.md) — audience, member benefits, community spaces, collaboration models, and membership standard.
+- [Business Network Master Introduction](06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — approved business-owner positioning and benefits.
+- [Business Network Contribution Framework](04-COMMUNITY-OPERATIONS/business-network-contribution-framework.md) — contribution areas and recognition principles.
+- [Business Partner and Membership Form Funnel](07-TEMPLATES-AND-TRACKERS/business-network-partner-and-membership-funnel.md) — staged outsourcing, growth-assessment, and community-joining journey.
 
 ## Core strategy documents
 
@@ -122,7 +129,7 @@ Members may participate at different levels. No daily posting quota or forced ac
 - [Community Constitution & Governance SOP](00-FOUNDATION/community-constitution-and-governance-sop.md) — network-wide working draft.
 - [Governance, Privacy, and Commercial Rules](00-FOUNDATION/governance-privacy-and-commercial-rules.md).
 - [Decision Log and Open Items](00-FOUNDATION/decisions-and-open-items.md).
-- Keep Agency and Freelancer communities distinct, with shared central operations.
+- Keep Business Network and Freelancer communities distinct, with shared central operations.
 - Treat proposed programs, targets, points, recognition levels, and rate bands as drafts until approved.
 - Do not store live member personal data or confidential client information in this repository.
 - Validate platform configuration, legal terms, privacy notices, commercial agreements, and integrations before launch.
