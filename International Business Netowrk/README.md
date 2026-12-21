@@ -106,7 +106,7 @@ Members may participate at different levels. No daily posting quota or forced ac
 
 ## Business Network source documents
 
-- [Business Network Strategy](01-STRATEGY/agency-network.md) — audience, member benefits, community spaces, collaboration models, and membership standard.
+- [Business Network Strategy](01-STRATEGY/business-network.md) — audience, member benefits, community spaces, collaboration models, and membership standard.
 - [Business Network Master Introduction](06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — approved business-owner positioning and benefits.
 - [Business Network Contribution Framework](04-COMMUNITY-OPERATIONS/business-network-contribution-framework.md) — contribution areas and recognition principles.
 - [Business Partner and Membership Form Funnel](07-TEMPLATES-AND-TRACKERS/business-network-partner-and-membership-funnel.md) — staged outsourcing, growth-assessment, and community-joining journey.
