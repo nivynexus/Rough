@@ -1,27 +1,23 @@
-# Strategy
+# Business Network Strategy
 
-Defines Nivy's overall ecosystem architecture, the two distinct professional communities, and career development pathways.
+This folder contains the strategy for Nivy International Business Network. Business-owner community materials are the active references here; freelancer career-path documents remain separate supporting material and must not define this community's benefits or positioning.
 
 ## Start here
 
-- [Nivy Nexus — Master Introduction](../06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — primary source of truth for public positioning, benefits, contribution principles and career categories.
-- [Nivy Nexus — Introduction Versions](../06-COMMUNICATIONS/brand-and-introductions/README.md) — general versions, platform copy, invitations, launch messages and brand guidelines.
-- [Nivy Nexus — Member Handbook](../03-MEMBERSHIP-AND-ONBOARDING/member-facing/nivy-nexus-member-handbook.md) — practical joining-time guidance.
+- [Nivy International Business Network — Master Introduction](../06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — source of truth for business-network positioning and member benefits.
+- [Nivy International Business Network — Introduction Versions](../06-COMMUNICATIONS/brand-and-introductions/README.md) — short, medium, long, point-wise, and platform-specific copy.
+- [Business Network Member Handbook](../03-MEMBERSHIP-AND-ONBOARDING/member-facing/nivy-nexus-member-handbook.md) — member-facing joining and participation guide.
+- [Nivy International Business Network Strategy](agency-network.md) — audience, benefits, community spaces, collaboration models, and membership standard.
+- [Business Network Contribution Framework](../04-COMMUNITY-OPERATIONS/business-network-contribution-framework.md) — contribution areas and recognition principles.
+- [Business Partner and Membership Form Funnel](../07-TEMPLATES-AND-TRACKERS/business-network-partner-and-membership-funnel.md) — staged outsourcing, growth-assessment, and community-joining journey.
 
-## Supporting documents
+## Shared Nivy references
 
-- [Nivy Core Framework — Quick Version](nivy-core-framework-quick-version.md) — consolidated overview of the network, member benefits, career paths, participation, projects and basic operating approach.
-- **SUPERSEDED:** [Nivy Nexus — Introduction & Overview Guide](nivy-freelancer-community-introduction-guide.md) — retained for historical reference only; do not use for public messaging.
-- **SUPERSEDED:** [Nivy Nexus — Platform Introduction & Description Pack](nivy-nexus-platform-introductions.md) — retained for historical reference only; use the structured communications folder instead.
-- [Nivy Master Ecosystem Blueprint](nivy-master-ecosystem-blueprint.md) — integrated mission, pillars, operating architecture, programs, member journey, career pathways, project collaboration, safeguards and implementation sequence.
-- [Nivy Agency Network](agency-network.md)
-- [Nivy Freelancer Network](freelancer-network.md)
-- [Nivy Freelance Career & Earning Framework](nivy-freelance-career-and-earning-framework.md) — competency progression, international freelance planning rates, project pricing, portfolio/readiness requirements and operating principles.
-- [International Freelancing — 20 Major Career Categories](international-freelancing-priority-career-catalogue.md) — master catalogue of 20 broad remote-service categories, including CPA/affiliate marketing and HR/recruitment.
-- [Detailed Nivy Career Paths](career-paths/README.md) — category-aligned career guides.
-- [Nivy Skill Standards & Practical Assessments](skill-standards/README.md) — competency framework, assessment rubric, portfolio standards and category-specific assessment blueprints.
-- [Nivy BDE Development & Business Generation Framework](nivy-bde-development-and-business-generation-framework.md) — internal strategy reference.
+- [Nivy Master Ecosystem Blueprint](nivy-master-ecosystem-blueprint.md) — wider network architecture, shared operations, governance, safeguards, and implementation sequence.
+- [Nivy Freelancer Network](freelancer-network.md) and the [Freelance Career & Earning Framework](nivy-freelance-career-and-earning-framework.md) are freelancer-specific references; do not copy their member benefits or career categories into Business Network messaging.
+- [Nivy Central Opportunity and Project Desk](../05-OPPORTUNITIES-AND-COLLABORATION/opportunity-and-project-desk.md) — shared opportunity qualification and coordination.
+- [Governance, Privacy and Commercial Rules](../00-FOUNDATION/governance-privacy-and-commercial-rules.md) — shared safeguards.
 
-The master blueprint is the strategic overview. The detailed Agency, Freelancer, career and specialist documents remain the references for their respective topics.
+## Operating principle
 
-Acquisition and launch execution are maintained in [Roadmap and Reporting](../08-ROADMAP-AND-REPORTING/README.md).
+Keep the Business Network identity, audience, benefits, form funnel, and community activities focused on business owners and organizations. Use shared Nivy operations where appropriate, while keeping member data, discussions, and community access appropriately separated.
