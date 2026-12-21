@@ -1,44 +1,31 @@
-# Point-Wise Benefits
+# Nivy International Business Network — Point-Wise Benefits
 
 ## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+
+1. **New Business & Client Opportunities** — Discover relevant clients, projects, and markets.
+2. **Outsourcing & White-label Opportunities** — Find delivery partners and additional capacity.
+3. **Business Referrals & Lead Sharing** — Develop mutual referrals and agreed commission-based collaborations.
+4. **International Business Network** — Connect with business owners and companies across countries and industries.
+5. **Strategic Partnerships & Joint Ventures** — Explore long-term partnerships, joint ventures, and co-delivery.
+6. **Hiring & Skilled Workforce Support** — Connect with skilled professionals and teams.
+7. **Business Knowledge & Problem Discussion** — Discuss growth, operations, management, sales, marketing, finance, and delivery challenges.
+8. **Technology & Business Development Support** — Explore automation, software, digital transformation, and business-development support.
+9. **Business Visibility & Promotion** — Showcase company services, capabilities, expertise, and case studies in relevant spaces.
+10. **Learning & Business Growth** — Access peer learning, workshops, expert discussions, and shared resources.
 
 ## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+**The more meaningful value you contribute, the more pathways can open.** Members can contribute through knowledge sharing, referrals, consent-based introductions, specialist support, mentoring, collaboration, and initiatives. Quality, trust, reliability, and outcomes matter more than message volume.
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+## Additional community value
 
-## Other community value
-- Knowledge and experience sharing
-- Peer support and career-specific discussions
-- Portfolio and professional profile development
-- Mentorship and expert guidance where available
-- Networking across career fields
-- Recognition and leadership pathways through meaningful contribution
+- Business-owner peer network and international connections.
+- Opportunities to discuss real business challenges.
+- Discovery of potential outsourcing and white-label partners.
+- Mutual referrals and partner introductions with consent.
+- Collaboration across complementary services and industries.
+- Hiring and specialist-team connections.
+- Business visibility in relevant member spaces.
+- Workshops, roundtables, and knowledge exchange.
+
+**Honest expectations:** Membership does not guarantee clients, revenue, projects, contracts, referrals, hiring, investment, or business growth. Opportunities depend on availability, suitability, due diligence, consent, and agreed terms.
