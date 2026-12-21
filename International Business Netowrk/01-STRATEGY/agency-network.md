@@ -1,53 +1,86 @@
-# Nivy Agency Network
-**Audience:** Agency owners, agency founders, managing partners, and established business service firms.
+# Nivy International Business Network
+
+**Descriptor:** Business Growth, Collaboration & Partnership Ecosystem  
+**Audience:** Business owners, company founders, agency owners, managing partners, and established service firms.
 
 ## Purpose
-Create a trusted international peer network where agencies can build relationships, learn from each other, discuss recurring business challenges, and explore mutually agreed delivery or growth partnerships.
+
+Build a trusted international business community where owners and business leaders can connect, exchange practical experience, solve business challenges, discover relevant opportunities, and explore mutually beneficial collaborations.
+
+The network is not only a directory or a place to promote services. Its purpose is to develop meaningful, active business relationships where members contribute to one another's growth.
+
+## Priority member benefits
+
+1. **New Business & Client Opportunities** — Discover relevant client, project, and market opportunities through the network.
+2. **Outsourcing & White-label Opportunities** — Find suitable delivery partners, access additional capacity, and explore white-label or subcontracting arrangements.
+3. **Business Referrals & Lead Sharing** — Build mutual referral relationships and explore transparent, agreed referral or commission arrangements.
+4. **International Business Network** — Connect with business owners and companies across countries, industries, and markets.
+5. **Strategic Partnerships & Joint Ventures** — Explore long-term partnerships, joint ventures, co-delivery, and combined service offerings.
+6. **Hiring & Skilled Workforce Support** — Connect with relevant professionals, specialist teams, and recruitment resources.
+7. **Business Knowledge & Problem Discussion** — Discuss real challenges involving growth, operations, management, sales, marketing, finance, and delivery.
+8. **Technology & Business Development Support** — Exchange guidance and explore support in automation, software, digital transformation, and business development.
+9. **Business Visibility & Promotion** — Present company capabilities, services, expertise, and relevant case studies to an appropriate professional audience.
+10. **Learning & Business Growth** — Participate in workshops, expert discussions, peer learning, and shared business resources.
+
+These are opportunities the network intends to facilitate, not guaranteed clients, revenue, referrals, hires, partnerships, or business results.
 
 ## Ideal member profiles
-- Digital marketing and performance marketing agencies.
-- Web, app, software, and IT service agencies.
-- Accounting, finance, and professional service firms.
-- Creative, design, content, and video production agencies.
-- Lead generation, sales support, and virtual assistance firms.
-- Other legitimate B2B service providers with a clear specialization.
 
-## Member profile fields
-- Agency/business name and website.
-- Country, operating markets, and time zone.
-- Main services and specialist capabilities.
-- Team size or delivery capacity (optional).
-- Portfolio or case studies (where shareable).
-- Preferred client industries.
-- Partnership interests: referrals, white-label, subcontracting, joint ventures, co-delivery.
-- Verification status and date.
+- Digital marketing and performance marketing agencies.
+- Web, app, software, SaaS, and IT service companies.
+- Accounting, CPA, taxation, finance, and professional service firms.
+- Creative, design, branding, content, and video production businesses.
+- Lead generation, sales, recruitment, and virtual assistance firms.
+- E-commerce, trading, and other B2B service businesses.
+- Startups, SMEs, and established companies with clear products or services.
+- Other legitimate businesses with relevant expertise and willingness to collaborate professionally.
 
 ## Main community spaces
-1. Introductions and agency profiles.
-2. Agency growth and client acquisition.
-3. Operations, hiring, and team management.
-4. Service delivery, tools, and quality.
-5. Partnerships and collaboration.
-6. Events, expert sessions, and resources.
-7. Opportunity submission instructions (not an unrestricted public lead board).
+
+1. Business introductions and company profiles.
+2. Business growth, sales, and client acquisition.
+3. International markets and expansion.
+4. Outsourcing, white-label, and delivery partnerships.
+5. Referrals and business opportunities.
+6. Hiring, teams, and operations.
+7. Business challenges and peer problem-solving.
+8. Technology, automation, and innovation.
+9. Knowledge sharing, workshops, and expert sessions.
+10. Strategic partnerships and joint ventures.
 
 ## Typical discussion themes
-- Positioning and differentiation.
-- International client acquisition.
-- Retention and account management.
-- Pricing and profitability.
-- Hiring, capacity, and delivery management.
-- Quality assurance and process improvement.
-- Responsible use of AI and automation.
+
+- Client acquisition, lead generation, and sales systems.
+- Business positioning, service packaging, pricing, and profitability.
+- International market entry and expansion.
+- Hiring, team capacity, and talent retention.
+- Outsourcing, delivery operations, and quality assurance.
+- Business management, finance, and operational efficiency.
+- Technology adoption, AI, and automation.
+- Partnerships, referrals, and account management.
 
 ## Collaboration models
-- White-label delivery.
-- Subcontracting.
-- Referral partnership.
-- Joint venture or co-delivery.
-- Reciprocal specialist support.
 
-Each engagement must define the client relationship, scope, responsibilities, pricing, payment, confidentiality, communication, and permission to use portfolio material.
+- Outsourcing and subcontracting.
+- White-label service delivery.
+- Mutual referrals and lead sharing.
+- Joint ventures and strategic partnerships.
+- Co-delivery and combined service offerings.
+- Hiring and specialist-team support.
+- Cross-market representation or local partnerships.
+
+Every commercial engagement must define client ownership, scope, responsibilities, pricing, payment, confidentiality, data access, intellectual property, communication, and dispute/termination arrangements in writing.
+
+## Contribution principle
+
+The network should prioritize useful participation over member count. Members can contribute by sharing business knowledge, referring suitable opportunities, introducing relevant partners with consent, offering specialist support, mentoring, hosting discussions, helping solve business problems, and participating in initiatives.
+
+Meaningful and reliable contributions may create further opportunities for visibility, introductions, collaboration, recognition, and leadership consideration. Contribution does not create an automatic entitlement to projects or commercial rewards.
 
 ## Membership standard
-Membership is application-based and subject to reasonable verification. Do not describe a member as verified until checks have actually been completed.
+
+Membership is application-based and may include proportionate business/profile verification. Applicants should provide accurate information and demonstrate a genuine business or professional purpose. Do not describe a company or member as verified until checks have actually been completed.
+
+## Honest expectations
+
+Nivy may facilitate connections, discussions, opportunity discovery, and collaboration pathways. Results depend on availability, business fit, due diligence, member consent, commercial terms, and execution. Membership does not guarantee clients, revenue, contracts, referrals, funding, hiring, or market entry.
