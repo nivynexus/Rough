@@ -1,49 +1,36 @@
-# Brand Guidelines — Tone and Claims
+# Business Network Brand Guidelines — Tone and Claims
 
 ## Approved identity
-- **Public name:** Nivy Nexus
-- **Descriptor:** Freelancer Learning, Collaboration & Growth Ecosystem
-- **Tagline:** Learn • Contribute • Collaborate • Grow
-- **Hierarchy:** Nivy International Network → Nivy Freelancer Network → Nivy Nexus
+
+- **Public name:** Nivy International Business Network
+- **Descriptor:** Business Growth, Collaboration & Partnership Ecosystem
+- **Tagline:** Connect • Collaborate • Contribute • Grow
+- **Audience:** Business owners, founders, agencies, companies, startups, SMEs, and professional service firms.
+- **Hierarchy:** Nivy International Network → Nivy International Business Network
 
 ## Tone
-Professional, clear, approachable, concise and benefit-focused. Avoid hype, inflated claims and pressure.
+
+Professional, credible, practical, approachable, concise, and business-value focused. Avoid hype, inflated claims, pressure, and guaranteed-outcome language.
 
 ## Required public message priorities
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+Use the ten benefits in the exact order from the [Master Introduction](../01-master-brand/master-introduction.md):
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+1. New Business & Client Opportunities.
+2. Outsourcing & White-label Opportunities.
+3. Business Referrals & Lead Sharing.
+4. International Business Network.
+5. Strategic Partnerships & Joint Ventures.
+6. Hiring & Skilled Workforce Support.
+7. Business Knowledge & Problem Discussion.
+8. Technology & Business Development Support.
+9. Business Visibility & Promotion.
+10. Learning & Business Growth.
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+## Contribution principle
+
+**The more meaningful value you contribute, the more pathways can open.** Useful referrals, knowledge sharing, consent-based introductions, specialist support, mentoring, and reliable collaboration may create greater visibility, introductions, collaboration opportunities, recognition, and leadership consideration. Do not imply automatic access to clients or commercial rewards.
 
 ## Claims and disclaimers
-Never promise guaranteed projects, clients, leads, income, employment or jobs. Describe opportunities, mentorship, support and activities as dependent on availability and suitability. Do not imply that membership automatically creates paid work or payment entitlement. Paid collaborations require separately agreed terms.
+
+Never promise guaranteed clients, revenue, projects, contracts, referrals, hires, investment, funding, market entry, or business growth. Describe introductions, opportunities, and support as dependent on availability, suitability, due diligence, consent, and separately agreed terms. Do not imply that membership automatically creates a commercial relationship.
