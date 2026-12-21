@@ -2,7 +2,7 @@
 
 ## Member lifecycle
 1. Discovery: member finds Nivy through LinkedIn, referral, event, or partner invitation.
-2. Application: member submits the relevant agency or freelancer form.
+2. Application: member submits the relevant Business Network or Freelancer form.
 3. Review: Nivy checks profile completeness and reasonable evidence.
 4. Approval: member receives the appropriate community access.
 5. Onboarding: member completes profile and reads community rules.
@@ -26,7 +26,7 @@
 | Weekly | Poll or industry question |
 | Weekly | Practical resource or short learning post |
 | Twice monthly | Facilitated problem-solving session |
-| Monthly | Agency growth or freelancer growth webinar |
+| Monthly | Business growth or freelancer growth webinar |
 | Monthly | Collaboration and opportunity session |
 | Quarterly | Larger international networking event |
 
@@ -38,7 +38,7 @@ This is a starting cadence. Adjust it based on participation and member feedback
 - Case-study session with permission to share.
 - Skill or business workshop.
 - Curated networking session with introductions.
-- Agency-freelancer collaboration session for selected participants.
+- Business Network-freelancer collaboration session for selected participants.
 
 ## Moderation
 - Remove spam, fake opportunities, harassment, and misleading claims.
