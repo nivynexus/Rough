@@ -6,7 +6,7 @@
 ## 1. Network structure
 
 - **Nivy International Network** — parent network and overall ecosystem.
-- **Nivy Agency Network** — agency owners, agencies and service businesses.
+- **Nivy International Business Network** — agency owners, agencies and service businesses.
 - **Nivy Freelancer Network** — independent freelancers and specialists.
 - **Nivy Nexus** — member-facing freelancer ecosystem under Nivy Freelancer Network.
 - **Nivy Central Operations** — shared administration, member records, opportunity intake, matching, coordination and reporting.
@@ -17,18 +17,32 @@ A professional ecosystem where people can develop skills and careers, exchange k
 
 Nivy is not only a freelancing marketplace, a training group or a business-development group. Business development is an important pathway, but participation in it is not compulsory.
 
-## 3. Main member benefits
+## 3. Main benefits by community
 
-1. Career direction and practical skill development.
-2. Peer learning, knowledge exchange and discussions.
-3. Networking and professional relationships.
-4. Workshops, events and learning initiatives.
-5. Mentorship and guidance where available.
-6. Collaboration and team-building.
-7. Access to relevant opportunities where available.
-8. Recognition and possible responsibility/leadership growth.
+### Nivy International Business Network
 
-These are areas Nivy aims to facilitate; they are not guarantees of work, income, clients, mentors or placements.
+1. New Business & Client Opportunities.
+2. Outsourcing & White-label Opportunities.
+3. Business Referrals & Lead Sharing.
+4. International Business Network.
+5. Strategic Partnerships & Joint Ventures.
+6. Hiring & Skilled Workforce Support.
+7. Business Knowledge & Problem Discussion.
+8. Technology & Business Development Support.
+9. Business Visibility & Promotion.
+10. Learning & Business Growth.
+
+See [Business Network Strategy](business-network.md) for the detailed benefits, community spaces, collaboration models, and membership standard.
+
+### Nivy Freelancer Network
+
+- International project exploration and client-acquisition guidance.
+- Career-specific problem-solving and peer knowledge exchange.
+- Skill development and professional growth.
+- Team collaboration and suitable project pathways.
+- Mentorship, recognition, and leadership consideration through meaningful contribution.
+
+These are areas Nivy aims to facilitate; they are not guarantees of clients, revenue, projects, income, or placements.
 
 ## 4. Career pathways
 
