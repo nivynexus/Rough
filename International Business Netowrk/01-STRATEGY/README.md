@@ -7,7 +7,7 @@ This folder contains the strategy for Nivy International Business Network. Busin
 - [Nivy International Business Network — Master Introduction](../06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — source of truth for business-network positioning and member benefits.
 - [Nivy International Business Network — Introduction Versions](../06-COMMUNICATIONS/brand-and-introductions/README.md) — short, medium, long, point-wise, and platform-specific copy.
 - [Business Network Member Handbook](../03-MEMBERSHIP-AND-ONBOARDING/member-facing/nivy-nexus-member-handbook.md) — member-facing joining and participation guide.
-- [Nivy International Business Network Strategy](agency-network.md) — audience, benefits, community spaces, collaboration models, and membership standard.
+- [Nivy International Business Network Strategy](business-network.md) — audience, benefits, community spaces, collaboration models, and membership standard.
 - [Business Network Contribution Framework](../04-COMMUNITY-OPERATIONS/business-network-contribution-framework.md) — contribution areas and recognition principles.
 - [Business Partner and Membership Form Funnel](../07-TEMPLATES-AND-TRACKERS/business-network-partner-and-membership-funnel.md) — staged outsourcing, growth-assessment, and community-joining journey.
 
