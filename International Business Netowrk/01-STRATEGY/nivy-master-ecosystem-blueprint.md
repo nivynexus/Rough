@@ -46,7 +46,7 @@ The pillars are the organizing framework for programs, spaces, events, and membe
 | Connect | Build relevant professional relationships | Introductions, networking, expert sessions, global exchange |
 | Contribute | Give useful value to the network | Knowledge sharing, peer support, mentoring, resources, volunteering |
 | Create | Develop ideas and solutions | Research, innovation, prototypes, open-source and social-impact initiatives |
-| Collaborate | Work with others toward shared outcomes | Team formation, joint projects, agency-freelancer partnerships |
+| Collaborate | Work with others toward shared outcomes | Team formation, joint projects, business-freelancer partnerships |
 | Grow | Strengthen careers and businesses | Portfolio, professional identity, client readiness, business development, career planning |
 | Lead | Take responsibility and guide others | Mentorship, initiative ownership, project leadership, community governance |
 
@@ -57,7 +57,7 @@ The pillars are the organizing framework for programs, spaces, events, and membe
 
 ### Two distinct professional communities
 
-**Nivy Agency Network**
+**Nivy International Business Network**
 - Audience: agency owners, founders, managing partners, firms, and established service providers.
 - Focus: agency growth, operations, hiring and capacity, service delivery, client acquisition, partnerships, white-label and subcontracting collaboration.
 - Identity and membership criteria remain distinct from the Freelancer Network.
@@ -116,8 +116,8 @@ Programs may be introduced in stages. Their presence in this blueprint does not 
 ### E. Project and Collaboration Programs
 - Central opportunity intake and qualification.
 - Consent-based introductions and partner matching.
-- Freelancer-to-freelancer and agency-to-agency collaboration.
-- Agency-freelancer team formation.
+- Freelancer-to-freelancer and business-to-business collaboration.
+- Business Network-freelancer team formation.
 - Joint delivery, subcontracting, white-label, referral, and other documented models.
 - Project planning, coordination, quality review, and feedback where Nivy's role is agreed.
 
@@ -130,7 +130,7 @@ Programs may be introduced in stages. Their presence in this blueprint does not 
 - Shared templates and sales enablement resources.
 - Platform and jurisdiction rules must be respected; no spam, credential sharing, fake identity, or fabricated claims.
 
-### G. Agency and Entrepreneurship Development
+### G. Business Network and Entrepreneurship Development
 - Agency positioning, service packaging, pricing, and delivery operations.
 - Capacity planning, team building, client retention, and quality management.
 - Business planning and go-to-market guidance.
@@ -145,7 +145,7 @@ Programs may be introduced in stages. Their presence in this blueprint does not 
 
 ### I. Events and Global Networking
 - Expert Q&A, roundtables, workshops, showcases, and networking sessions.
-- Agency-focused and Freelancer-focused sessions.
+- Business Network-focused and Freelancer-focused sessions.
 - Selected cross-network events.
 - International guest speakers and partner sessions.
 - Event privacy, recording consent, and commercial disclosures.
@@ -180,7 +180,7 @@ Progression must be evidence-based, not automatic by tenure, post count, points,
 ## 7. Member journey
 
 1. **Discover:** Learn what Nivy is and which network or program is relevant.
-2. **Apply:** Submit the appropriate Agency or Freelancer application.
+2. **Apply:** Submit the appropriate Business Network or Freelancer application.
 3. **Review:** Nivy reviews completeness, relevance, and proportionate evidence.
 4. **Join:** Member receives the relevant access and understands the rules.
 5. **Build profile:** Add accurate skills, services, experience, interests, portfolio, and availability where relevant.
@@ -223,7 +223,7 @@ Possible roles as the network grows:
 - Opportunity Desk coordinator.
 - Project manager and quality reviewer.
 - Research or initiative lead.
-- Agency / Freelancer network representative.
+- Business Network / Freelancer network representative.
 - Chapter or regional coordinator.
 - Governance council member, if a council is later approved.
 
@@ -302,7 +302,7 @@ Suggested measurement areas:
 - Member satisfaction, retention, complaints, and resolution quality.
 - Moderator and operations workload.
 
-Set numeric targets only after the pilot baseline and capacity are known. Separate Agency and Freelancer reporting where their activities differ.
+Set numeric targets only after the pilot baseline and capacity are known. Separate Business Network and Freelancer reporting where their activities differ.
 
 ## 14. Implementation sequence
 
