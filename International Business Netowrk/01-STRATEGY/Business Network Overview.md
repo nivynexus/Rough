@@ -84,3 +84,11 @@ Membership is application-based and may include proportionate business/profile v
 ## Honest expectations
 
 Nivy may facilitate connections, discussions, opportunity discovery, and collaboration pathways. Results depend on availability, business fit, due diligence, member consent, commercial terms, and execution. Membership does not guarantee clients, revenue, contracts, referrals, funding, hiring, or market entry.
+
+## Business Guidance Materials
+
+Detailed materials on the real problems business owners face and structured guidance on how to start, manage and grow a business correctly are maintained in:
+
+**[01-BUSINESS-GUIDANCE](../01-BUSINESS-GUIDANCE/)**
+
+These materials support awareness sessions, onboarding messaging and the Nivy Business Learning & Growth Program.
