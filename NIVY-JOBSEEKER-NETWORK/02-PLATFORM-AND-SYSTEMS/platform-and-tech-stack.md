@@ -1,48 +1,55 @@
-# Platform and Technology Architecture
+# Platform and Technology Architecture — Jobseeker Network
 
-## Recommended initial stack
-| Function | Preferred tool | Intended use | Validation required |
+**Status:** Updated for Career & Placement operations (Architecture V1.0)  
+**Related:** [nivy-docker-and-data-architecture.md](nivy-docker-and-data-architecture.md) · [inbound-outbound-automation-blueprint.md](inbound-outbound-automation-blueprint.md)
+
+---
+
+## Recommended stack (phased)
+
+| Function | Preferred tool | Intended use | Phase |
 |---|---|---|---|
-| Community hosting | Circle | Two separate community spaces, member experience, discussions, events | Trial, pricing, roles, privacy, exports, integrations |
-| CRM | Odoo | Contacts, organizations, relationship stages, opportunities, projects | Configure access rights, fields, pipelines, automation |
-| Application forms | Google Forms | Agency and freelancer applications; project intake | Privacy notice, consent, data minimization |
-| Online meetings | Zoom (or equivalent) | Webinars, roundtables, partner meetings | Host controls, registration, attendee privacy |
-| Announcements | WhatsApp Channel | Broadcast updates and event reminders | Consent-based subscriptions |
-| Acquisition | LinkedIn | Identify and approach relevant international professionals | Outreach policy and platform rules |
-| Project collaboration | Slack or Odoo project tools later | Selected delivery teams | Adopt only when actual need exists |
-| Website | Nivy website | Public landing pages, explanations, application links | Domain, privacy policy, analytics, form security |
+| Database | PostgreSQL | Shared server; separate DB per app | 1 |
+| Operational CRM / tables | Baserow | Applicants, members, jobs, content, consent | 1 |
+| Automation | n8n | Forms → CRM, email, status, sync | 1–2 |
+| Omnichannel inbox | Chatwoot | Email, official WhatsApp API, Telegram, web chat | 2+ |
+| Email campaigns | listmonk | Newsletters and consented campaigns | 3 |
+| Social scheduling | Postiz | Multi-platform publishing | 4 |
+| File storage | MinIO or Drive (early) | Documents, media | 4 |
+| LMS | Moodle | Courses (optional) | Later |
+| Community discussion | WhatsApp Community + Channel | Member talk + announcements | Ongoing |
+| Knowledge hub | Notion / site | Permanent guides and libraries | Ongoing |
+| Payments | Razorpay (if courses sold) | Course fees | Later |
+| Hosting | Docker Compose → VPS + Caddy | Local first, then production HTTPS | 1 → 6 |
 
-## Community structure
-Use one Circle workspace initially, with:
-- Private Agency Network spaces.
-- Private Freelancer Network spaces.
-- Shared event space or event access for selected members.
-- Separate onboarding and moderation rules.
-- Role-based access so members only see the spaces intended for their membership.
+Earlier Circle + Odoo direction remains relevant for **agency/freelancer professional networks**. For **jobseeker intake and CRM volume**, Baserow + n8n + Chatwoot is the active working direction.
 
-Do not assume every Circle plan includes every permission or workflow. Test the exact plan and configuration before purchase.
+---
 
-## Odoo CRM structure
-Suggested models/tags or pipelines:
-1. Network Organizations.
-2. Agency Members.
-3. Freelancer Members.
-4. Relationship Follow-ups.
-5. Membership Applications and Verification.
-6. Business Challenges and Research Insights.
-7. Partnership Opportunities.
-8. Project Opportunities.
-9. Partner Capability and Availability.
-10. Project Delivery and Quality.
-11. Events and Attendance.
+## Data flow (jobseeker)
 
-Suggested core fields:
-- Record owner, source, country, time zone, category, status, consent/preferences, last interaction, next follow-up, relationship notes.
-- For partners: capabilities, portfolio, availability, capacity, preferred model, verification checks.
-- For opportunities: source, project owner, consent to Nivy's role, scope, budget, timeline, status, assigned partner, commercial model.
+Google Forms / website / social → n8n → Baserow (applicant/member record) → status and follow-ups → Chatwoot conversations → consented email/WhatsApp → community invite → optional training/course path.
 
-## Data flow
-Acquisition channel → application/intake form → Odoo record → review and qualification → Circle access or private follow-up → event/discussion → optional opportunity qualification → agreed partner match → delivery tracking → feedback and retention.
+Outbound content: Content library → calendar → approval → Postiz/publish → engagement returns to Chatwoot/CRM.
 
-## Minimum viable setup
-Start with Circle + Odoo + Forms + Zoom + WhatsApp Channel + LinkedIn. Avoid building a custom portal or adding several overlapping platforms until the pilot demonstrates a clear need.
+---
+
+## Minimum viable setup (8 GB RAM laptop)
+
+1. PostgreSQL + Baserow + n8n  
+2. Google Forms/Sheets integration via n8n  
+3. WhatsApp Community for humans; automate only after consent and templates are ready  
+4. Add Chatwoot when inbox volume justifies it  
+5. Defer listmonk, Postiz, Moodle until core data flow works or move to VPS  
+
+---
+
+## WhatsApp policy
+
+Use **Meta official Cloud API** only. No unofficial WhatsApp Web bots. Opt-in and template rules required for business-initiated messages.
+
+---
+
+## Claims and safety
+
+Do not automate or publish guaranteed job/income claims. Keep human approval on bulk messaging and sensitive status changes.
