@@ -1,49 +1,46 @@
-# Brand Guidelines — Tone and Claims
+# Brand Guidelines — Tone, Claims & Disclaimers
 
-## Approved identity
+## Approved Public Name & Positioning
+
 - **Public name:** Nivy Nexus
 - **Descriptor:** Freelancer Learning, Collaboration & Growth Ecosystem
 - **Tagline:** Learn • Contribute • Collaborate • Grow
-- **Hierarchy:** Nivy International Network → Nivy Freelancer Network → Nivy Nexus
+- **Parent context:** Part of the Nivy Freelancer Network under Nivy International Network
 
-## Tone
-Professional, clear, approachable, concise and benefit-focused. Avoid hype, inflated claims and pressure.
+## Tone of Voice
 
-## Required public message priorities
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+- Professional but approachable
+- Clear and direct
+- Benefit-focused without hype
+- Honest about limitations
+- Encouraging of contribution and mutual support
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+Avoid: exaggerated income claims, “get rich” language, pressure tactics, fake urgency, or guaranteed results.
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+## Approved Claims (safe to use)
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+- Members can explore international project opportunities
+- Members receive guidance and support with client acquisition activities
+- The community supports skill development and career pathways
+- Members can discuss career-specific problems with peers
+- Meaningful contribution can open additional pathways (learning, collaboration, recognition, leadership)
+- The community covers 20 major international freelance career categories
 
-## Claims and disclaimers
-Never promise guaranteed projects, clients, leads, income, employment or jobs. Describe opportunities, mentorship, support and activities as dependent on availability and suitability. Do not imply that membership automatically creates paid work or payment entitlement. Paid collaborations require separately agreed terms.
+## Claims to Avoid
+
+- Guaranteed projects, clients, or income
+- “We will give you clients”
+- Guaranteed mentorship or placements
+- Any specific earning figures presented as typical or promised results
+- Statements that membership automatically creates paid roles
+
+## Required Disclaimer Language (use when appropriate)
+
+- Membership does not guarantee projects, clients, income, or employment.
+- Opportunities depend on actual availability, skills match, reliability, and separately agreed terms.
+- Any paid work requires a clear written agreement.
+- Members remain responsible for their own professional, legal, and tax obligations.
+
+## Contribution Principle (approved wording)
+
+“Growth at Nivy Nexus works both ways. The more meaningful and consistent your contributions, the more pathways can open — including additional learning opportunities, collaboration priority, recognition, and leadership responsibilities. Contribution is measured by quality and impact, not by activity volume.”
