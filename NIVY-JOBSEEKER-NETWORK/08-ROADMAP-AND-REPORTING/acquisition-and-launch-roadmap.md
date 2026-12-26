@@ -1,60 +1,84 @@
-# Member Acquisition and 30-Day Launch Roadmap
+# Member Acquisition and Launch Roadmap
 
 ## Acquisition channels
+
 ### Primary
-- LinkedIn: identify relevant agency founders, owners, independent professionals, and specialists; build relationships through useful interactions and personalized invitations.
+- LinkedIn: relevant professionals and institutes
+- WhatsApp Community / Channel: jobseeker and fresher support
+- Organic content: career guidance, fake-job awareness, free sessions
 
 ### Supporting
-- Relevant professional communities and forums.
-- Meetup and industry events.
-- Referrals from existing members.
-- Guest experts and partner organizations.
-- WhatsApp Channel for opt-in announcements.
-- Public webinars and useful content.
+- Google Forms applications
+- Referrals from members and partner institutes
+- Professional communities and events (respect their rules)
+- Public webinars and useful posts
 
-Use each external community respectfully. Follow its promotion rules; contribute before inviting members elsewhere.
+Use external communities respectfully. Contribute before promoting.
+
+---
 
 ## Positioning messages
+
 ### Agency Network
-A peer network for agency owners and service firms to exchange practical knowledge, discuss growth and operational challenges, and explore transparent collaboration opportunities.
+A peer network for agency owners and service firms to exchange practical knowledge and explore transparent collaboration.
 
 ### Freelancer Network
-A professional network for independent specialists to learn, connect, improve their freelance business, and explore suitable project and team collaborations.
+A professional network for independent specialists to learn, connect, and explore suitable collaborations.
 
-## 30-day pilot
+### Career & Placement Support Community (jobseekers)
+A **free** community for freshers and job seekers: career direction, job-search skills, resume/interview basics, genuine opportunity awareness, and fake-job safety. Not a guaranteed placement service.
+
+---
+
+## 30-day pilot (professional networks)
+
 ### Week 1 — Foundation
-- Confirm brand descriptions and community guidelines.
-- Configure Circle trial/workspace and separate access areas.
-- Create application, onboarding, and opportunity forms.
-- Configure Odoo contact fields, tags, and basic pipelines.
-- Publish a simple website landing page and privacy notice.
+- Confirm brand descriptions and guidelines
+- Configure community spaces and forms
+- Basic CRM fields and pipelines
+- Simple landing page and privacy notice
 
 ### Week 2 — Founding members
-- Personally invite a small, relevant cohort for each community.
-- Review applications and verify profiles proportionately.
-- Conduct onboarding and collect expectations.
-- Avoid mass invitations before the member experience is ready.
+- Personal invites to a small relevant cohort
+- Proportionate verification
+- Onboarding and expectations (no mass spam)
 
 ### Week 3 — Engagement
-- Run introductions and a useful poll/discussion.
-- Host one agency-focused and one freelancer-focused session.
-- Collect recurring challenges and feedback.
-- Record only relevant, consented information in Odoo.
+- Introductions, useful discussion, one focused session per audience
+- Capture consented challenges and feedback
 
 ### Week 4 — Opportunity pilot
-- Host a selected cross-community session.
-- Test the project intake and qualification process with a small number of real opportunities.
-- Review partner matching, consent, commercial terms, and delivery readiness.
-- Decide what to improve before scaling.
+- Test intake/qualification with a few real opportunities
+- Review matching, consent, commercial clarity
+- Decide improvements before scaling
+
+---
+
+## Jobseeker + systems track (parallel)
+
+| Phase | Focus |
+|---|---|
+| 1 | Docker + PostgreSQL + Baserow |
+| 2 | n8n + Google Forms → Baserow |
+| 3 | Email automation + listmonk |
+| 4 | Content calendar + publishing tools |
+| 5 | Chatwoot + official WhatsApp API |
+| 6 | VPS + domain + HTTPS |
+
+Community content calendar and free weekly sessions can start before full automation is live.
+
+---
 
 ## Pilot success criteria
-Set numerical targets after choosing the founding cohort size and available operating capacity. Review:
-- Application-to-approval rate.
-- Profile completeness and verification quality.
-- Active participation and event attendance.
-- Member feedback and repeat engagement.
-- Qualified collaboration requests.
-- Genuine project submissions and accepted opportunities.
-- Operational time and cost per active member.
 
-Do not set vanity targets that encourage low-quality mass acquisition.
+Set numbers only after cohort size and capacity are known. Review:
+
+- Application-to-approval quality (not vanity volume)
+- Profile completeness and verification quality
+- Active participation and session attendance
+- Member feedback
+- Qualified opportunities and honest outcomes
+- Time/cost per active member
+- For jobseekers: session attendance, community retention, reduction in obvious scam exposure (qualitative)
+
+Do not set targets that encourage low-quality mass acquisition or false placement promises.
