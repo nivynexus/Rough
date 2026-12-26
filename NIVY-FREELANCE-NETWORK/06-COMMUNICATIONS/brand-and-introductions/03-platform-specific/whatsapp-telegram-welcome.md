@@ -1,44 +1,37 @@
-# WhatsApp / Telegram Welcome Message
+# WhatsApp / Telegram Welcome Messages
 
-Welcome to **Nivy Nexus** — Freelancer Learning, Collaboration & Growth Ecosystem!
+**Version A — Short**
 
-This is a professional community to explore international project opportunities, get client-acquisition guidance, develop skills, solve career-specific problems and collaborate with other freelancers.
+Welcome to Nivy Nexus 👋
 
-Please introduce yourself with your primary career field, experience level, what you want to learn and how you can contribute. Be respectful, constructive and helpful.
+This is a professional community for freelancers to learn, solve career problems, share knowledge, collaborate on projects, and explore international opportunities.
 
-**The more meaningful contribution you make, the more pathways can open.**
+Please introduce yourself with:
+• Your name  
+• Your main skill / career path  
+• What you are looking for here  
 
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+Read the pinned introduction and community guidelines.
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+**Learn • Contribute • Collaborate • Grow**
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+---
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+**Version B — Slightly longer**
+
+Welcome to Nivy Nexus — Freelancer Learning, Collaboration & Growth Ecosystem.
+
+Here you can:
+• Develop skills and follow clear career pathways  
+• Discuss problems with freelancers in your field  
+• Share knowledge and resources  
+• Collaborate with complementary skills  
+• Explore international project opportunities  
+
+This is a contribution-driven community. The more value you add, the more pathways open.
+
+Please introduce yourself and go through the pinned messages.
+
+Membership does not guarantee projects or income. Opportunities depend on fit and availability.
+
+**Learn • Contribute • Collaborate • Grow**
