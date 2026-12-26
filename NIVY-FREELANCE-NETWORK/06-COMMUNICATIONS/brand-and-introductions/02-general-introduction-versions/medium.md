@@ -1,42 +1,21 @@
 # Medium Introduction
 
-Welcome to **Nivy Nexus**, the member-facing community of the Nivy Freelancer Network within Nivy International Network.
+**Nivy Nexus**  
+**Freelancer Learning, Collaboration & Growth Ecosystem**  
+**Learn • Contribute • Collaborate • Grow**
 
-Nivy Nexus brings freelancers and independent specialists together to explore international project opportunities, get client-acquisition support, discover more earning possibilities, solve career-specific problems, develop skills and collaborate in teams. Members exchange knowledge, share useful resources and support one another.
+Nivy Nexus is the member-facing community of the Nivy Freelancer Network (part of Nivy International Network). It is a contribution-driven professional ecosystem where freelancers develop skills, solve career-specific problems, collaborate, and explore international opportunities together.
 
-**The more meaningful contribution you make, the more pathways can open** to learning, mentorship, collaboration, recognition and leadership. Opportunities depend on availability and suitability; no project, client, income or job is guaranteed.
+**Key benefits:**
+1. International Project Opportunities
+2. Client Acquisition Support
+3. More Earning Opportunities
+4. Career-Specific Problem Solving
+5. Skill Development
+6. Team Collaboration
 
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+**Contribution principle:** The more meaningful contribution you make, the more pathways can open to learning, collaboration, mentorship, recognition, and leadership.
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+Membership does not guarantee projects, clients, income, or jobs. Opportunities depend on availability, suitability, and separately agreed terms.
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
-
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
+**Nivy Nexus — Learn • Contribute • Collaborate • Grow**

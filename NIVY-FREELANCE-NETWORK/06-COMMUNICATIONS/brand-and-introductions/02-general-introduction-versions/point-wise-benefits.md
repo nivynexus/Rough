@@ -1,44 +1,24 @@
 # Point-Wise Benefits
 
-## Priority Benefits
-1. **International Project Opportunities** — Explore suitable opportunities from international markets.
-2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing and client communication.
-3. **More Earning Opportunities** — Explore paid project and collaboration possibilities when available.
-4. **Career-Specific Problem Solving** — Discuss field-specific challenges and work towards practical solutions.
-5. **Skill Development** — Strengthen existing skills and develop relevant new capabilities.
-6. **Team Collaboration** — Connect with professionals who have complementary skills.
+**Nivy Nexus — Freelancer Learning, Collaboration & Growth Ecosystem**
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems and participating reliably can create further pathways to learning, collaboration, mentorship, recognition and leadership. Contribution quality and value matter more than message volume.
+**Learn • Contribute • Collaborate • Grow**
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+### Core Benefits
+1. **International Project Opportunities** — Explore global projects and client opportunities through the network, referrals, partnerships, and legitimate channels.
+2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing, negotiation, and client communication.
+3. **More Earning Opportunities** — Access paid projects, referrals, and collaborations (subject to availability and agreed terms).
+4. **Career-Specific Problem Solving** — Discuss field-specific challenges and find practical solutions with peers.
+5. **Skill Development** — Strengthen existing skills and build new capabilities through learning and peer feedback.
+6. **Team Collaboration** — Connect with complementary skills for larger or more complex projects.
 
-**Honest expectations:** Membership does not guarantee projects, clients, income or jobs. Opportunities and support depend on availability, suitability, skills and specific terms.
-
-## Other community value
+### Additional Benefits
 - Knowledge and experience sharing
-- Peer support and career-specific discussions
+- Mentorship and expert guidance (where available)
 - Portfolio and professional profile development
-- Mentorship and expert guidance where available
-- Networking across career fields
-- Recognition and leadership pathways through meaningful contribution
+- Visibility and recognition for quality contribution
+- Leadership pathways for reliable contributors
+
+**Contribution principle:** The more meaningful contribution you make, the more pathways can open.
+
+**Honest note:** Membership does not guarantee projects, clients, income, or jobs.
