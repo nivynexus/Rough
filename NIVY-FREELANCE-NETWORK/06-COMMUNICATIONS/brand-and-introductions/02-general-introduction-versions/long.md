@@ -6,65 +6,56 @@
 
 **Learn • Contribute • Collaborate • Grow**
 
-Nivy Nexus is the member-facing community of the **Nivy Freelancer Network**, part of the wider **Nivy International Network**.
+Building a successful freelance career takes more than one skill. Freelancers also need continuous learning, practical problem-solving support, trusted professional connections, collaboration opportunities, and the ability to find and deliver the right work.
 
-It is a contribution-driven professional ecosystem where independent freelancers and specialists develop skills, exchange knowledge, solve career-specific problems, build meaningful connections, collaborate on projects, and explore international opportunities — together.
+**Nivy Nexus is built to bring these elements together in one professional community.**
 
-Nivy Nexus is not a job board, a guaranteed earning platform, or a traditional training institute. It is a professional community built around mutual growth.
+It is the member-facing ecosystem of the Nivy Freelancer Network (part of the wider Nivy International Network). It connects independent freelancers and specialists so they can learn from one another, exchange knowledge, solve real career challenges, form teams, and explore suitable international opportunities.
 
-## Why Freelancers Join
+### What members gain
 
-1. **International Project Opportunities** — Explore projects and client opportunities from global markets through the network, referrals, partnerships, and legitimate freelance channels.
+**Highest-value benefits**
 
-2. **Client Acquisition Support** — Guidance on finding suitable leads, evaluating opportunities, writing proposals, pitching, pricing, negotiation, and client communication.
+1. **International Project Opportunities** — Explore global clients and projects through the network, referrals, partnerships, and legitimate channels.
+2. **Client Acquisition Support** — Guidance on leads, proposals, pitching, pricing, negotiation, and client communication.
+3. **More Earning Opportunities** — Paid projects, referrals, and collaborations (subject to availability and separate agreements).
+4. **Career-Specific Problem Solving** — Discuss technical, client, tool, and delivery challenges with peers in the same field.
+5. **Skill Development** — Improve existing skills and learn new ones through practical learning and structured career pathways.
+6. **Team Collaboration** — Connect with complementary skills and work together on larger projects.
 
-3. **More Earning Opportunities** — Access paid projects, referrals, and collaborations that can help convert skills into income. Actual work and payment always depend on opportunity availability and separately agreed terms.
-
-4. **Career-Specific Problem Solving** — Discuss technical challenges, client issues, tools, workflows, pricing, and delivery problems with freelancers in the same field — and work together to find practical solutions.
-
-5. **Skill Development** — Improve existing skills, learn relevant new skills, and build practical experience through learning activities, peer feedback, and structured career pathways.
-
-6. **Team Collaboration** — Connect with professionals who have complementary skills and work together on larger or more complex projects.
-
-### Additional benefits
-- Knowledge and experience sharing
+**Additional benefits**
+- Knowledge and resource sharing
 - Mentorship and expert guidance (where available)
 - Portfolio and professional profile development
-- Visibility and recognition for consistent contribution
-- Pathways to leadership roles for reliable contributors
+- Project execution support
+- Professional networking
+- Clear career roadmaps
+- Recognition and leadership pathways for consistent contributors
 
-## Contribution Principle
-**The more meaningful contribution you make, the more pathways can open.** Sharing knowledge, helping peers, solving problems, and participating reliably can create further pathways to learning, collaboration, mentorship, recognition, and leadership. Quality matters more than volume.
+### 20 Career Categories
 
-## 20 Career Categories
-1. AI, Machine Learning & Generative AI
-2. Automation, No-Code & Business Systems
-3. Website Development, CMS & E-commerce Platforms
-4. Software, Mobile Apps & SaaS Development
-5. Cybersecurity, Cloud & IT Services
-6. Data Analytics, Data Engineering & Business Intelligence
-7. Digital Marketing, Performance Marketing & CPA/Affiliate
-8. Social Media, Influencer & Community Management
-9. Business Development, Sales & Lead Generation
-10. E-commerce & Marketplace Management
-11. Virtual Assistance, Administration & Customer Support
-12. Graphic Design, Branding & Visual Communication
-13. UI/UX & Product Design
-14. Video Editing, Animation & Motion Graphics
-15. Photography, Audio, Voice & Podcast Production
-16. Writing, Copywriting, Technical Content & Publishing
-17. Translation, Localization & Language Services
-18. Finance, Accounting & Bookkeeping
-19. Human Resources, Recruitment & Talent Operations
-20. Project Management, Product Operations & Business Support
+Nivy Nexus supports development across 20 major international freelance categories, including AI & Generative AI, Automation, Web & Software Development, Digital Marketing, Business Development, Design, Video, Writing, Virtual Assistance, Finance, HR, Project Management, and more.
 
-## Honest Expectations
-Membership does not guarantee projects, clients, income, employment, or jobs. Opportunities and support depend on availability, suitability, skills, reliability, and specific terms agreed separately for any paid work.
+Members normally choose one primary path and may develop complementary skills.
 
-## How the Community Works
-Nivy Nexus is built on mutual contribution. Members are encouraged to share knowledge, help solve problems, support peers, and participate reliably. Meaningful contribution can open pathways to learning, mentorship, collaboration, recognition, and leadership, subject to availability and suitability.
+### Contribution is the foundation of growth
 
-## Basic Standards
-Be respectful and professional. Be honest about skills and experience. Avoid spam, scams, and misleading claims. Protect private information and client confidentiality. Respect intellectual property and client commitments. Use clear written agreements for paid work.
+At Nivy Nexus, growth is not only about what you receive. Members are encouraged to share knowledge, help solve problems, contribute useful resources, and participate constructively.
 
-**Nivy Nexus — Learn • Contribute • Collaborate • Grow**
+Meaningful and consistent contribution can open additional pathways for learning, mentorship, collaboration priority, recognition, and leadership responsibilities. Contribution is evaluated by quality and impact, not by activity volume.
+
+### Clear expectations
+
+Nivy Nexus is a professional learning and collaboration community — not a guaranteed job or income platform. Membership does not automatically create paid work or payment entitlements. Opportunities depend on actual availability, skills match, reliability, and specific written terms where applicable.
+
+Members remain responsible for their own professional, legal, and tax obligations.
+
+### Our vision
+
+We want freelancers to stop figuring everything out alone. Beginners can learn, experienced professionals can share knowledge, specialists can find collaborators, and members can develop together through practical experience and mutual support.
+
+Whether your goal is to strengthen skills, build a better portfolio, solve work challenges, collaborate on projects, or explore new opportunities — Nivy Nexus is being built as a place to take the next step.
+
+**Nivy Nexus**  
+Freelancer Learning, Collaboration & Growth Ecosystem  
+**Learn • Contribute • Collaborate • Grow**
