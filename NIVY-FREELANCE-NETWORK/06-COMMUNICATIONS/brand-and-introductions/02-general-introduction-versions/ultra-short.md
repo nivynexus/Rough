@@ -1,8 +1,9 @@
-# Ultra-Short
+# Ultra-Short / One-Liner
 
-**Nivy Nexus** — Freelancer Learning, Collaboration & Growth Ecosystem  
-**Learn • Contribute • Collaborate • Grow**
+**Primary one-liner**  
+Nivy Nexus is a professional ecosystem where freelancers learn, solve problems, collaborate, and explore international opportunities together.
 
-A contribution-driven community for freelancers to learn, collaborate, and explore international opportunities together.
-
-Membership does not guarantee projects, clients, income, or jobs.
+**Alternative short lines**  
+- Learn • Contribute • Collaborate • Grow  
+- Freelancer Learning, Collaboration & Growth Ecosystem  
+- A contribution-driven community for freelancers to grow skills, solve challenges, and explore opportunities together.
