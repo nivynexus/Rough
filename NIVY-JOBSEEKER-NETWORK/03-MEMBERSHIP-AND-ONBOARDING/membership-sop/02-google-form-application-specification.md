@@ -6,14 +6,26 @@ This specification covers the general NEXUS community-membership application for
 
 **Freelancer project applicants:** Use the separate [Freelancer Application & Development System](../../07-TEMPLATES-AND-TRACKERS/freelancer-application-and-development-system/README.md). Its first step is a short, project-focused application. Community interest, skill development, optional training and project-specific assessment are handled as separate follow-up stages. Do not combine these routes into one long form.
 
-**Recommended setup for this general membership form:** One master Google Form with conditional sections based on membership category. Link responses to Google Sheets and create/update the corresponding relationship record in Odoo CRM.
+**Recommended setup for this general membership form:** One master Google Form with conditional sections based on membership category. Link responses to Google Sheets; sync into **Baserow** (jobseeker/ops CRM direction) or Odoo (agency relationship CRM) via **n8n**.
 
 Suggested form title: **NEXUS — Professional Community Membership Application**
 
 Suggested introduction:
 > Thank you for your interest in NEXUS, an international professional networking and collaboration community operated by Nivy. NEXUS brings together agencies, freelancers, independent professionals, and relevant business experts to build meaningful relationships, exchange knowledge, and explore mutually beneficial collaboration. Membership is currently free during the founding phase. Applications are reviewed, and submitting this form does not guarantee acceptance.
 
-## 2. Section A — Basic information
+## 2. Jobseeker / placement community forms (related)
+
+For Career & Placement Support applicants, prefer a **shorter dedicated form** (name, contact, education, primary interest, city, consent). Map into Baserow tables such as:
+
+- Applicants
+- Members
+- Skills
+- Communication Consent
+- Follow-up Records
+
+Do not put custom SQL into Baserow’s database; create fields in the Baserow UI. n8n reads Google Sheets (or webhook) and creates/updates Baserow rows.
+
+## 3. Section A — Basic information
 
 Required unless marked optional:
 - Full name.
@@ -25,7 +37,7 @@ Required unless marked optional:
 - Website or portfolio URL (optional).
 - Preferred contact method (optional).
 
-## 3. Section B — Membership category
+## 4. Section B — Membership category
 
 Use a required multiple-choice question with conditional routing:
 - Agency Owner / Founder / Co-founder.
@@ -37,11 +49,12 @@ Use a required multiple-choice question with conditional routing:
 - Mentor / Industry Expert.
 - Channel / Strategic Partner.
 - Investor (special review).
+- Jobseeker / Fresher (Career & Placement Community).
 - Other Professional.
 
-Route Agency and Freelancer applicants to their relevant detail sections. Other categories can use a common professional-details section, with special questions for investors where appropriate.
+Route Agency and Freelancer applicants to their relevant detail sections. Jobseekers can use a short interest section instead of full agency fields.
 
-## 4. Section C1 — Agency details
+## 5. Section C1 — Agency details
 
 - Agency/company name.
 - Your designation and role.
@@ -55,7 +68,7 @@ Route Agency and Freelancer applicants to their relevant detail sections. Other 
 - Portfolio/case-study link (optional).
 - What types of agencies or professionals would you like to connect with?
 
-## 5. Section C2 — Freelancer details
+## 6. Section C2 — Freelancer details
 
 For freelancers applying directly for community membership (rather than applying for a Nivy project), collect only the information necessary to understand their professional profile:
 - Primary professional skill.
@@ -68,9 +81,9 @@ For freelancers applying directly for community membership (rather than applying
 - Industries served (optional).
 - What types of clients, agencies, or professionals would you like to connect with?
 
-Freelancers who first apply for a Nivy project must use the staged project-application workflow linked in Section 1. Do not ask those applicants to complete this full membership form at the initial project-application stage.
+Freelancers who first apply for a Nivy project must use the staged project-application workflow linked in Section 1.
 
-## 6. Section C3 — Other professional details
+## 7. Section C3 — Other professional details
 
 - Company/organisation (if applicable).
 - Job title/designation.
@@ -79,9 +92,8 @@ Freelancers who first apply for a Nivy project must use the staged project-appli
 - Professional experience.
 - Website/profile/portfolio link (optional).
 - Brief professional introduction.
-- Relevant organisation or professional profile link (optional).
 
-## 7. Section C4 — Investor-specific questions
+## 8. Section C4 — Investor-specific questions
 
 Show only when Investor is selected:
 - Investor type/organisation.
@@ -91,9 +103,9 @@ Show only when Investor is selected:
 - Public website or professional profile.
 - What type of professional or startup connections are you seeking?
 
-Do not request sensitive financial account details or confidential investment information in the membership form.
+Do not request sensitive financial account details in the membership form.
 
-## 8. Section D — Networking interests
+## 9. Section D — Networking interests
 
 Allow multiple selections:
 - International professional networking.
@@ -105,11 +117,11 @@ Allow multiple selections:
 - Knowledge sharing and problem-solving.
 - Events, webinars, and discussions.
 - Mentorship and expert connections.
+- Career guidance and job-search support (jobseekers).
 - Startup and SME networking.
 - Strategic partnerships and market expansion.
-- Investment-related networking (where relevant).
 
-## 9. Section E — Contribution and expectations
+## 10. Section E — Contribution and expectations
 
 - What professional value, knowledge, or expertise can you contribute to NEXUS?
 - What kind of people, businesses, or expertise would you most like to connect with?
@@ -117,7 +129,7 @@ Allow multiple selections:
 - Are you willing to contribute to discussions or share useful knowledge? (Yes/No/Maybe)
 - What would make NEXUS valuable to you? (Short answer)
 
-## 10. Section F — Declarations and consent
+## 11. Section F — Declarations and consent
 
 Use required checkboxes:
 - I confirm that the information provided is accurate to the best of my knowledge.
@@ -125,25 +137,24 @@ Use required checkboxes:
 - I understand that membership does not guarantee jobs, clients, projects, referrals, income, investment, or business results.
 - I understand that my application information will be used by Nivy to review membership and, if accepted, administer my membership and relevant professional networking.
 - I understand that introductions and sharing of my contact details with other members should be handled with appropriate consent.
+- I consent to be contacted about community updates and free guidance sessions via the channels I provided (with unsubscribe/opt-out available).
 
-Add a link to the final privacy notice once Nivy has approved and published it. Do not treat this draft wording as a substitute for a reviewed privacy notice or applicable legal requirements.
+Add a link to the final privacy notice once published.
 
-## 11. Form settings
+## 12. Form settings
 
 - Collect email addresses.
-- Avoid making the form publicly editable after submission.
-- Enable response receipts if useful.
 - Link responses to a restricted-access Google Sheet.
 - Limit Sheet access to authorised Nivy reviewers.
-- Avoid collecting unnecessary sensitive personal data.
-- Use conditional sections to keep the form short for each applicant.
-- Test all routing paths before sharing the form.
+- Sync to Baserow/Odoo via n8n; avoid collecting unnecessary sensitive data.
+- Use conditional sections to keep the form short.
+- Test all routing paths before sharing.
 
-## 12. Suggested Google Sheets columns
+## 13. Suggested Google Sheets / Baserow columns
 
-Application ID; submission date; name; email; phone; country; city; category; company; designation; industry; skills/services; LinkedIn; website/portfolio; networking interests; contribution; review status; reviewer; verification notes; decision date; CRM record ID; community assigned; invitation sent; activation status; follow-up date.
+Application ID; submission date; name; email; phone; country; city; category; company; designation; industry; skills/services; LinkedIn; website/portfolio; networking interests; contribution; consent flags; review status; reviewer; verification notes; decision date; CRM record ID; community assigned; invitation sent; activation status; follow-up date.
 
-## 13. Review status values
+## 14. Review status values
 
 - New
 - Under Review
@@ -155,4 +166,4 @@ Application ID; submission date; name; email; phone; country; city; category; co
 - Active
 - Inactive
 
-Keep the general membership form focused. Do not ask applicants for extensive documents at the first stage; request additional evidence only when needed for verification.
+Keep the general membership form focused. Request additional evidence only when needed for verification.
