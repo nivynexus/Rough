@@ -1,21 +1,30 @@
-# Facebook Group Introduction
+# Facebook Group Description & About
 
-**Nivy Nexus**  
-Freelancer Learning, Collaboration & Growth Ecosystem  
+**Group Name suggestion**  
+Nivy Nexus | Freelancer Learning & Collaboration Community
+
+**Short description (for group settings)**  
+Professional community for freelancers to develop skills, solve career problems, collaborate, and explore international opportunities. Learn • Contribute • Collaborate • Grow
+
+**Full About / Description**
+
+Welcome to Nivy Nexus — Freelancer Learning, Collaboration & Growth Ecosystem.
+
+This is a professional community for independent freelancers and specialists who want to:
+
+• Develop skills through structured career pathways  
+• Solve real career and project challenges with peers  
+• Share knowledge, tools, and experiences  
+• Form teams with complementary skills  
+• Explore international project opportunities  
+• Build meaningful professional connections  
+
+Nivy Nexus supports 20 major international freelance career categories — from AI, software, and automation to digital marketing, design, writing, virtual assistance, finance, HR, and more.
+
+We believe growth works both ways. Members are encouraged to contribute knowledge, help others, and participate constructively. Meaningful contribution opens further pathways for learning, collaboration, recognition, and leadership.
+
+This is not a job board or a guaranteed earning platform. Opportunities depend on skills, fit, availability, and agreed terms.
+
+Please read the pinned posts and community guidelines before posting.
+
 **Learn • Contribute • Collaborate • Grow**
-
-Welcome to the Nivy Nexus Facebook community — the member-facing space of the Nivy Freelancer Network (part of Nivy International Network).
-
-This is a contribution-driven professional community where freelancers:
-- Explore international project opportunities
-- Get client acquisition support
-- Share knowledge and solve career-specific problems
-- Develop skills and collaborate with complementary professionals
-
-**How to participate:** Introduce yourself, share your primary career field, ask clear questions, help others when you can, and contribute useful resources or insights. Quality contribution matters more than volume.
-
-**Honest expectations:** Membership does not guarantee projects, clients, income, or jobs. Opportunities depend on availability, suitability, and separately agreed terms.
-
-Be respectful, professional, and honest about your skills. No spam, scams, or misleading claims.
-
-**Nivy Nexus — Learn • Contribute • Collaborate • Grow**
