@@ -1,27 +1,32 @@
 # Strategy
 
-Defines Nivy's overall ecosystem architecture, the two distinct professional communities, and career development pathways.
+Defines Nivy's overall ecosystem architecture and the jobseeker/career-guidance program strategy.
 
-## Start here
+## Jobseeker Network — start here
 
-- [Nivy Nexus — Master Introduction](../06-COMMUNICATIONS/brand-and-introductions/01-master-brand/master-introduction.md) — primary source of truth for public positioning, benefits, contribution principles and career categories.
-- [Nivy Nexus — Introduction Versions](../06-COMMUNICATIONS/brand-and-introductions/README.md) — general versions, platform copy, invitations, launch messages and brand guidelines.
-- [Nivy Nexus — Member Handbook](../03-MEMBERSHIP-AND-ONBOARDING/member-facing/nivy-nexus-member-handbook.md) — practical joining-time guidance.
+- [Nivy Job & Career Guidance — Jobseeker Network Strategy](jobseeker-network-strategy.md) — audience, jobseeker problems, free support, paid-program boundaries, domain categories, weekly session, safeguards and success measures.
+- [India fresher career landscape](../01-CAREER-GUIDANCE/01-INDIA-FRESHER-CAREER-LANDSCAPE.md)
+- [Career niches and job roles](../01-CAREER-GUIDANCE/02-CAREER-NICHES-AND-JOB-ROLES.md)
+- [India fresher salary guide](../01-CAREER-GUIDANCE/03-INDIA-FRESHER-SALARY-GUIDE.md)
+- [Fresher career roadmap framework](../01-CAREER-GUIDANCE/04-FRESHER-CAREER-ROADMAP-FRAMEWORK.md)
+- [Qualifications, English and eligibility matrix](../01-CAREER-GUIDANCE/06-QUALIFICATIONS-ENGLISH-AND-ELIGIBILITY-MATRIX.md)
+- [English and workplace readiness](../01-CAREER-GUIDANCE/07-COMMON-ENGLISH-AND-WORKPLACE-READINESS.md)
+- [Laptop and technical setup](../01-CAREER-GUIDANCE/08-LAPTOP-EQUIPMENT-AND-TECHNICAL-SETUP.md)
+- [Free online learning resources](../01-CAREER-GUIDANCE/09-FREE-ONLINE-LEARNING-RESOURCES.md)
+- [Why freshers don't get hired — session](../01-CAREER-GUIDANCE/10-why-freshers-dont-get-hired-session.md)
+- [Jobseeker problem statements and ad hooks](../01-CAREER-GUIDANCE/11-jobseeker-problem-statements-and-ad-hooks.md)
+- [Free career and placement guidance session pack](../01-CAREER-GUIDANCE/12-free-career-placement-session-pack.md)
 
-## Supporting documents
+## Wider Nivy ecosystem strategy
 
-- [Nivy Core Framework — Quick Version](nivy-core-framework-quick-version.md) — consolidated overview of the network, member benefits, career paths, participation, projects and basic operating approach.
-- **SUPERSEDED:** [Nivy Nexus — Introduction & Overview Guide](nivy-freelancer-community-introduction-guide.md) — retained for historical reference only; do not use for public messaging.
-- **SUPERSEDED:** [Nivy Nexus — Platform Introduction & Description Pack](nivy-nexus-platform-introductions.md) — retained for historical reference only; use the structured communications folder instead.
-- [Nivy Master Ecosystem Blueprint](nivy-master-ecosystem-blueprint.md) — integrated mission, pillars, operating architecture, programs, member journey, career pathways, project collaboration, safeguards and implementation sequence.
+- [Nivy Core Framework — Quick Version](nivy-core-framework-quick-version.md)
+- [Nivy Master Ecosystem Blueprint](nivy-master-ecosystem-blueprint.md)
 - [Nivy Agency Network](agency-network.md)
 - [Nivy Freelancer Network](freelancer-network.md)
-- [Nivy Freelance Career & Earning Framework](nivy-freelance-career-and-earning-framework.md) — competency progression, international freelance planning rates, project pricing, portfolio/readiness requirements and operating principles.
-- [International Freelancing — 20 Major Career Categories](international-freelancing-priority-career-catalogue.md) — master catalogue of 20 broad remote-service categories, including CPA/affiliate marketing and HR/recruitment.
-- [Detailed Nivy Career Paths](career-paths/README.md) — category-aligned career guides.
-- [Nivy Skill Standards & Practical Assessments](skill-standards/README.md) — competency framework, assessment rubric, portfolio standards and category-specific assessment blueprints.
-- [Nivy BDE Development & Business Generation Framework](nivy-bde-development-and-business-generation-framework.md) — internal strategy reference.
+- [Nivy Freelance Career & Earning Framework](nivy-freelance-career-and-earning-framework.md)
+- [International Freelancing — 20 Major Career Categories](international-freelancing-priority-career-catalogue.md)
+- [Detailed Nivy Career Paths](career-paths/README.md)
+- [Nivy Skill Standards & Practical Assessments](skill-standards/README.md)
+- [Nivy BDE Development & Business Generation Framework](nivy-bde-development-and-business-generation-framework.md)
 
-The master blueprint is the strategic overview. The detailed Agency, Freelancer, career and specialist documents remain the references for their respective topics.
-
-Acquisition and launch execution are maintained in [Roadmap and Reporting](../08-ROADMAP-AND-REPORTING/README.md).
+The Jobseeker Network supports students, freshers and jobseekers. The Freelancer and Agency Networks serve different professional audiences; do not treat their membership and commercial pathways as interchangeable.
