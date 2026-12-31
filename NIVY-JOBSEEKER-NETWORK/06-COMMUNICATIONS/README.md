@@ -5,6 +5,9 @@ Outreach, public brand communication and member communications. Campaign assets 
 ## Brand and introductions
 - [Brand and Introduction Documents](brand-and-introductions/README.md) — master introduction, general versions, platform-specific copy, invitations, welcome messages and brand guidelines.
 
+## Social media & community launch
+- [Social Media & Community Launch Kit](social-media-and-community/README.md) — platform-by-platform About copy, profile setup, main Facebook Group, WhatsApp and Telegram setup, free-service messaging, content calendar, launch posts, moderation SOP and domain-community growth model.
+
 ## Outreach campaigns
 - [Outreach campaign overview](outreach-campaigns/README.md)
 - [Agency Network email sequence](outreach-campaigns/agency-network-email-sequence.md)
