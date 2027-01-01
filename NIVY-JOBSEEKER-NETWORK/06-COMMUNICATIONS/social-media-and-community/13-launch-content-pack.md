@@ -4,13 +4,13 @@ Use these as first-week launch posts. Replace every bracketed placeholder and co
 
 ## Day 1 — Welcome
 
-**Title: Welcome to NIVY — Your 100% FREE Career Guidance Community!**
+**Title: Welcome to ASPIRE — Your 100% FREE Career Guidance Community!**
 
 Are you a student, fresher or jobseeker?
 
 Are you struggling to find a job, choose the right career or understand which skills to learn?
 
-NIVY is building one central community where you can access free career guidance, job updates, learning resources, resume and interview guidance and announced free sessions.
+ASPIRE is building one central community where you can access free career guidance, job updates, learning resources, resume and interview guidance and announced free sessions.
 
 **No community joining fee. No compulsory course purchase for these free services.**
 
@@ -48,11 +48,11 @@ Depending on the role, employers may also look for:
 - Teamwork and ownership.
 - Ability to accept feedback and keep learning.
 
-NIVY shares free guidance and practice ideas to help candidates understand these expectations. Requirements vary by role and employer.
+ASPIRE shares free guidance and practice ideas to help candidates understand these expectations. Requirements vary by role and employer.
 
 ## Day 4 — Free benefits
 
-**Title: What Do You Get in NIVY? The Listed Community Services Are 100% FREE!**
+**Title: What Do You Get in ASPIRE? The Listed Community Services Are 100% FREE!**
 
 - Career guidance.
 - Job and internship updates.
@@ -89,7 +89,7 @@ Comment with the domain you want to explore. We will organize information by dom
 
 ## Day 6 — Free guidance session
 
-**Title: Join the FREE NIVY Career & Job Guidance Session**
+**Title: Join the FREE ASPIRE Career & Job Guidance Session**
 
 Topics may include:
 - Career direction.
@@ -118,11 +118,11 @@ Only publish after the host, schedule and registration route are confirmed.
 4. What is your biggest challenge?
 5. What free guidance would help you most?
 
-Your answers will help NIVY plan useful sessions and learning activities. Do not post private identity documents or sensitive information.
+Your answers will help ASPIRE plan useful sessions and learning activities. Do not post private identity documents or sensitive information.
 
 ## Universal welcome message
 
-Welcome to NIVY Career & Placement Support Community!
+Welcome to ASPIRE Career & Placement Support Community!
 
 You have joined a central community for students, freshers, graduates and jobseekers from multiple career domains.
 
@@ -140,7 +140,7 @@ Let's learn, improve, prepare and grow together!
 
 Looking for career guidance, job updates, internships, learning resources or help with interview preparation?
 
-Join NIVY's 100% FREE Career & Placement Support Community.
+Join ASPIRE's 100% FREE Career & Placement Support Community.
 
 Join: [COMMUNITY LINK]  
 Register: [REGISTRATION LINK]  
@@ -148,4 +148,4 @@ Website: [WEBSITE LINK]
 
 ## Standard disclaimer
 
-NIVY's listed community guidance and announced free sessions are free. Job information is subject to availability, eligibility and employer requirements. NIVY does not guarantee selection, placement, salary or income. Verify opportunities before applying. Any separately offered paid course or service must be clearly identified with its fees and terms and is not required to join the free community.
+ASPIRE's listed community guidance and announced free sessions are free. Job information is subject to availability, eligibility and employer requirements. ASPIRE does not guarantee selection, placement, salary or income. Verify opportunities before applying. Any separately offered paid course or service must be clearly identified with its fees and terms and is not required to join the free community.
