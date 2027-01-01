@@ -135,7 +135,7 @@ This creates two powerful incentives:
 
 ---
 
-## 5. Nivy Business Reward Levels
+## 5. Nexus Business Reward Levels
 
 | Level                      | Benefits |
 |----------------------------|----------|
