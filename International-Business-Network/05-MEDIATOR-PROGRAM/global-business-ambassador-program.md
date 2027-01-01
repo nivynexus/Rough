@@ -21,7 +21,7 @@ Your role is to build business connections and opportunities.
 ## What a Mediator Does
 
 1. Find businesses in their region / industry / international market
-2. Explain Nivy’s Free Business Opportunity Program
+2. Explain Nexus Free Business Opportunity Program
 3. Get the business registered on Nivy
 4. Help them post genuine projects and requirements
 5. Bring other businesses and service providers into the network
