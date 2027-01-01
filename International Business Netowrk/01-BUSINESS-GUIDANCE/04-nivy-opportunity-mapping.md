@@ -2,7 +2,7 @@
 
 These business problems should not be seen only as a problem list. They reveal the need for a larger business support ecosystem.
 
-Through the Nivy International Business Network, a structured network can be created to help solve these problems.
+Through the NEXUS | Global Business Network, a structured network can be created to help solve these problems.
 
 ---
 
