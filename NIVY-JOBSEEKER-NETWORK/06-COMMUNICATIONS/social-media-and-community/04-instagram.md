@@ -1,6 +1,6 @@
 # Instagram Account Setup
 
-**Account name:** NIVY Job & Career Guidance  
+**Account name:** ASPIRE Job & Career Guidance  
 **Proposed handle:** @NIVYJobCareerGuidance (availability to be checked)  
 **Account type:** Professional / Education or closest available category.
 
@@ -10,13 +10,13 @@
 For Students • Freshers • Jobseekers  
 Jobs | Internships | Resume | Interviews  
 Skills • Career Roadmaps • Free Sessions  
-Join NIVY Community ↓
+Join ASPIRE Community ↓
 
-**Bio link:** [CENTRAL NIVY LINK HUB]
+**Bio link:** [CENTRAL ASPIRE LINK HUB]
 
 ## Highlights
 
-1. START HERE — What NIVY is and who can join.
+1. START HERE — What ASPIRE is and who can join.
 2. 100% FREE — Full free community-service list.
 3. JOBS — Verified job-update process and application guidance.
 4. INTERNSHIPS — Internship information and safety.
@@ -41,8 +41,8 @@ Join NIVY Community ↓
 - Career options after BA, BCom and BSc.
 - What employers may expect beyond a degree.
 - Why accuracy, deadlines and communication matter.
-- What happens in a free NIVY career guidance session?
-- What is included in NIVY's 100% FREE community support?
+- What happens in a free ASPIRE career guidance session?
+- What is included in ASPIRE's 100% FREE community support?
 
 ### Carousels
 - 10 common challenges freshers face.
@@ -60,7 +60,7 @@ Join NIVY Community ↓
 - Career polls and questions.
 - Interview question of the day.
 - Resume mistake quiz.
-- Ask NIVY a career question.
+- Ask ASPIRE a career question.
 - Verified job-update teasers with source.
 - Free-session reminders and recaps.
 - Learning-resource highlights.
@@ -84,7 +84,7 @@ Join NIVY Community ↓
 
 ## CTA
 
-Join NIVY's 100% FREE Career & Placement Support Community: [COMMUNITY LINK].  
+Join ASPIRE's 100% FREE Career & Placement Support Community: [COMMUNITY LINK].  
 Register for free guidance: [REGISTRATION LINK].
 
 ## Visual and content guidance
