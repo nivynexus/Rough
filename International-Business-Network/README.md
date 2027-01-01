@@ -1,30 +1,31 @@
-# International Business Network – Nivy
+# International-Business-Network (Clean Name)
 
-This folder contains the complete documentation for **Nivy’s Global Business & Project Exchange Ecosystem**.
+This is the **clean-named** version of the Business Network documentation.
 
-## Purpose
-Nivy is not just another business directory or agency.  
-It is a **Free Business Opportunity Ecosystem** where:
+The original folder with all historical content + newly merged attraction content is:
 
-- Businesses join free
-- Post projects free
-- Exchange clients, projects & partnerships
-- Earn through referrals and collaborations
-- Access mega project opportunities
+**`International Business Netowrk`** (note the spelling variation in the folder name)
 
-## Folder Structure
+## Recommended Starting Points (in the main folder)
 
-| Folder | Content |
-|--------|---------|
-| `01-OVERVIEW` | Overall ecosystem vision and positioning |
-| `02-MEGA-OFFERS` | High-impact business attraction schemes (₹1 Cr, $100K, Founding Partners etc.) |
-| `03-FREE-ECOSYSTEM` | Free benefits, project posting incentives & growth loop |
-| `04-CREDITS-REWARDS` | Credit economy and Business Reward Levels |
-| `05-MEDIATOR-PROGRAM` | Global Business Ambassador / Mediator Network with lifetime-style commissions |
-| `06-MASTER-CAMPAIGN` | Master positioning and campaign messages |
-| `07-HOW-IT-WORKS` | Complete working model summary |
+| File | Description |
+|------|-------------|
+| `International Business Netowrk/02-COMMUNITY-BENEFITS/high-impact-business-offers-and-campaigns.md` | Mega Offers & Campaigns |
+| `International Business Netowrk/02-COMMUNITY-BENEFITS/free-business-growth-project-exchange.md` | Free Ecosystem + Project Posting |
+| `International Business Netowrk/02-COMMUNITY-BENEFITS/credit-and-rewards-system.md` | Credits System |
+| `International Business Netowrk/05-CONTRIBUTION-AND-PRIVILEGES/global-business-ambassador-program.md` | Mediator / Ambassador Program |
+| `International Business Netowrk/01-STRATEGY/how-the-nivy-business-model-works.md` | Complete Working Model |
+| `International Business Netowrk/01-STRATEGY/nivy-global-business-ecosystem-overview.md` | Ecosystem Overview |
 
-## Core Philosophy
-**Join Free. Post Free. Access Projects. Grow Forever.**
+## This Clean Folder Contains
+Focused, ready-to-use versions of:
+- Overview
+- Mega Offers
+- Free Ecosystem
+- Credits & Rewards
+- Mediator Program
+- Master Campaign
+- How It Works
 
-Big opportunity hooks + Zero investment entry + Real value + Recurring commissions = Self-growing ecosystem.
+**Core Philosophy**  
+Join Free. Post Free. Access Projects. Grow Forever.
