@@ -45,3 +45,7 @@ Replace [Official Website], [Official Email], [Membership Link], [Project Form],
 - State exact free features and any paid terms.
 - Respect consent, privacy, opt-outs, group rules and applicable marketing requirements.
 - Review content when offers, forms, operating processes or official links change.
+
+## Account and asset setup
+
+- [Platform Account Setup & Page / Channel Requirements](platform-account-setup-and-page-channel-requirements.md) — explains which login/account is needed, which Page/Channel/Group is created inside it, and the recommended setup order.
