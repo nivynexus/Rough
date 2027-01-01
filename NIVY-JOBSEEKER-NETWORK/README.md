@@ -1,6 +1,6 @@
-# Aspire — Jobs & Career Network (working public brand)
+# ASPIRE | Jobs & Career Network
 
-**Current public-facing name for the jobs and career initiative:** **Aspire**  
+**Current public-facing name for the jobs and career initiative:** **ASPIRE**  
 **Descriptor:** Jobs & Career Network  
 **Tagline:** Discover. Develop. Achieve.  
 **Brand reference:** [Nexus & Aspire — Working Brand Architecture](../00-BRAND-IDENTITY/nexus-aspire-brand-architecture.md)
