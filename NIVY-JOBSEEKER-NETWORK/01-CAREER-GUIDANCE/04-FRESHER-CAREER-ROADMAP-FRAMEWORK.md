@@ -1,6 +1,6 @@
 # Fresher Career Roadmap Framework
 
-This framework should be used for every career track in Nivy Jobseeker Network.
+This framework should be used for every career track in ASPIRE | Jobs & Career Network.
 
 ## 1. Candidate discovery
 Capture:
