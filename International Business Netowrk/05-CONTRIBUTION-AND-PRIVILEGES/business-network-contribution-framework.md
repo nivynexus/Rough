@@ -1,4 +1,4 @@
-# Nivy International Business Network — Contribution Framework
+# NEXUS | Global Business Network — Contribution Framework
 
 **Status:** Working proposal for the Business Network pilot. Recognition and privilege mechanisms require separate approval before implementation.
 
