@@ -2,11 +2,11 @@
 
 ## A. WhatsApp Channel
 
-**Name:** NIVY Jobs & Career Guidance — FREE Updates
+**Name:** ASPIRE Jobs & Career Guidance — FREE Updates
 
 ### Description
 
-Welcome to NIVY Jobs & Career Guidance!
+Welcome to ASPIRE Jobs & Career Guidance!
 
 Follow one central channel for **100% FREE career guidance updates and useful job-related information** for students, freshers and jobseekers.
 
@@ -22,7 +22,7 @@ Follow one central channel for **100% FREE career guidance updates and useful jo
 - Job-search guidance.
 - Fake job and recruitment fraud awareness.
 
-We cover multiple career domains through one central NIVY platform.
+We cover multiple career domains through one central ASPIRE platform.
 
 Join the main community: [COMMUNITY LINK]  
 Register as a jobseeker: [REGISTRATION LINK]  
@@ -40,15 +40,15 @@ No channel-following fee. No job or placement guarantee. Always verify opportuni
 
 ## B. WhatsApp Community
 
-**Name:** NIVY Career & Placement Support Community
+**Name:** ASPIRE Career & Placement Support Community
 
 ### Description
 
-Welcome to NIVY Career & Placement Support Community!
+Welcome to ASPIRE Career & Placement Support Community!
 
 This is a central community for students, freshers, graduates and jobseekers across multiple career domains.
 
-If you are facing job-search difficulties, career confusion, interview rejections, lack of practical experience or uncertainty about which skills to learn, NIVY aims to provide useful guidance and learning support.
+If you are facing job-search difficulties, career confusion, interview rejections, lack of practical experience or uncertainty about which skills to learn, ASPIRE aims to provide useful guidance and learning support.
 
 **The community is FREE to join. Listed community services are FREE:**
 - Career guidance and career-roadmap support.
@@ -81,7 +81,7 @@ Do not create all subgroups if they cannot be moderated. Start with announcement
 
 ### Welcome message
 
-Welcome to NIVY Career & Placement Support Community!
+Welcome to ASPIRE Career & Placement Support Community!
 
 The listed community guidance, learning support and announced free sessions are free.
 
