@@ -1,4 +1,4 @@
-# Nivy International Business Network — Business Partner Outreach Sequence
+# NEXUS | Global Business Network — Business Partner Outreach Sequence
 
 **Audience:** Business owners, founders, agency leaders, managing partners, and professional service firms.  
 **Primary entry offer:** Explore outsourcing and delivery-partner opportunities with Nivy.  
@@ -27,7 +27,7 @@ This is an initial capability assessment, not a commitment to accept work. Any s
 
 Best regards,  
 {{SenderName}}  
-Nivy International Business Network  
+NEXUS | Global Business Network  
 {{NivyWebsite}}
 
 ---
@@ -71,7 +71,7 @@ We will contact you if a suitable requirement arises or if clarification is need
 
 Best regards,  
 {{SenderName}}  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ---
 
@@ -98,11 +98,11 @@ Best regards,
 
 ## Email 5 — Day 15: Introduce the Business Network
 
-**Subject:** An Invitation to Nivy International Business Network
+**Subject:** An Invitation to NEXUS | Global Business Network
 
 Hi {{FirstName}},
 
-I would also like to introduce **Nivy International Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
+I would also like to introduce **NEXUS | Global Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
 
 It is being developed for business owners and companies who want to:
 - Discover new business and client opportunities.
@@ -124,13 +124,13 @@ Membership is voluntary. Businesses may work with Nivy on outsourcing or partner
 
 Best regards,  
 {{SenderName}}  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ---
 
 ## Email 6 — Day 22: Final follow-up
 
-**Subject:** Final Follow-up — Nivy Business Network
+**Subject:** Final Follow-up — NEXUS | Global Business Network
 
 Hi {{FirstName}},
 
@@ -152,7 +152,7 @@ If none of these is a priority at the moment, no problem at all. Thank you for y
 
 Best regards,  
 {{SenderName}}  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ---
 
