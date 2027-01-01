@@ -8,7 +8,7 @@ Business-owner network for business growth, referrals, outsourcing, collaboratio
 
 1. [01 — Business Guidance](01-BUSINESS-GUIDANCE/) ← **New** (Problems + Why businesses fail + Guidance session + Opportunity mapping)
 2. [01 — Strategy](01-STRATEGY/)
-3. [02 — Community Benefits](02-COMMUNITY-BENEFITS/)
+3. [02 — Community Benefits](02-COMMUNITY-BENEFITS/) — includes [High-Impact Business Offers & Viral Acquisition Campaigns](02-COMMUNITY-BENEFITS/high-impact-business-offers-and-campaigns.md)
 4. [03 — Forms & Onboarding](03-FORMS-AND-ONBOARDING/)
 5. [04 — Community Structure](04-COMMUNITY-STRUCTURE/)
 6. [05 — Contribution & Privileges](05-CONTRIBUTION-AND-PRIVILEGES/)
