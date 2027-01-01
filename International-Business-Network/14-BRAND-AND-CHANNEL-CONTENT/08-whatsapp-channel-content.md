@@ -1,13 +1,13 @@
-# WhatsApp Channel Content Pack — Nivy International Business Network
+# WhatsApp Channel Content Pack — NEXUS | Global Business Network
 
 ## Channel name
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## Channel description
 Global business projects, client and partner discovery, outsourcing, white-label collaborations and Nivy network updates. Connect, collaborate and explore opportunities.
 
 ## Pinned welcome update
-Welcome to the official Nivy International Business Network channel.
+Welcome to the official NEXUS | Global Business Network channel.
 
 Nivy connects businesses, entrepreneurs, agencies and service providers to explore project opportunities, discover potential clients and delivery partners, share eligible business requirements, and build outsourcing and white-label collaborations.
 
@@ -34,7 +34,7 @@ Opportunities depend on verification, availability and suitability. Following th
 ### Update 1 — Network introduction
 Your business can grow through the right project, client or delivery partnership.
 
-Nivy International Business Network brings businesses and service providers together to explore opportunities, outsourcing, white-label collaboration and business relationships.
+NEXUS | Global Business Network brings businesses and service providers together to explore opportunities, outsourcing, white-label collaboration and business relationships.
 
 Join: [Link]
 
