@@ -1,11 +1,11 @@
 # LinkedIn Company Page Setup
 
-**Page name:** NIVY Job & Career Guidance  
+**Page name:** ASPIRE Job & Career Guidance  
 **Proposed tagline:** 100% FREE Career Guidance | Job Readiness | Learning Support for Students, Freshers & Jobseekers.
 
 ## About
 
-NIVY Job & Career Guidance aims to help students, freshers and jobseekers understand the employment market, explore career opportunities and become better prepared for professional work.
+ASPIRE Job & Career Guidance aims to help students, freshers and jobseekers understand the employment market, explore career opportunities and become better prepared for professional work.
 
 Many candidates face challenges such as repeated job-application rejections, lack of practical experience, unclear career direction, irrelevant courses, weak communication and limited access to reliable career guidance.
 
@@ -30,7 +30,7 @@ IT & Computer Science | Digital Marketing | Accounting & Finance | Technical Car
 
 We welcome professional engagement with employers, recruiters, educational institutions, training institutes and individuals who support career development.
 
-Join the central NIVY community: [COMMUNITY LINK]  
+Join the central ASPIRE community: [COMMUNITY LINK]  
 Website: [WEBSITE LINK]  
 Contact: [OFFICIAL EMAIL]
 
@@ -55,7 +55,7 @@ Use professional, helpful and evidence-aware writing. Avoid exaggerated salary f
 
 ## Suggested featured links
 
-- NIVY Website.
+- ASPIRE Website.
 - Free Community Join Link.
 - Jobseeker Registration.
 - Free Guidance Session Registration.
