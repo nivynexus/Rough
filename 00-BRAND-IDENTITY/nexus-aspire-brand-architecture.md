@@ -8,8 +8,8 @@ The two initiatives should have distinct brands, while each brand keeps one cons
 
 | Initiative | Short brand name | Descriptor | Tagline |
 |---|---|---|---|
-| International business network | **Nexus** | **Global Business Network** | **Connect. Collaborate. Grow.** |
-| Jobs and career network | **Aspire** | **Jobs & Career Network** | **Discover. Develop. Achieve.** |
+| International business network | **NEXUS** | **Global Business Network** | **Connect. Collaborate. Grow.** |
+| Jobs and career network | **ASPIRE** | **Jobs & Career Network** | **Discover. Develop. Achieve.** |
 
 The short name is the brand. The descriptor explains what the platform does. The tagline communicates the promise or spirit. Do not make the descriptor or tagline part of every account name.
 
@@ -17,8 +17,8 @@ The short name is the brand. The descriptor explains what the platform does. The
 
 Use the same brand name on all platforms wherever the platform allows it. Do not invent a different community name for each channel.
 
-- Business brand: **Nexus**
-- Career brand: **Aspire**
+- Business brand: **NEXUS**
+- Career brand: **ASPIRE**
 
 Where a platform requires distinguishing an asset type, use a simple suffix only if needed, for example **Nexus Official** for an official broadcast channel or **Nexus Community** for a discussion group. Prefer the plain brand name when possible. Put the descriptor in the About/Bio/description field rather than lengthening the account name.
 
@@ -38,13 +38,13 @@ This is a naming plan, not a requirement to create every asset immediately. Crea
 
 ## 4. Page, group and channel roles
 
-### Nexus
+### NEXUS
 
 - **Official Page / public profiles:** Brand introduction, business updates, approved opportunity announcements, partnership stories, educational content and calls to action.
 - **Community Group / discussion space:** Business introductions, relevant discussions, project and outsourcing requirements, partner discovery, referrals and collaboration.
 - **Broadcast channels:** Curated announcements and verified updates; use a separate discussion space when conversation is needed.
 
-### Aspire
+### ASPIRE
 
 - **Official Page / public profiles:** Job and career updates, career guidance, free-session announcements, skill-development content, hiring information and official notices.
 - **Community Group / discussion space:** Jobseeker questions, resume and interview discussions, career exploration, peer support and moderated learning activities.
