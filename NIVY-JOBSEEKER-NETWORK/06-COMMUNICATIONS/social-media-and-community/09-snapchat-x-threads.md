@@ -2,15 +2,15 @@
 
 ## A. Snapchat
 
-**Display name:** NIVY Career Guidance  
-**Proposed public profile:** NIVY Career Guidance (confirm availability).
+**Display name:** ASPIRE Career Guidance  
+**Proposed public profile:** ASPIRE Career Guidance (confirm availability).
 
 ### Bio
 
 100% FREE Career Guidance  
 Jobs • Skills • Interviews • Career Tips  
 For Students & Freshers  
-Learn & Grow with NIVY
+Learn & Grow with ASPIRE
 
 ### Content
 
@@ -28,7 +28,7 @@ Keep videos short, readable and captioned. Do not post unverified job screenshot
 
 ## B. X
 
-**Display name:** NIVY Job & Career Guidance  
+**Display name:** ASPIRE Job & Career Guidance  
 **Proposed handle:** @NIVYCareerGuidance (check availability).
 
 ### Bio
@@ -49,7 +49,7 @@ Keep videos short, readable and captioned. Do not post unverified job screenshot
 
 ## C. Threads
 
-**Display name:** NIVY Career & Job Guidance  
+**Display name:** ASPIRE Career & Job Guidance  
 **Proposed handle:** @NIVYCareerGuidance (check availability).
 
 ### Bio
@@ -69,6 +69,6 @@ Helping students, freshers and jobseekers move forward with 100% FREE career gui
 
 ### Cross-platform CTA
 
-Join the NIVY Career & Placement Support Community: [COMMUNITY LINK].
+Join the ASPIRE Career & Placement Support Community: [COMMUNITY LINK].
 
 The listed community services are free. No job or placement guarantee.
