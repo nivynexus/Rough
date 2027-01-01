@@ -10,7 +10,7 @@
 1. **NIVY Career & Job Success Guidance Session** (primary)  
    Right direction · Job search · Career growth
 2. NIVY Career Direction & Job Opportunity Session
-3. NIVY Job Search & Career Development Workshop
+3. ASPIRE | Jobs & Career Network Search & Career Development Workshop
 4. NIVY Career Restart & Job Readiness Program (for longer unemployment)
 
 ---
