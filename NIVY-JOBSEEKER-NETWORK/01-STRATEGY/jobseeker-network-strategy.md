@@ -1,11 +1,11 @@
-# Nivy Job & Career Guidance — Jobseeker Network Strategy
+# ASPIRE | Jobs & Career Network — Jobseeker Network Strategy
 
 **Status:** Working strategy baseline for pilot; operational, legal and partner details require validation.
 **Audience:** Indian students, 12th-pass candidates, graduates, freshers, early-career candidates and jobseekers who need career direction or job-readiness support.
 
 ## 1. Purpose
 
-Nivy Job & Career Guidance is a career-support and jobseeker development initiative. It helps candidates understand career options, identify skill gaps, prepare for recruitment, find credible opportunities and build workplace readiness.
+ASPIRE | Jobs & Career Network is a career-support and jobseeker development initiative. It helps candidates understand career options, identify skill gaps, prepare for recruitment, find credible opportunities and build workplace readiness.
 
 It is not simply a job-posting group and must not be presented as a guaranteed placement service.
 
