@@ -49,7 +49,7 @@ Phase 5 — Upgrade only when justified: add a CRM when Sheets are no longer rel
 Do not scale paid campaigns or make high-value project claims until offers and conditions are clear; landing pages/forms work; project moderation and response handling are reliable; review owners exist; written commercial terms/dispute routes exist; privacy/consent/opt-out are tested; and delivery capacity is sufficient.
 
 ## KPI dashboard
-Track by funnel, country, campaign and source: reach, sessions, CTA clicks, enquiries, forms, qualified/approved businesses, active members, member contributions, response time, active verified businesses, capable partners, qualified project value, provider responses, proposals, contracted value, delivered value, collected Nivy revenue, project margin, repeat business, ambassador-attributed businesses and eligible revenue, complaints, opt-outs and disputes.
+Track by funnel, country, campaign and source: reach, sessions, CTA clicks, enquiries, forms, qualified/approved businesses, active members, member contributions, response time, active verified businesses, capable partners, qualified project value, provider responses, proposals, contracted value, delivered value, collected Nexus revenue, project margin, repeat business, ambassador-attributed businesses and eligible revenue, complaints, opt-outs and disputes.
 
 Never report pipeline value as secured revenue. Separate opportunity value, contracted value, delivered value and collected revenue.
 
