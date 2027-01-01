@@ -1,4 +1,6 @@
-# Platform-Wise Content Library — Nivy International Business Network
+# Platform-Wise Content Library — Nexus (working public brand)
+
+**Current brand reference:** [Nexus & Aspire — Working Brand Architecture](../00-BRAND-IDENTITY/nexus-aspire-brand-architecture.md). Use **Nexus** as the public-facing business brand name; the descriptor is **Global Business Network**. Legacy Nivy-branded copy below is not automatically renamed and should be refreshed before publication.
 
 This folder contains separate, ready-to-adapt content packs for each major platform. The two master documents remain the source of truth for brand positioning and distribution rules.
 
