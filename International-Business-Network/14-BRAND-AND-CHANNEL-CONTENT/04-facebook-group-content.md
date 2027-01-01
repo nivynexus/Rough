@@ -1,10 +1,10 @@
-# Facebook Group Content Pack — Nivy International Business Network
+# Facebook Group Content Pack — NEXUS | Global Business Network
 
 ## Group name
-Nivy International Business Network — Global Projects & Partnerships
+NEXUS | Global Business Network — Global Projects & Partnerships
 
 ## Group description
-Welcome to Nivy International Business Network, a professional space for business owners, entrepreneurs, agencies, consultants and service providers to connect and explore business growth opportunities.
+Welcome to NEXUS | Global Business Network, a professional space for business owners, entrepreneurs, agencies, consultants and service providers to connect and explore business growth opportunities.
 
 Use this group to introduce your business, discover potential clients and partners, explore project and outsourcing requirements, build white-label collaborations, and exchange useful business knowledge.
 
@@ -35,7 +35,7 @@ Do not request passwords, sensitive personal data or confidential business docum
 10. **Report concerns:** Send suspicious activity to [Official Admin Contact].
 
 ## Pinned welcome post
-Welcome to the Nivy International Business Network group.
+Welcome to the NEXUS | Global Business Network group.
 
 This group is for businesses that want to discover opportunities and grow through collaboration.
 
