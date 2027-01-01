@@ -42,7 +42,9 @@ Every new business receives:
 
 **Post Projects. Earn Credits.**
 
-Example reward structure:
+This is the most important part of the ecosystem. Businesses must have a real reason to post their projects.
+
+### Suggested Reward Structure
 
 | Activity                        | Credits |
 |--------------------------------|---------|
@@ -52,7 +54,7 @@ Example reward structure:
 | Verified project approval      | +50     |
 | Successful project completion  | +100    |
 
-**What credits unlock:**
+### What Credits Unlock
 - More project applications
 - Featured business promotions
 - Additional project listings
@@ -60,8 +62,8 @@ Example reward structure:
 - Priority partner matching
 
 **Example Flow:**  
-A Digital Marketing Agency needs a website → posts project on Nivy → earns credits.  
-A Web Development Company gets the work → uses its own credits on other projects.
+A Digital Marketing Agency needs a website → posts the project on Nivy → earns credits.  
+A Web Development Company gets the work → uses its own credits to apply on other projects.
 
 ---
 
@@ -75,13 +77,16 @@ A Web Development Company gets the work → uses its own credits on other projec
 | Successful referral        | 100     |
 | Verified project completion| 100     |
 
-Example: Applying to one project costs 20 credits.
+Example: Applying to one project costs ~20 credits.
 
 This creates two powerful incentives:
 1. Businesses want to post projects (to earn credits)
 2. Businesses want to apply to other projects (using credits)
 
-**Important:** Balance earning vs spending. Fake projects, duplicate accounts and self-referrals must not be rewarded.
+**Important Rules:**
+- Earning and spending must stay balanced
+- Fake projects, duplicate accounts and self-referrals must not be rewarded
+- Only verified / genuine activity should earn credits
 
 ---
 
@@ -132,11 +137,11 @@ This creates two powerful incentives:
 
 ## 5. Nivy Business Reward Levels
 
-| Level                  | Benefits |
-|------------------------|----------|
-| **Starter Business**   | Free registration, profile, basic project access, welcome credits |
-| **Active Business**    | Regular project posting, extra credits, enhanced visibility, partner introductions |
-| **Growth Business**    | Priority matching, promotional benefits, additional collaboration privileges |
+| Level                      | Benefits |
+|----------------------------|----------|
+| **Starter Business**       | Free registration, profile, basic project access, welcome credits |
+| **Active Business**        | Regular project posting, extra credits, enhanced visibility, partner introductions |
+| **Growth Business**        | Priority matching, promotional benefits, additional collaboration privileges |
 | **Elite Business Partner** | Exclusive project invitations, featured status, joint venture introductions, special rewards |
 
 Levels rise through **genuine contribution** (project posting, referrals, completions, good conduct) — not only by spending money.
@@ -156,7 +161,7 @@ Levels rise through **genuine contribution** (project posting, referrals, comple
 
 ---
 
-## Additional Launch Offers (Use only when capacity exists)
+## 7. Additional Launch Offers (Use only when capacity exists)
 
 - First 1,000 Projects Free
 - Free Business Promotion Month
@@ -166,3 +171,5 @@ Levels rise through **genuine contribution** (project posting, referrals, comple
 - Free International Partner Discovery
 - Project Completion Bonus
 - Free Business Learning Pass
+
+These should only be announced when real capacity and clear rules exist.
