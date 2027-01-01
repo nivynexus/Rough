@@ -44,6 +44,7 @@ See:
 | 11-TECH-STACK-AND-AUTOMATION | Lean software choices, data flow, later automation and security |
 | 12-OPERATIONS-AND-IMPLEMENTATION | Roles, SOPs, launch phases and KPIs |
 | 13-PLATFORM-EVALUATION | Community and open-source project/tender portal comparison |
+| 14-BRAND-AND-CHANNEL-CONTENT | Master brand identity, attraction messages and platform-specific content guidance |
 
 ## Start here
 
@@ -55,6 +56,7 @@ See:
 6. 13-PLATFORM-EVALUATION/community-and-project-portal-options.md
 7. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
 8. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
+9. 14-BRAND-AND-CHANNEL-CONTENT/master-brand-and-channel-content.md
 
 ## Operating principles
 
