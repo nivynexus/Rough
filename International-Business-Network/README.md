@@ -1,31 +1,49 @@
-# International-Business-Network (Nivy)
+# Nivy International Business Network
 
-**This is the main and only active folder** for Nivy’s International Business Network documentation.
+**Main active folder** for Nivy International Business Network documentation. The older folder with the spelling variation, International Business Netowrk, is a legacy source; use this correctly named folder for current work.
 
-The previous folder with spelling variation (`International Business Netowrk`) has been marked as archived. Please use this folder going forward.
+## Core philosophy
 
-## Core Philosophy
-**Join Free. Post Free. Access Projects. Grow Forever.**
+**Join Free. Post Free. Access Projects. Grow Together.**
 
-Big opportunity hooks + Zero investment entry + Real value + Recurring commissions = Self-growing ecosystem.
+Big opportunity hooks + accessible entry + real business value + trusted partnerships + accountable delivery. Project access, client wins, income, and commissions are not guaranteed.
 
-## Folder Structure
+## Folder structure
 
-| Folder | Content |
-|--------|---------|
-| `00-OVERVIEW` | Vision, 3 networks, positioning |
-| `01-STRATEGY` | How the model works + core strategy |
-| `02-COMMUNITY-BENEFITS` | Mega Offers & High-Impact Campaigns |
-| `03-FREE-ECOSYSTEM-AND-CREDITS` | Free benefits, Project posting rewards, Credit system |
-| `04-MEDIATOR-PROGRAM` | Global Business Ambassador / Mediator Network |
-| `05-COLLABORATION` | Project exchange & partnership frameworks |
-| `06-ONBOARDING` | Forms, membership, onboarding |
-| `07-IMPLEMENTATION` | Roadmaps & trackers |
-| `99-ARCHIVE` | Old / superseded material |
+| Folder | Purpose |
+|---|---|
+| 00-OVERVIEW | Ecosystem vision and positioning |
+| 01-STRATEGY | Business model and strategic direction |
+| 02-COMMUNITY-BENEFITS | Business attraction offers and campaign concepts |
+| 02-MEGA-OFFERS | High-impact offer and campaign design |
+| 03-FREE-ECOSYSTEM-AND-CREDITS | Free business growth exchange and credits |
+| 03-FREE-ECOSYSTEM | Free ecosystem benefits |
+| 04-CREDITS-REWARDS | Credit and rewards framework |
+| 04-MEDIATOR-PROGRAM | Global Business Ambassador / Mediator program |
+| 05-MEDIATOR-PROGRAM | Supporting mediator material |
+| 06-MASTER-CAMPAIGN | Master campaign positioning |
+| 07-HOW-IT-WORKS | End-to-end ecosystem workflow |
+| 08-ACQUISITION-AND-FUNNELS | Four acquisition funnels and CRM routing |
+| 09-CHANNEL-STRATEGY | India and international channel plan |
+| 10-WEBSITE-AND-PORTALS | Website pages, forms, landing pages, portal roadmap |
+| 11-TECH-STACK-AND-AUTOMATION | Software choices, data flow, automation and security |
+| 12-OPERATIONS-AND-IMPLEMENTATION | Roles, SOPs, launch phases and KPIs |
 
-## Start Here
-1. `00-OVERVIEW/nivy-global-business-ecosystem.md`
-2. `02-COMMUNITY-BENEFITS/high-impact-business-attraction-schemes.md`
-3. `03-FREE-ECOSYSTEM-AND-CREDITS/free-business-growth-project-exchange.md`
-4. `04-MEDIATOR-PROGRAM/global-business-ambassador-program.md`
-5. `01-STRATEGY/how-the-nivy-business-model-works.md`
+## Start here
+
+1. 00-OVERVIEW/nivy-global-business-ecosystem.md
+2. 02-MEGA-OFFERS/high-impact-business-attraction-schemes.md
+3. 08-ACQUISITION-AND-FUNNELS/README.md
+4. 09-CHANNEL-STRATEGY/india-and-international-channel-plan.md
+5. 10-WEBSITE-AND-PORTALS/website-pages-and-conversion-specification.md
+6. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
+7. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
+
+## Operating principles
+
+- Use separate funnels for business membership, outsourcing partners, ambassadors, and project submissions.
+- Keep India and international campaigns distinct while using one central CRM and operating model.
+- Use one central website with audience-specific landing pages before considering separate domains.
+- Treat Odoo as the preferred CRM direction, Google Forms as the initial intake method, Circle as the preferred community candidate, and Activepieces as a proposed automation layer pending integration tests.
+- Do not claim guaranteed projects, clients, income, or commissions. Verify and clearly label any large project-value campaign claim.
+- Respect privacy, consent, opt-outs, platform policies, written commercial terms, and local/cross-border legal requirements.
