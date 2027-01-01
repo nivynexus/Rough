@@ -1,4 +1,13 @@
-# Nivy International Network
+# Aspire — Jobs & Career Network (working public brand)
+
+**Current public-facing name for the jobs and career initiative:** **Aspire**  
+**Descriptor:** Jobs & Career Network  
+**Tagline:** Discover. Develop. Achieve.  
+**Brand reference:** [Nexus & Aspire — Working Brand Architecture](../00-BRAND-IDENTITY/nexus-aspire-brand-architecture.md)
+
+> This README and much of the material below are legacy Nivy International Network / freelancer-network planning documents. The Aspire name is a working public-brand decision for the job and career initiative; it does not mean all legacy content has been converted into an Aspire-specific operating plan.
+
+# Legacy Nivy International Network — Master Blueprint
 
 **Working title:** Nivy International Network  
 **Status:** Rough master blueprint — agreed core direction; implementation and policy approvals pending  
