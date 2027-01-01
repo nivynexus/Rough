@@ -1,15 +1,15 @@
 # YouTube Channel Setup
 
-**Channel name:** NIVY Job & Career Guidance  
+**Channel name:** ASPIRE Job & Career Guidance  
 **Proposed handle:** @NIVYJobCareerGuidance (check availability).
 
 ## Channel About
 
-Welcome to NIVY Job & Career Guidance!
+Welcome to ASPIRE Job & Career Guidance!
 
 Are you a student, fresher or jobseeker struggling to find the right career direction? Are you applying for jobs without receiving interview calls? Have you completed courses but still feel unsure about practical skills and employer expectations? Are you facing repeated interview rejections?
 
-NIVY aims to help you understand career options, job-search methods and workplace expectations through **100% FREE community career guidance, learning support and job-readiness activities.**
+ASPIRE aims to help you understand career options, job-search methods and workplace expectations through **100% FREE community career guidance, learning support and job-readiness activities.**
 
 ### What you can learn here
 - Career guidance and career roadmaps.
@@ -25,7 +25,7 @@ NIVY aims to help you understand career options, job-search methods and workplac
 ### Career domains
 IT & Computer Science; Digital Marketing; Accounting & Finance; Technical Careers; Business & Management; Sales & Marketing; HR & Administration and other professional fields.
 
-Subscribe and join the central NIVY community: [COMMUNITY LINK]  
+Subscribe and join the central ASPIRE community: [COMMUNITY LINK]  
 Jobseeker registration: [REGISTRATION LINK]  
 Website: [WEBSITE LINK]
 
@@ -33,7 +33,7 @@ Website: [WEBSITE LINK]
 
 ## Playlists
 
-1. Start Here — NIVY Career Guidance.
+1. Start Here — ASPIRE Career Guidance.
 2. Why Freshers Struggle to Get Hired.
 3. Career Options After 12th.
 4. Career Options After BA.
@@ -79,14 +79,14 @@ Website: [WEBSITE LINK]
 11. Communication aur workplace behaviour ki preparation.
 12. Career choose karne se pehle kaun-se questions poochhein?
 13. Job description aur eligibility kaise samjhein?
-14. Free NIVY community mein kya milta hai?
+14. Free ASPIRE community mein kya milta hai?
 15. Free career guidance session mein kya cover hota hai?
 
 ## Video description template
 
-In this video, NIVY explains [TOPIC] for students, freshers and jobseekers.
+In this video, ASPIRE explains [TOPIC] for students, freshers and jobseekers.
 
-**NIVY's listed community guidance and announced free sessions are FREE.**
+**ASPIRE's listed community guidance and announced free sessions are FREE.**
 
 Join the community: [LINK]  
 Register: [LINK]  
