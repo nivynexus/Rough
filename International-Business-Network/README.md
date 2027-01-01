@@ -46,6 +46,10 @@ See:
 | 13-PLATFORM-EVALUATION | Community and open-source project/tender portal comparison |
 | 14-BRAND-AND-CHANNEL-CONTENT | Master brand identity, platform-wise ready-to-publish content packs, and distribution guidance |
 
+## Brand identity
+
+- [Nexus & Aspire — Working Brand Architecture](../00-BRAND-IDENTITY/nexus-aspire-brand-architecture.md) — current working public names, descriptors, taglines, consistent platform naming and Page/Group/Channel roles.
+
 ## Start here
 
 1. 00-OVERVIEW/nivy-global-business-ecosystem.md
@@ -56,10 +60,11 @@ See:
 6. 13-PLATFORM-EVALUATION/community-and-project-portal-options.md
 7. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
 8. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
-9. 14-BRAND-AND-CHANNEL-CONTENT/master-brand-and-channel-content.md
-10. 14-BRAND-AND-CHANNEL-CONTENT/master-platform-placement-and-content-distribution-guide.md
-11. 14-BRAND-AND-CHANNEL-CONTENT/13-platform-content-index.md
-12. 14-BRAND-AND-CHANNEL-CONTENT/platform-account-setup-and-page-channel-requirements.md
+9. ../00-BRAND-IDENTITY/nexus-aspire-brand-architecture.md
+10. 14-BRAND-AND-CHANNEL-CONTENT/master-brand-and-channel-content.md
+11. 14-BRAND-AND-CHANNEL-CONTENT/master-platform-placement-and-content-distribution-guide.md
+12. 14-BRAND-AND-CHANNEL-CONTENT/13-platform-content-index.md
+13. 14-BRAND-AND-CHANNEL-CONTENT/platform-account-setup-and-page-channel-requirements.md
 
 ## Operating principles
 
