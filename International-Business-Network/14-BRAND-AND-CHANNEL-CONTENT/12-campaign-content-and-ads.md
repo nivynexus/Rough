@@ -1,4 +1,4 @@
-# Campaign & Advertising Content Pack — Nivy International Business Network
+# Campaign & Advertising Content Pack — NEXUS | Global Business Network
 
 **Purpose:** Ready-to-adapt campaign concepts for paid and organic promotion. Each campaign should lead to a matching landing page and one primary CTA.
 
@@ -23,7 +23,7 @@
 ## Campaign 3 — Free-entry business network
 **Headline:** Bring Your Business Into a Wider Network.
 
-**Primary copy:** Introduce your company, connect with businesses, share eligible requirements and explore opportunities through Nivy International Business Network.
+**Primary copy:** Introduce your company, connect with businesses, share eligible requirements and explore opportunities through NEXUS | Global Business Network.
 
 **Creative line:** Join. Connect. Collaborate.  
 **CTA:** Join Nivy
@@ -53,7 +53,7 @@
 
 ## Ad creative variants
 **Short:** Explore Global Projects & Business Partnerships. Join Nivy.  
-**Medium:** Connect with businesses, discover project requirements and explore outsourcing and white-label partnerships through Nivy International Business Network.  
+**Medium:** Connect with businesses, discover project requirements and explore outsourcing and white-label partnerships through NEXUS | Global Business Network.  
 **Long:** Take your business beyond its existing network. Introduce your services, discover potential clients and delivery partners, share eligible requirements and explore collaboration across markets with Nivy.
 
 ## Landing page checklist
