@@ -2,7 +2,7 @@
 
 ## Primary Brand Positioning
 
-**NIVY GLOBAL BUSINESS ALLIANCE**  
+**NEXUS | GLOBAL BUSINESS NETWORK**  
 **Connect to Business. Access Projects. Create Wealth Together.**
 
 Become part of a network where businesses create opportunities for each other.
@@ -16,7 +16,7 @@ Become part of a network where businesses create opportunities for each other.
 - Exclusive Partner Rewards
 
 **Your Next Big Business Opportunity May Come From Another Business.**  
-Join Nivy. Exchange Opportunities. Grow Together.
+Join Nexus. Exchange Opportunities. Grow Together.
 
 ---
 
