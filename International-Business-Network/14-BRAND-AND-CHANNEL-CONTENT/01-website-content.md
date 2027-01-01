@@ -1,4 +1,4 @@
-# Nivy International Business Network — Website Content Pack
+# NEXUS | Global Business Network — Website Content Pack
 
 **Use:** Ready-to-adapt copy for the public website. Replace bracketed placeholders only with verified links and operational details.
 
@@ -41,7 +41,7 @@ Join Nivy, introduce your capabilities and explore new ways to collaborate.
 
 ## About page
 
-Nivy International Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem connecting businesses, entrepreneurs, agencies, service providers and professionals across industries and markets.
+NEXUS | Global Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem connecting businesses, entrepreneurs, agencies, service providers and professionals across industries and markets.
 
 We aim to make it easier for businesses to discover opportunities, connect with potential clients and partners, share project requirements, explore outsourcing and white-label collaborations, and expand their capabilities through business relationships.
 
