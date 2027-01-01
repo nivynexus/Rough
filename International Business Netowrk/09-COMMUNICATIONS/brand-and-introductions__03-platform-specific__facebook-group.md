@@ -1,6 +1,6 @@
 # Facebook Group Description
 
-Welcome to **Nivy International Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
+Welcome to **NEXUS | Global Business Network — Business Growth, Collaboration & Partnership Ecosystem**.
 
 A contribution-driven community for business owners, founders, agencies, companies, and professional service firms. Connect internationally, discover business opportunities, explore outsourcing and white-label partnerships, exchange referrals, discuss real business challenges, and build meaningful relationships.
 
