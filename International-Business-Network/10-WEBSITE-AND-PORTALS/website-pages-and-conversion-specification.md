@@ -1,13 +1,13 @@
 # Website, Landing Pages and Project Portal Specification
 
 ## Website role
-The Nivy website is the public source of truth. Social posts and outreach should link to a relevant page, not send every visitor to a generic form. Start with one website and one project portal on the same WordPress installation where practical.
+The Nexus website is the public source of truth. Social posts and outreach should link to a relevant page, not send every visitor to a generic form. Start with one website and one project portal on the same WordPress installation where practical.
 
 ## Recommended pages
 | Page | Audience | Primary action |
 |---|---|---|
 | Home | All | Choose a pathway |
-| How Nivy Works | All | Understand the ecosystem |
+| How Nexus Works | All | Understand the ecosystem |
 | Business Growth and Opportunities | Business owners | Submit growth enquiry |
 | Global Business Network | Business owners | Apply for membership |
 | Outsourcing and Delivery Partners | Agencies / providers | Submit capabilities |
@@ -17,7 +17,7 @@ The Nivy website is the public source of truth. Social posts and outreach should
 | Business Academy / Resources | Members and prospects | Explore resources |
 | Events and Webinars | All relevant audiences | Register |
 | Case Studies and Success Stories | Prospects | Request discussion |
-| About, Governance, Contact | All | Contact Nivy |
+| About, Governance, Contact | All | Contact Nexus |
 | Privacy, Terms, Disclosures | All | Review policies |
 
 ## Project portal MVP
@@ -40,7 +40,7 @@ Do not represent the MVP as a full e-procurement platform. Sealed/encrypted bids
 ## Landing page structure
 1. Audience-specific headline.
 2. Problem being addressed.
-3. What Nivy actually does.
+3. What Nexus actually does.
 4. Offer, eligibility and limitations.
 5. Process explained step by step.
 6. Evidence: verified examples, capability, partner standards or clearly labelled pilot status.
