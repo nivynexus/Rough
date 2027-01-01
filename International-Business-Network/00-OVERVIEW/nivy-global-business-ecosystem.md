@@ -21,7 +21,7 @@ Nivy is a **Global Business & Project Exchange Ecosystem** where businesses, med
 
 ## Core Positioning
 
-**NIVY GLOBAL BUSINESS ALLIANCE**  
+**NEXUS | GLOBAL BUSINESS NETWORK**  
 **Connect. Exchange. Collaborate. Earn. Grow.**
 
 A network where businesses discover projects, exchange customers, build partnerships and create new revenue opportunities.
