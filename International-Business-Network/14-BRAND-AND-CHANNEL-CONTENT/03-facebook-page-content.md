@@ -1,13 +1,13 @@
-# Facebook Page Content Pack — Nivy International Business Network
+# Facebook Page Content Pack — NEXUS | Global Business Network
 
 ## Page name
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## Intro
 Global business projects, clients, outsourcing and partnerships. Connect with businesses and explore collaboration opportunities.
 
 ## About
-Nivy International Business Network connects businesses, entrepreneurs, agencies and service providers to explore domestic and international project opportunities, discover potential clients and delivery partners, share eligible requirements, and build outsourcing, white-label and strategic collaborations.
+NEXUS | Global Business Network connects businesses, entrepreneurs, agencies and service providers to explore domestic and international project opportunities, discover potential clients and delivery partners, share eligible requirements, and build outsourcing, white-label and strategic collaborations.
 
 **Connect Globally. Discover Opportunities. Collaborate. Grow Together.**
 
@@ -16,10 +16,10 @@ Email: [Official Email]
 
 ## Cover image text
 **Connect Globally. Discover Projects. Expand Through Partnerships.**  
-Join Nivy International Business Network
+Join NEXUS | Global Business Network
 
 ## Pinned welcome post
-Welcome to Nivy International Business Network!
+Welcome to NEXUS | Global Business Network!
 
 Are you a business owner, entrepreneur, agency, consultant or service provider looking to expand your business connections?
 
@@ -47,7 +47,7 @@ Membership does not guarantee projects, clients, income or introductions. Verify
 ### Post — Introduce your business
 What does your business do, and what kind of partners are you looking for?
 
-Nivy International Business Network welcomes businesses, agencies, entrepreneurs and service providers interested in genuine project and partnership opportunities.
+NEXUS | Global Business Network welcomes businesses, agencies, entrepreneurs and service providers interested in genuine project and partnership opportunities.
 
 Introduce your company in the comments or register here: [Link]
 
