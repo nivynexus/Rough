@@ -1,8 +1,8 @@
-# Nivy International Business Network — Master Brand & Channel Content
+# NEXUS | Global Business Network — Master Brand & Channel Content
 
 **Document purpose:** The single source of truth for Nivy's public brand message and the content used to create or adapt its website, social pages, groups, channels, community spaces, email communication and campaigns.
 
-**Public name:** Nivy International Business Network  
+**Public name:** NEXUS | Global Business Network  
 **Descriptor:** Global Business Growth, Collaboration & Project Exchange Ecosystem  
 **Master tagline:** Connect Globally. Discover Opportunities. Collaborate. Grow Together.
 
@@ -10,7 +10,7 @@
 
 ## 1. Master positioning
 
-Nivy International Business Network is a global business growth, collaboration and project exchange ecosystem that helps businesses, entrepreneurs, agencies, service providers and professionals connect across industries and borders.
+NEXUS | Global Business Network is a global business growth, collaboration and project exchange ecosystem that helps businesses, entrepreneurs, agencies, service providers and professionals connect across industries and borders.
 
 The network is designed to help members discover relevant business opportunities, explore project requirements, connect with potential clients and delivery partners, build outsourcing and white-label relationships, exchange referrals and expand their capabilities through collaboration.
 
@@ -115,7 +115,7 @@ Joining does not automatically qualify a member for every opportunity. Verificat
 
 ## 7. Master About Us description
 
-Nivy International Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem created to connect businesses, entrepreneurs, agencies, service providers and professionals across industries and international markets.
+NEXUS | Global Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem created to connect businesses, entrepreneurs, agencies, service providers and professionals across industries and international markets.
 
 Our aim is to make it easier for businesses to discover opportunities, connect with potential clients and partners, share project requirements, explore outsourcing and white-label collaborations, and expand their capabilities through trusted business relationships.
 
@@ -125,13 +125,13 @@ Whether you are looking to grow your client network, find a reliable delivery pa
 
 ## 8. Master short description
 
-Nivy International Business Network connects businesses, entrepreneurs, agencies and service providers to explore global projects, discover clients and partners, share business requirements, and grow through outsourcing, white-label and strategic collaborations.
+NEXUS | Global Business Network connects businesses, entrepreneurs, agencies and service providers to explore global projects, discover clients and partners, share business requirements, and grow through outsourcing, white-label and strategic collaborations.
 
 ## 9. Master long description
 
 Looking to take your business beyond its current network?
 
-Nivy International Business Network brings businesses, entrepreneurs, agencies, consultants and service providers together to explore domestic and international opportunities.
+NEXUS | Global Business Network brings businesses, entrepreneurs, agencies, consultants and service providers together to explore domestic and international opportunities.
 
 Discover potential project opportunities, connect with businesses and delivery partners, share your project or outsourcing requirements, explore white-label partnerships and expand your services through collaboration.
 
@@ -143,7 +143,7 @@ Nivy is built around meaningful connections and practical collaboration—not ju
 
 ## 10. Master group description
 
-Welcome to Nivy International Business Network — a space for business owners, entrepreneurs, agencies, consultants and service providers to connect and explore business growth opportunities.
+Welcome to NEXUS | Global Business Network — a space for business owners, entrepreneurs, agencies, consultants and service providers to connect and explore business growth opportunities.
 
 Use this network to:
 - Introduce your business and services.
@@ -159,7 +159,7 @@ Membership does not guarantee projects, clients, income or business outcomes. Ve
 
 ## 11. Master business profile description
 
-Nivy International Business Network is a global business networking and collaboration ecosystem connecting companies, entrepreneurs, agencies and service providers. We support the discovery of project opportunities, business partners, outsourcing and white-label relationships, referrals and cross-border collaboration.
+NEXUS | Global Business Network is a global business networking and collaboration ecosystem connecting companies, entrepreneurs, agencies and service providers. We support the discovery of project opportunities, business partners, outsourcing and white-label relationships, referrals and cross-border collaboration.
 
 ## 12. Master email introduction
 
@@ -167,7 +167,7 @@ Nivy International Business Network is a global business networking and collabor
 
 Hello,
 
-We would like to introduce Nivy International Business Network, a global business growth, collaboration and project exchange ecosystem connecting businesses, agencies, entrepreneurs and service providers.
+We would like to introduce NEXUS | Global Business Network, a global business growth, collaboration and project exchange ecosystem connecting businesses, agencies, entrepreneurs and service providers.
 
 Nivy is designed to help businesses explore project opportunities, discover potential clients and delivery partners, share outsourcing requirements, build white-label relationships and expand their service capabilities through collaboration.
 
@@ -176,7 +176,7 @@ If your company is looking to grow its business network, explore international p
 You can learn more or express your interest through our official Nivy channels: [Website / Registration Link]
 
 Regards,  
-Nivy International Business Network  
+NEXUS | Global Business Network  
 [Official Email] | [Website] | [Contact Details]
 
 ## 13. Platform content map
@@ -276,7 +276,7 @@ Replace these placeholders only with verified official details:
 
 ## 17. Master closing message
 
-**Nivy International Business Network — Connect Globally. Discover Opportunities. Collaborate. Grow Together.**
+**NEXUS | Global Business Network — Connect Globally. Discover Opportunities. Collaborate. Grow Together.**
 
 Join a wider business network to introduce your capabilities, explore project opportunities, connect with potential clients and partners, share requirements, and build meaningful collaborations across markets.
 
