@@ -1,7 +1,7 @@
-# Instagram Content Pack — Nivy International Business Network
+# Instagram Content Pack — NEXUS | Global Business Network
 
 ## Profile
-**Name:** Nivy International Business Network  
+**Name:** NEXUS | Global Business Network  
 **Category:** Business service / Business community (choose the closest available accurate category)
 
 ## Bio
@@ -37,7 +37,7 @@ Slide 3: Connect with potential clients and delivery partners.
 Slide 4: Explore outsourcing and white-label partnerships.  
 Slide 5: Share eligible business requirements.  
 Slide 6: Grow through meaningful collaboration.  
-Slide 7: Join Nivy International Business Network — [Link in bio].
+Slide 7: Join NEXUS | Global Business Network — [Link in bio].
 
 Caption: Nivy connects businesses, agencies, entrepreneurs and service providers to explore projects and build partnerships. Opportunities depend on verification, availability and fit. Join through the link in bio.
 
@@ -61,13 +61,13 @@ Slide 6: Join Nivy — [Link in bio].
 ## Reel scripts
 
 ### Reel 1 — 20 seconds
-Voiceover: “Are you a business owner, agency or service provider? Your next growth opportunity may come through the right project or partnership. Nivy International Business Network helps businesses explore projects, discover delivery partners and build outsourcing and white-label collaborations. Connect globally. Grow together. Join through the link in bio.”
+Voiceover: “Are you a business owner, agency or service provider? Your next growth opportunity may come through the right project or partnership. NEXUS | Global Business Network helps businesses explore projects, discover delivery partners and build outsourcing and white-label collaborations. Connect globally. Grow together. Join through the link in bio.”
 
 ### Reel 2 — 20 seconds
-Voiceover: “Your business doesn't need to build every capability from scratch. Find complementary service providers, explore white-label partnerships and collaborate on suitable projects. Discover Nivy International Business Network.”
+Voiceover: “Your business doesn't need to build every capability from scratch. Find complementary service providers, explore white-label partnerships and collaborate on suitable projects. Discover NEXUS | Global Business Network.”
 
 ### Reel 3 — 15 seconds
-Voiceover: “Introduce your business. Share what you can deliver. Tell us what partners or opportunities you are looking for. Join Nivy International Business Network and explore business collaboration.”
+Voiceover: “Introduce your business. Share what you can deliver. Tell us what partners or opportunities you are looking for. Join NEXUS | Global Business Network and explore business collaboration.”
 
 ## Caption framework
 Hook → business problem/opportunity → Nivy's practical role → one CTA → qualification where relevant.
