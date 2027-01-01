@@ -59,6 +59,7 @@ See:
 9. 14-BRAND-AND-CHANNEL-CONTENT/master-brand-and-channel-content.md
 10. 14-BRAND-AND-CHANNEL-CONTENT/master-platform-placement-and-content-distribution-guide.md
 11. 14-BRAND-AND-CHANNEL-CONTENT/13-platform-content-index.md
+12. 14-BRAND-AND-CHANNEL-CONTENT/platform-account-setup-and-page-channel-requirements.md
 
 ## Operating principles
 
