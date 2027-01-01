@@ -1,13 +1,13 @@
-# Telegram Channel & Discussion Group Content Pack — Nivy International Business Network
+# Telegram Channel & Discussion Group Content Pack — NEXUS | Global Business Network
 
 ## Channel name
-Nivy International Business Network | Global Projects & Partnerships
+NEXUS | Global Business Network | Global Projects & Partnerships
 
 ## Channel description
 Updates on global business projects, partner discovery, outsourcing, white-label collaboration and Nivy network activities. Official links: [Website] | Join: [Membership Link].
 
 ## Pinned channel introduction
-Welcome to Nivy International Business Network.
+Welcome to NEXUS | Global Business Network.
 
 This channel shares official updates for businesses, entrepreneurs, agencies and service providers interested in project discovery, potential clients, delivery partners, outsourcing, white-label and strategic collaborations.
 
