@@ -1,8 +1,8 @@
 # LinkedIn Introduction
 
-**Nivy International Business Network | Business Growth, Collaboration & Partnership Ecosystem**
+**NEXUS | Global Business Network | Business Growth, Collaboration & Partnership Ecosystem**
 
-Nivy International Business Network brings together business owners, founders, agencies, companies, and professional service firms to build meaningful international relationships. Members can discover business opportunities, explore outsourcing and white-label partnerships, develop referral relationships, exchange knowledge, discuss business challenges, and explore strategic collaborations.
+NEXUS | Global Business Network brings together business owners, founders, agencies, companies, and professional service firms to build meaningful international relationships. Members can discover business opportunities, explore outsourcing and white-label partnerships, develop referral relationships, exchange knowledge, discuss business challenges, and explore strategic collaborations.
 
 ## Member benefits
 
