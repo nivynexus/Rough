@@ -57,6 +57,7 @@ See:
 7. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
 8. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
 9. 14-BRAND-AND-CHANNEL-CONTENT/master-brand-and-channel-content.md
+10. 14-BRAND-AND-CHANNEL-CONTENT/master-platform-placement-and-content-distribution-guide.md
 
 ## Operating principles
 
