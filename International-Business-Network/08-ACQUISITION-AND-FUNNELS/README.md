@@ -1,58 +1,60 @@
 # Acquisition and Funnel Architecture
 
-Status: Working operating design for India and international acquisition.
+Status: Lean launch design for India and international audiences. CRM is not a launch dependency.
 
 ## Purpose
-Convert attention into qualified business relationships, capable delivery partners, genuine project opportunities, and measurable transactions. Do not send every visitor through one generic membership form. Route each person by intent.
+Convert channel attention into qualified business relationships, capable delivery partners, genuine project opportunities and measurable collaborations. Route each person by intent rather than sending everyone to one generic form.
+
+## Launch funnel infrastructure
+Channels (LinkedIn, Facebook, YouTube, Instagram, email, WhatsApp, Telegram)
+→ audience-specific website landing page or one community invitation
+→ short Google Form / website form
+→ restricted Google Sheet + notification email
+→ manual review and follow-up
+→ approved member joins the single selected community hub (e.g. Skool)
+→ project / tender is submitted to the WordPress portal
+→ responses are reviewed and matched manually
+→ written commercial terms and delivery.
+
+No Odoo or full CRM is required at this stage. Maintain a unique ID, source, owner and next follow-up date in the tracker. Migrate to a CRM only when the spreadsheet workflow becomes unreliable.
 
 ## Four primary funnels
 
 ### A. Business Growth and Network Membership
-Audience: business owners, founders, SMEs, agencies, consultancies, and professional service firms.
+Audience: business owners, founders, SMEs, agencies, consultancies and professional service firms.
 
-Offer hooks:
-- Explore high-value domestic and international project opportunities.
-- Expand delivery capacity through partner businesses.
-- Discover complementary service providers, referrals, and strategic partners.
-- Join the founding business network under the published free-entry terms.
+Message: join a business network to discover partners, expand delivery capacity, explore project collaborations and access relevant business opportunities. Any large project-value campaign must distinguish verified live opportunities from pipeline totals or campaign ambitions.
 
-Journey: campaign or referral → Business Growth landing page → short enquiry → CRM qualification → optional membership application → review → approved profile → orientation → relevant introductions and opportunities → outcome tracking.
-
-Do not require a full membership application merely to request an initial conversation.
+Journey: channel post / personalized outreach / referral → Business Growth landing page → short enquiry form → human review → introductory call if useful → membership rules and profile form → approval → invite to community hub → profile and service categories completed → relevant introductions and approved opportunities.
 
 ### B. Outsourcing and Delivery Partner
 Audience: agencies and service firms with specialist capabilities or delivery capacity.
 
-Message: explore suitable outsourcing, subcontracting, and white-label delivery partnerships.
+Message: explore outsourcing, subcontracting and white-label delivery partnerships.
 
-Journey: personalized outreach / partner page → short enquiry → detailed capability form → identity and capability review → categorized partner record → shortlist for relevant projects → project-specific scope and commercial agreement → delivery review.
+Journey: outreach / partner landing page → short capability form → evidence and identity review → approved capability profile → invitation to relevant community space → suitable project listed or shared privately → response/proposal → shortlist → written scope and commercial agreement → delivery review.
 
 Registration does not guarantee project allocation.
 
 ### C. Global Business Ambassador
-Audience: business development professionals, consultants, regional connectors, and industry community leaders.
+Audience: business development professionals, consultants, regional connectors and industry community leaders.
 
-Journey: ambassador campaign → application → screening → written agreement → unique referral ID → permission-based business introduction → business verification and onboarding → attribution → eligible revenue reconciliation → commission statement.
+Journey: ambassador campaign → application form → screening → written agreement → unique referral code recorded in tracker → permission-based introduction → business verification and onboarding → attribution recorded → eligible Nivy revenue reconciled → commission statement.
 
-Commission must be based on actual eligible Nivy revenue collected from attributable businesses, not gross project value or recruitment of other ambassadors. Rates, recurring duration, tax treatment, and eligibility require approved written terms. No guaranteed income claims.
+Commission must be based on actual eligible Nivy revenue collected from attributable businesses, not gross project value or recruitment of other ambassadors. Rates, recurring duration, tax treatment and eligibility require approved written terms. No guaranteed income claims.
 
 ### D. Submit a Project / Client Requirement
 Audience: businesses and clients with a genuine requirement.
 
-Journey: project campaign → intake form → completeness and authority check → qualification → clarification call → qualified / needs clarification / declined → suitable partner identification → consent-based introduction → written scope and commercial terms → delivery tracking → acceptance, payment, feedback.
+Journey: project campaign / website CTA → project intake form → authority and completeness check → clarification call → qualified / needs clarification / declined → admin creates a draft listing in WordPress project portal → approval and publication (public summary only) → interested providers respond through controlled form/email → shortlist → consent-based introduction → written scope and commercial terms → delivery and closure.
 
-## CRM routing
-Lead types: business prospect, delivery partner, ambassador applicant, project/client enquiry, event lead, existing member.
+For confidential or high-value requirements, use a private intake and invite-only circulation; do not publish sensitive information publicly.
 
-Suggested stages: New → Contacted → Responded → Qualified → Form Requested → Form Submitted → Under Review → Approved / Declined → Onboarded → Active → Opportunity Matched → Commercial Discussion → Won / Lost / Closed.
-
-Use separate pipelines where stages differ. A project enquiry must not be forced into a membership pipeline.
-
-## Qualification
-Assess identity, business legitimacy, service relevance, evidence, responsiveness, delivery capacity, geography, legal/commercial fit, and consent. High-value project claims must be independently verified and authorized before promotion.
+## Community is the relationship layer, not the tender database
+Use one community hub for member introductions, discussions, learning, events and general collaboration. Keep the website portal as the authoritative record for public project listings and their status. Use restricted Drive folders and private email/forms for confidential documents and proposal review. Do not post private client details in open groups.
 
 ## India and international routing
-Use one operating model with separate campaign variants. Capture country, timezone, currency, language, business details, service category, consent, and responsible owner. Apply India-specific or cross-border tax, contracting, privacy, and payment checks as relevant.
+Use the same basic workflow with separate campaign pages and fields. Capture country, timezone, currency, language, business type, service category, source/referrer, consent and preferred contact channel. Apply India-specific or cross-border contracting, tax, privacy and payment checks as relevant.
 
 ## Metrics
-Track landing visits, CTA clicks, form completion, qualified leads, response times, approvals, onboarding, qualified projects, partner matches, proposals, wins, delivery, collected revenue, repeat business, opt-outs, complaints, and time-to-response. Optimize for real outcomes, not registrations alone.
+Track channel reach, landing visits, form completion, qualified businesses, approved members, active members, capable partners, qualified projects, provider responses, shortlists, proposals, wins, delivery, collected Nivy revenue, repeat business, opt-outs, complaints and response time. Optimize for real outcomes, not registrations alone.
