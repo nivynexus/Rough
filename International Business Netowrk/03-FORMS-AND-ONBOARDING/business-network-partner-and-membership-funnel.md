@@ -1,4 +1,4 @@
-# Nivy International Business Network — Partner and Membership Form Funnel
+# NEXUS | Global Business Network — Partner and Membership Form Funnel
 
 **Status:** Working Google Forms specification  
 **Purpose:** Start with a practical outsourcing invitation, then invite interested businesses to explore growth and partnerships, and finally offer voluntary Business Network membership.
@@ -138,7 +138,7 @@ Only people selecting one of the interested options should be invited to Step 2.
 
 ### Interest Question 2 — after Step 2
 
-**“Would you like to become part of Nivy International Business Network and connect with business owners for knowledge sharing, networking, referrals, and collaboration?”**
+**“Would you like to become part of NEXUS | Global Business Network and connect with business owners for knowledge sharing, networking, referrals, and collaboration?”**
 
 - Yes, I would like to join.
 - Yes, please share membership details.
@@ -149,7 +149,7 @@ Community membership must remain voluntary. A business can explore a commercial 
 
 ---
 
-## Step 3 — Nivy International Business Network Membership
+## Step 3 — NEXUS | Global Business Network Membership
 
 **Positioning:** Complete the business profile and membership preferences for people who want to join the community.
 
