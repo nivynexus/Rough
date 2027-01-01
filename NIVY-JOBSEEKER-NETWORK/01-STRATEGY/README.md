@@ -4,7 +4,7 @@ Defines Nivy's overall ecosystem architecture and the jobseeker/career-guidance 
 
 ## Jobseeker Network — start here
 
-- [Nivy Job & Career Guidance — Jobseeker Network Strategy](jobseeker-network-strategy.md) — audience, jobseeker problems, free support, paid-program boundaries, domain categories, weekly session, safeguards and success measures.
+- [ASPIRE | Jobs & Career Network — Jobseeker Network Strategy](jobseeker-network-strategy.md) — audience, jobseeker problems, free support, paid-program boundaries, domain categories, weekly session, safeguards and success measures.
 - [India fresher career landscape](../01-CAREER-GUIDANCE/01-INDIA-FRESHER-CAREER-LANDSCAPE.md)
 - [Career niches and job roles](../01-CAREER-GUIDANCE/02-CAREER-NICHES-AND-JOB-ROLES.md)
 - [India fresher salary guide](../01-CAREER-GUIDANCE/03-INDIA-FRESHER-SALARY-GUIDE.md)
