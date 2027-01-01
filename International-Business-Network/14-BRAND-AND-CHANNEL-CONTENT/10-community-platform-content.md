@@ -1,9 +1,9 @@
-# Skool or Circle Community Content Pack — Nivy International Business Network
+# Skool or Circle Community Content Pack — NEXUS | Global Business Network
 
 **Launch rule:** Choose one platform for the initial community hub. Do not operate Skool and Circle as two parallel communities at launch.
 
 ## Community name
-Nivy International Business Network — Business Growth & Collaboration Community
+NEXUS | Global Business Network — Business Growth & Collaboration Community
 
 ## Cover line
 Connect Businesses. Discover Projects. Build Partnerships. Grow Together.
@@ -14,7 +14,7 @@ A professional business community for entrepreneurs, companies, agencies, consul
 Members can participate in business introductions, discussions, events, learning activities and collaboration conversations. Access to any project or introduction depends on verification, relevance, availability and project-specific eligibility.
 
 ## Welcome post
-Welcome to Nivy International Business Network.
+Welcome to NEXUS | Global Business Network.
 
 This community is designed to help businesses connect and explore practical ways to grow through projects, partnerships and collaboration.
 
