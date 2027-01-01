@@ -1,7 +1,7 @@
-# WhatsApp Business Content Pack — Nivy International Business Network
+# WhatsApp Business Content Pack — NEXUS | Global Business Network
 
 ## Business profile
-**Name:** Nivy International Business Network  
+**Name:** NEXUS | Global Business Network  
 **Category:** Select the closest accurate business category.  
 **Description:** Nivy connects businesses to explore global projects, potential clients, outsourcing, white-label partnerships and business collaborations. Join the network, connect and share eligible requirements.  
 **Email:** [Official Email]  
@@ -9,7 +9,7 @@
 **Address:** [Add only if appropriate and public]
 
 ## Greeting message
-Hello! Thank you for contacting Nivy International Business Network.
+Hello! Thank you for contacting NEXUS | Global Business Network.
 
 We connect businesses, agencies and service providers to explore project opportunities, partner discovery, outsourcing and white-label collaboration.
 
