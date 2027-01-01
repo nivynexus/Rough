@@ -2,14 +2,14 @@
 
 ## 1. Core positioning
 
-**NIVY Job & Career Guidance helps students, freshers and jobseekers find clearer career direction and prepare for employment through 100% FREE community guidance, learning support and job-readiness activities.**
+**ASPIRE Job & Career Guidance helps students, freshers and jobseekers find clearer career direction and prepare for employment through 100% FREE community guidance, learning support and job-readiness activities.**
 
 ## 2. Primary headline options
 
 - Not Getting Job Calls? Confused About Your Career? Get the Right Guidance — FREE.
 - Your Degree Is a Start. Build the Skills and Readiness Employers Expect.
-- Career Guidance, Job Search Support and Learning Resources — 100% FREE in the NIVY Community.
-- Students, Freshers and Jobseekers: Learn, Improve, Prepare and Grow with NIVY.
+- Career Guidance, Job Search Support and Learning Resources — 100% FREE in the ASPIRE Community.
+- Students, Freshers and Jobseekers: Learn, Improve, Prepare and Grow with ASPIRE.
 
 Avoid claims such as “Get a guaranteed job”, “100% placement”, “Earn immediately” or “Guaranteed selection”.
 
@@ -25,19 +25,19 @@ The following announced community services are free of charge:
 6. Resume preparation guidance.
 7. Interview preparation and practice guidance.
 8. Skill-development guidance.
-9. Free learning links, checklists, guides and resources shared by NIVY.
+9. Free learning links, checklists, guides and resources shared by ASPIRE.
 10. Weekly free guidance sessions when scheduled and announced.
 11. Job-search and application guidance.
 12. Fake job and recruitment fraud awareness.
 13. Communication and workplace-readiness guidance.
-14. Practical learning activities and assignments shared by NIVY.
+14. Practical learning activities and assignments shared by ASPIRE.
 15. Community discussions and peer knowledge-sharing.
 
 **No community joining fee. No compulsory purchase of a course.** Do not imply that a separately offered paid course, credential, third-party service or external exam is free. State any external provider's fees accurately.
 
 ## 4. Problem-to-support message map
 
-| Candidate problem | Helpful NIVY content |
+| Candidate problem | Helpful ASPIRE content |
 |---|---|
 | Many applications, no calls | Job-search strategy, role fit, resume checklist |
 | Repeated interview rejection | Interview preparation, mock questions, communication tips |
@@ -65,7 +65,7 @@ Do not present this list as a universal hiring rule or blame all freshers for re
 
 ## 6. Free session public description
 
-**FREE NIVY Career & Job Guidance Session**
+**FREE ASPIRE Career & Job Guidance Session**
 
 A practical online guidance session for students, freshers and jobseekers.
 
@@ -81,8 +81,8 @@ Suggested duration: approximately 2 hours. Publish a date, time, format and regi
 
 ## 7. Standard disclaimer
 
-NIVY shares career guidance, learning support and job-related information to help candidates prepare for employment. Community guidance and announced free sessions described here are free. Job opportunities are subject to availability, eligibility and employer requirements. NIVY does not guarantee job selection, placement, salary, clients or income. Candidates should verify opportunities and official notifications before applying. Any separately offered paid course or service must be clearly identified with its fees and terms; it is not required to join the free community.
+ASPIRE shares career guidance, learning support and job-related information to help candidates prepare for employment. Community guidance and announced free sessions described here are free. Job opportunities are subject to availability, eligibility and employer requirements. ASPIRE does not guarantee job selection, placement, salary, clients or income. Candidates should verify opportunities and official notifications before applying. Any separately offered paid course or service must be clearly identified with its fees and terms; it is not required to join the free community.
 
 ## 8. Approved short free-service statement
 
-**NIVY's listed community services are 100% FREE: career guidance, job and internship updates, resume and interview guidance, skill-development support, career roadmaps, learning resources, announced free sessions, job-search guidance and fake-job awareness. No joining fee and no compulsory course purchase.**
+**ASPIRE's listed community services are 100% FREE: career guidance, job and internship updates, resume and interview guidance, skill-development support, career roadmaps, learning resources, announced free sessions, job-search guidance and fake-job awareness. No joining fee and no compulsory course purchase.**
