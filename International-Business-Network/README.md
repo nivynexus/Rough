@@ -1,6 +1,6 @@
-# Nivy International Business Network
+# NEXUS | Global Business Network
 
-**Main active folder** for Nivy International Business Network documentation. The older folder with the spelling variation, International Business Netowrk, is a legacy source; use this correctly named folder for current work.
+**Main active folder** for NEXUS | Global Business Network documentation. The older folder with the spelling variation, International Business Netowrk, is a legacy source; use this correctly named folder for current work.
 
 ## Core philosophy
 
