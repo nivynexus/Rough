@@ -1,14 +1,14 @@
-# YouTube Channel Content Pack — Nivy International Business Network
+# YouTube Channel Content Pack — NEXUS | Global Business Network
 
 ## Channel name
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## Banner
 **Global Projects. Business Partnerships. Growth Beyond Borders.**  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## Channel description
-Welcome to Nivy International Business Network — a Global Business Growth, Collaboration & Project Exchange Ecosystem.
+Welcome to NEXUS | Global Business Network — a Global Business Growth, Collaboration & Project Exchange Ecosystem.
 
 This channel shares practical information for business owners, entrepreneurs, agencies, consultants and service providers who want to explore project opportunities, discover potential clients and delivery partners, and grow through outsourcing, white-label and strategic collaborations.
 
@@ -27,7 +27,7 @@ Business enquiries: [Official Email]
 Nivy facilitates networking and opportunity discovery. Projects, clients, selection, income and commercial outcomes are not guaranteed.
 
 ## Introductory video script (about 60–90 seconds)
-“Welcome to Nivy International Business Network.
+“Welcome to NEXUS | Global Business Network.
 
 Businesses often need new clients, reliable delivery partners, specialist capabilities or opportunities to work on larger projects. Finding the right business connection can take time.
 
@@ -39,7 +39,7 @@ If you have a project or outsourcing requirement, you can submit it for review t
 
 Opportunities are reviewed based on available information, relevance and suitability. Joining does not guarantee a project, client or income, and all commercial arrangements must be agreed by the parties in writing.
 
-Visit [Website] to learn more and join Nivy International Business Network. Connect globally, discover opportunities, collaborate and grow together.”
+Visit [Website] to learn more and join NEXUS | Global Business Network. Connect globally, discover opportunities, collaborate and grow together.”
 
 ## Playlists
 1. Start Here — Nivy Explained
@@ -50,7 +50,7 @@ Visit [Website] to learn more and join Nivy International Business Network. Conn
 6. Verified Projects & Partner Stories
 
 ## First 10 video ideas
-1. What Is Nivy International Business Network?
+1. What Is NEXUS | Global Business Network?
 2. How Businesses Can Find Outsourcing Partners
 3. White-Label Partnerships Explained for Agencies
 4. How to Expand Your Service Portfolio Without Hiring Every Skill
