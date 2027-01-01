@@ -39,9 +39,9 @@ Registration does not guarantee project allocation.
 ### C. Global Business Ambassador
 Audience: business development professionals, consultants, regional connectors and industry community leaders.
 
-Journey: ambassador campaign → application form → screening → written agreement → unique referral code recorded in tracker → permission-based introduction → business verification and onboarding → attribution recorded → eligible Nivy revenue reconciled → commission statement.
+Journey: ambassador campaign → application form → screening → written agreement → unique referral code recorded in tracker → permission-based introduction → business verification and onboarding → attribution recorded → eligible Nexus revenue reconciled → commission statement.
 
-Commission must be based on actual eligible Nivy revenue collected from attributable businesses, not gross project value or recruitment of other ambassadors. Rates, recurring duration, tax treatment and eligibility require approved written terms. No guaranteed income claims.
+Commission must be based on actual eligible Nexus revenue collected from attributable businesses, not gross project value or recruitment of other ambassadors. Rates, recurring duration, tax treatment and eligibility require approved written terms. No guaranteed income claims.
 
 ### D. Submit a Project / Client Requirement
 Audience: businesses and clients with a genuine requirement.
@@ -57,4 +57,4 @@ Use one community hub for member introductions, discussions, learning, events an
 Use the same basic workflow with separate campaign pages and fields. Capture country, timezone, currency, language, business type, service category, source/referrer, consent and preferred contact channel. Apply India-specific or cross-border contracting, tax, privacy and payment checks as relevant.
 
 ## Metrics
-Track channel reach, landing visits, form completion, qualified businesses, approved members, active members, capable partners, qualified projects, provider responses, shortlists, proposals, wins, delivery, collected Nivy revenue, repeat business, opt-outs, complaints and response time. Optimize for real outcomes, not registrations alone.
+Track channel reach, landing visits, form completion, qualified businesses, approved members, active members, capable partners, qualified projects, provider responses, shortlists, proposals, wins, delivery, collected Nexus revenue, repeat business, opt-outs, complaints and response time. Optimize for real outcomes, not registrations alone.
