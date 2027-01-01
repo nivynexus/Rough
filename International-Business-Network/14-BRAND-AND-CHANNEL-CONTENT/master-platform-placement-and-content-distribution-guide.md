@@ -1,8 +1,8 @@
-# Nivy International Business Network — Master Platform Placement & Content Distribution Guide
+# NEXUS | Global Business Network — Master Platform Placement & Content Distribution Guide
 
-**Purpose:** This guide defines where Nivy's three primary attraction messages should appear across its website, social media, community platforms, messaging channels, email and campaigns. It is the implementation companion to the [Master Brand & Channel Content](master-brand-and-channel-content.md) document.
+**Purpose:** This guide defines where Nexus's three primary attraction messages should appear across its website, social media, community platforms, messaging channels, email and campaigns. It is the implementation companion to the [Master Brand & Channel Content](master-brand-and-channel-content.md) document.
 
-**Public name:** Nivy International Business Network  
+**Public name:** NEXUS | Global Business Network  
 **Descriptor:** Global Business Growth, Collaboration & Project Exchange Ecosystem  
 **Master tagline:** Connect Globally. Discover Opportunities. Collaborate. Grow Together.
 
@@ -22,7 +22,7 @@ Use this as the strongest attention hook in selected banners, headlines and camp
 
 **Core wording:** Discover potential global clients, outsourcing opportunities, white-label partnerships and delivery partners to expand your business capabilities.
 
-Use this to explain the practical business value of joining Nivy. It should appear prominently in About sections, descriptions, service explanations and educational content.
+Use this to explain the practical business value of joining Nexus. It should appear prominently in About sections, descriptions, service explanations and educational content.
 
 ### Message C — Free-entry business network
 
@@ -103,7 +103,7 @@ Lead with Message C. Explain what is free, what information is collected, the re
 
 ### Submit Project page
 
-Explain who can submit, what information is required, how Nivy reviews the submission, what may be made public and how confidential information is handled.
+Explain who can submit, what information is required, how Nexus reviews the submission, what may be made public and how confidential information is handled.
 
 ---
 
@@ -117,7 +117,7 @@ Explain who can submit, what information is required, how Nivy reviews the submi
 
 **Explore Global Projects. Build Powerful Business Partnerships.**  
 Potential opportunities • Outsourcing • White-label collaboration  
-**Join Nivy International Business Network**
+**Join NEXUS | Global Business Network**
 
 Use ₹1 Crore+ / $100K+ only as an illustrative project-value hook, with clear context where needed. Do not suggest that such projects are currently available unless verified.
 
@@ -131,7 +131,7 @@ Use the Master Short Description or a shortened version of the Master Long Descr
 ### Featured section
 
 Prioritise:
-1. How Nivy works.
+1. How Nexus works.
 2. Join the Business Network.
 3. Explore projects / submit a requirement.
 4. Partner and white-label collaboration.
@@ -156,7 +156,7 @@ Use the Master Business Profile Description, followed by the website and officia
 ### Cover image
 
 **Connect Globally. Discover Projects. Expand Through Partnerships.**  
-**Join Nivy International Business Network**
+**Join NEXUS | Global Business Network**
 
 ### Pinned post
 
@@ -184,7 +184,7 @@ Include:
 3. How members can introduce their business.
 4. How to post an eligible requirement or respond to an approved opportunity.
 5. Rules against spam, fake listings, misleading claims and public sharing of confidential data.
-6. The official Nivy links and contact route.
+6. The official Nexus links and contact route.
 
 ---
 
@@ -204,12 +204,12 @@ If using a high-value project hook in the bio or creative, qualify it as an oppo
 ### Highlights
 
 Recommended Highlights:
-- **Start Here** — what Nivy is and how to join.
+- **Start Here** — what Nexus is and how to join.
 - **Projects** — verified opportunities and process.
 - **Partners** — outsourcing and white-label collaboration.
 - **Business Growth** — client and capability expansion.
 - **How It Works** — steps and FAQs.
-- **Join Nivy** — membership and official links.
+- **Join Nexus** — membership and official links.
 
 ### Reels and posts
 
@@ -229,7 +229,7 @@ Use captions to explain qualifications and link users to the relevant official p
 ### Channel banner
 
 **Global Projects. Business Partnerships. Growth Beyond Borders.**  
-**Nivy International Business Network**
+**NEXUS | Global Business Network**
 
 ### About section
 
@@ -237,7 +237,7 @@ Use the Master Short Description followed by the three messages and official web
 
 ### Intro video structure
 
-1. What Nivy International Business Network is.
+1. What NEXUS | Global Business Network is.
 2. Why businesses may benefit from global connections and project discovery.
 3. How outsourcing and white-label partnerships can expand capabilities.
 4. How to join, connect, post eligible requirements and explore opportunities.
@@ -245,11 +245,11 @@ Use the Master Short Description followed by the three messages and official web
 
 ### Playlists
 
-- Start Here — Nivy Explained
+- Start Here — Nexus Explained
 - Global Business Opportunities
 - Outsourcing & White-Label Partnerships
 - Business Growth & Collaboration
-- How to Join and Use Nivy
+- How to Join and Use Nexus
 - Verified Projects and Partner Stories
 
 Only publish actual project details with appropriate permission and verification.
@@ -260,11 +260,11 @@ Only publish actual project details with appropriate permission and verification
 
 ### Business description
 
-Nivy International Business Network connects businesses to explore global projects, potential clients, outsourcing, white-label partnerships and business collaborations. Join the network, connect and share eligible requirements.
+NEXUS | Global Business Network connects businesses to explore global projects, potential clients, outsourcing, white-label partnerships and business collaborations. Join the network, connect and share eligible requirements.
 
 ### Profile image / cover creative
 
-Use the Nivy logo and a short supporting line:
+Use the Nexus logo and a short supporting line:
 **Global Projects & Business Partnerships**
 
 ### Catalogue / services
@@ -291,12 +291,12 @@ Rotate content across the three messages:
 
 ### Channel description
 
-Global business projects, client and partner discovery, outsourcing, white-label collaborations and Nivy network updates. Join, connect and explore opportunities.
+Global business projects, client and partner discovery, outsourcing, white-label collaborations and Nexus network updates. Join, connect and explore opportunities.
 
 ### Pinned welcome message
 
 Explain:
-- What Nivy is.
+- What Nexus is.
 - The kinds of opportunities and partnerships covered.
 - How to join or submit a requirement.
 - Where to find official information.
@@ -364,7 +364,7 @@ Do not treat the community feed as the authoritative record for project listings
 
 ### Email signature
 
-**Nivy International Business Network**  
+**NEXUS | Global Business Network**  
 Global Business Growth, Collaboration & Project Exchange Ecosystem  
 Global Projects | Business Partnerships | Outsourcing & White-Label  
 [Website] · [Official Email] · [LinkedIn]
@@ -386,7 +386,7 @@ Use the Master Email Introduction. Tailor the opening to the recipient's industr
 
 ## 14. Marketing campaigns and ads
 
-Campaigns may focus on one message at a time, but the landing page should explain the wider Nivy proposition.
+Campaigns may focus on one message at a time, but the landing page should explain the wider Nexus proposition.
 
 ### Campaign A — High-value project discovery
 
@@ -394,7 +394,7 @@ Campaigns may focus on one message at a time, but the landing page should explai
 
 **Supporting copy:** Connect with a business network where eligible members can discover project requirements and explore collaboration with suitable delivery partners.
 
-**CTA:** Explore Nivy
+**CTA:** Explore Nexus
 
 Use ₹1 Crore+ / $100K+ only as a clearly qualified illustrative value theme unless a verified live opportunity supports the exact claim.
 
@@ -410,9 +410,9 @@ Use ₹1 Crore+ / $100K+ only as a clearly qualified illustrative value theme un
 
 **Hook:** Bring Your Business Into a Wider Network.
 
-**Supporting copy:** Introduce your services, connect with businesses, post eligible requirements and explore opportunities through Nivy.
+**Supporting copy:** Introduce your services, connect with businesses, post eligible requirements and explore opportunities through Nexus.
 
-**CTA:** Join Nivy
+**CTA:** Join Nexus
 
 State the actual free features and any conditions clearly.
 
@@ -420,7 +420,7 @@ State the actual free features and any conditions clearly.
 
 Every campaign landing page must include:
 - A headline matching the ad.
-- A clear explanation of Nivy.
+- A clear explanation of Nexus.
 - The relevant benefits.
 - A single primary CTA.
 - Eligibility and process details.
@@ -448,7 +448,7 @@ These are suggested editorial proportions, not performance guarantees. Adjust th
 - **Monday:** Business growth / global partnership post.
 - **Tuesday:** Explain a project category or verified opportunity.
 - **Wednesday:** Outsourcing or white-label use case.
-- **Thursday:** How to join, post requirements or use Nivy.
+- **Thursday:** How to join, post requirements or use Nexus.
 - **Friday:** Partner spotlight, case study or member contribution.
 - **Weekend:** FAQ, founder message, webinar or community discussion.
 
@@ -458,7 +458,7 @@ Do not manufacture project announcements or testimonials to fill the calendar.
 
 ## 16. Creative and design consistency
 
-- Use the official Nivy logo, brand colours and typography consistently.
+- Use the official Nexus logo, brand colours and typography consistently.
 - Keep banner text short; do not crowd creatives with full descriptions.
 - Use one dominant message per creative.
 - Use a clear CTA and official destination link.
@@ -473,7 +473,7 @@ Do not manufacture project announcements or testimonials to fill the calendar.
 
 Before publishing or boosting any content, confirm:
 
-- [ ] The correct Nivy International Business Network identity is used.
+- [ ] The correct NEXUS | Global Business Network identity is used.
 - [ ] The content communicates at least one of the three primary messages.
 - [ ] The other messages are available in the profile, About section or linked destination.
 - [ ] Any ₹1 Crore+ / $100K+ statement is clearly qualified and not misleading.
@@ -501,10 +501,10 @@ Review this guide whenever the offer structure, free features, project process, 
 
 ## Final consistency rule
 
-Across all Nivy platforms, audiences should quickly understand:
+Across all Nexus platforms, audiences should quickly understand:
 
 1. **Explore high-value global project opportunities** — without any guarantee of project access or award.
 2. **Expand through global clients, outsourcing and white-label partnerships.**
 3. **Join a free-entry business network to connect, post eligible requirements and explore opportunities** — with the actual free features clearly stated.
 
-**Nivy International Business Network — Connect Globally. Discover Opportunities. Collaborate. Grow Together.**
+**NEXUS | Global Business Network — Connect Globally. Discover Opportunities. Collaborate. Grow Together.**
