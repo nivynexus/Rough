@@ -2,11 +2,11 @@
 
 ## A. Telegram Channel
 
-**Name:** NIVY Jobs, Career & Learning Updates
+**Name:** ASPIRE Jobs, Career & Learning Updates
 
 ### Description
 
-**NIVY — 100% FREE Career Guidance & Job Readiness Community Support.**
+**ASPIRE — 100% FREE Career Guidance & Job Readiness Community Support.**
 
 For students, freshers, graduates and jobseekers.
 
@@ -17,7 +17,7 @@ Follow one central channel for:
 - Career guidance and career roadmaps.
 - Resume and interview preparation tips.
 - Skill-development guidance.
-- Free learning resources, checklists and PDFs shared by NIVY.
+- Free learning resources, checklists and PDFs shared by ASPIRE.
 - Announcements for free guidance sessions.
 - Job-search guidance.
 - Fake job and recruitment fraud awareness.
@@ -46,11 +46,11 @@ The listed community updates and guidance are free. No job or placement guarante
 
 ## B. Telegram Main Discussion Group
 
-**Name:** NIVY Career & Placement Discussion
+**Name:** ASPIRE Career & Placement Discussion
 
 ### About
 
-Welcome to the central NIVY discussion group!
+Welcome to the central ASPIRE discussion group!
 
 This is a shared discussion and learning space for students, freshers and jobseekers from multiple career domains.
 
@@ -80,7 +80,7 @@ Use topics to organize conversations inside the one main group. Do not create se
 ## C. Telegram safety and moderation
 
 - Enable appropriate admin permissions and anti-spam controls.
-- Pin rules and official NIVY links.
+- Pin rules and official ASPIRE links.
 - Do not allow unsolicited recruitment-fee requests.
 - Do not share personal candidate information without consent.
 - Mark unverified leads clearly; do not present them as confirmed opportunities.
