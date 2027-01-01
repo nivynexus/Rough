@@ -1,16 +1,16 @@
 # Pinterest, Reddit and Discord Setup
 
-These are secondary channels. Start them only when NIVY has enough content and moderation capacity to maintain them.
+These are secondary channels. Start them only when ASPIRE has enough content and moderation capacity to maintain them.
 
 ## A. Pinterest
 
-**Name:** NIVY Career & Learning Resources
+**Name:** ASPIRE Career & Learning Resources
 
 ### About
 
 Discover free career guidance resources, career roadmaps, resume tips, interview preparation guides, job-search checklists, skill-development ideas and professional learning resources.
 
-NIVY supports students, freshers and jobseekers across multiple career domains through free community guidance and learning support.
+ASPIRE supports students, freshers and jobseekers across multiple career domains through free community guidance and learning support.
 
 ### Boards
 
@@ -42,11 +42,11 @@ NIVY supports students, freshers and jobseekers across multiple career domains t
 - Fake job warning-sign graphics.
 - Domain and role explainers.
 
-Link every pin to a relevant NIVY resource page, not an unrelated or dead link. Use original or properly licensed visuals.
+Link every pin to a relevant ASPIRE resource page, not an unrelated or dead link. Use original or properly licensed visuals.
 
 ## B. Reddit
 
-**Suggested community name:** NIVY Career & Job Guidance (availability and Reddit community rules to be checked).
+**Suggested community name:** ASPIRE Career & Job Guidance (availability and Reddit community rules to be checked).
 
 ### Description
 
@@ -54,7 +54,7 @@ A discussion community for students, freshers and jobseekers to discuss career c
 
 Topics include career direction, resume improvement, interview preparation, professional skills, fake-job awareness, learning resources and multiple career domains.
 
-The aim is to encourage useful, respectful and honest discussions. NIVY's listed community guidance and announced free sessions are free. No job or placement guarantee.
+The aim is to encourage useful, respectful and honest discussions. ASPIRE's listed community guidance and announced free sessions are free. No job or placement guarantee.
 
 ### Discussion categories
 
@@ -72,13 +72,13 @@ The aim is to encourage useful, respectful and honest discussions. NIVY's listed
 
 - Follow Reddit's self-promotion and community rules.
 - Participate helpfully; do not use the community only for advertising.
-- Disclose affiliation with NIVY where relevant.
+- Disclose affiliation with ASPIRE where relevant.
 - Never request personal documents or sensitive data in public threads.
 - Do not claim guaranteed jobs or paid placement.
 
 ## C. Discord
 
-**Server name:** NIVY Career & Learning Community
+**Server name:** ASPIRE Career & Learning Community
 
 ### Server description
 
@@ -129,4 +129,4 @@ Start with a smaller set of channels if moderation resources are limited. Add do
 
 ## Shared policy
 
-All three platforms must follow the same NIVY free-service wording, no-guarantee disclaimer, privacy rules and one-main-community architecture.
+All three platforms must follow the same ASPIRE free-service wording, no-guarantee disclaimer, privacy rules and one-main-community architecture.
