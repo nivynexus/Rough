@@ -2,7 +2,7 @@
 
 ## 1. Website identity
 
-**Website name:** NIVY Job Seeker & Career Guidance Portal.
+**Website name:** ASPIRE Job Seeker & Career Guidance Portal.
 
 ### Homepage headline
 
@@ -33,7 +33,7 @@ For students, freshers, graduates and jobseekers.
 - Unsure which skills employers need?
 - Confused about genuine and fake job opportunities?
 
-### B. What NIVY provides — 100% FREE community support
+### B. What ASPIRE provides — 100% FREE community support
 
 - Career guidance.
 - Job and internship updates.
@@ -93,7 +93,7 @@ Provide a separate employer registration and hiring-requirement intake route. Do
 
 ### I. FAQ
 
-**Is NIVY career guidance free?**  
+**Is ASPIRE career guidance free?**  
 The listed community guidance and announced free sessions are free.
 
 **Is the main community free to join?**  
@@ -102,14 +102,14 @@ Yes. There is no community joining fee.
 **Do I need to buy a course to join?**  
 No. A course purchase is not required to join or access the listed free community services.
 
-**Does NIVY guarantee a job?**  
+**Does ASPIRE guarantee a job?**  
 No. Selection depends on employer requirements, availability, eligibility and candidate performance.
 
 **Can freshers join?**  
 Yes.
 
 **Can non-technical graduates join?**  
-Yes. NIVY welcomes members exploring multiple career domains.
+Yes. ASPIRE welcomes members exploring multiple career domains.
 
 **Can candidates who have faced rejection join?**  
 Yes. Career guidance and job-readiness support are available.
@@ -125,7 +125,7 @@ Use one official link page in every social profile. Include:
 5. Register for the Next Free Guidance Session.
 6. Explore Career Guidance.
 7. Browse Job Opportunities.
-8. Contact NIVY.
+8. Contact ASPIRE.
 
 Use working, verified links only. Replace placeholders before publishing.
 
