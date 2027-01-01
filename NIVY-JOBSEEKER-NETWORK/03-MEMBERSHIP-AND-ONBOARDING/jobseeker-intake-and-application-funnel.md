@@ -87,7 +87,7 @@ Suggested candidate statuses:
 - Follow-up required.
 - Inactive / consent withdrawn.
 
-Do not use "selected" to mean selected by Nivy unless the exact meaning is stated. Employer hiring decisions remain with the employer.
+Do not use "selected" to mean selected by Aspire unless the exact meaning is stated. Employer hiring decisions remain with the employer.
 
 ## 8. Communication after registration
 
