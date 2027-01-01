@@ -1,4 +1,4 @@
-# Nivy Jobseeker Network — India Fresher Career Guidance
+# ASPIRE | Jobs & Career Network — India Fresher Career Guidance
 
 This section helps Indian freshers discover realistic career options, compare entry-level opportunities, understand salary ranges, identify eligibility requirements and plan a path from education to their first job.
 
