@@ -1,10 +1,10 @@
-# LinkedIn Content Pack — Nivy International Business Network
+# LinkedIn Content Pack — NEXUS | Global Business Network
 
 ## Company Page tagline
 Global Business Growth, Projects & Partnerships Network
 
 ## Company Page About
-Nivy International Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem connecting businesses, entrepreneurs, agencies and service providers across industries and markets.
+NEXUS | Global Business Network is a Global Business Growth, Collaboration & Project Exchange Ecosystem connecting businesses, entrepreneurs, agencies and service providers across industries and markets.
 
 Explore domestic and international project opportunities, discover potential clients and delivery partners, share eligible business requirements, and build outsourcing, white-label and strategic collaborations.
 
@@ -20,13 +20,13 @@ Opportunities and introductions are subject to verification, availability, relev
 ## Banner copy
 **Explore Global Projects. Build Powerful Business Partnerships.**  
 Clients • Outsourcing • White-Label • Collaboration  
-**Nivy International Business Network**
+**NEXUS | Global Business Network**
 
 ## Founder profile headline
-Building Nivy International Business Network | Connecting Businesses for Global Projects, Partnerships & Collaboration
+Building NEXUS | Global Business Network | Connecting Businesses for Global Projects, Partnerships & Collaboration
 
 ## Founder About
-I am building Nivy International Business Network to make it easier for businesses, agencies, entrepreneurs and service providers to discover opportunities and collaborate across markets.
+I am building NEXUS | Global Business Network to make it easier for businesses, agencies, entrepreneurs and service providers to discover opportunities and collaborate across markets.
 
 The network focuses on project discovery, business introductions, outsourcing and white-label partnerships, capability expansion and long-term business relationships.
 
@@ -45,7 +45,7 @@ If you are looking to expand your business network or find a suitable partner, l
 ### Post 1 — Business network introduction
 Your next business opportunity may come from the right partnership.
 
-Nivy International Business Network connects businesses, agencies, entrepreneurs and service providers to explore projects, discover potential partners and collaborate across markets.
+NEXUS | Global Business Network connects businesses, agencies, entrepreneurs and service providers to explore projects, discover potential partners and collaborate across markets.
 
 Whether you need a delivery partner, want to explore outsourcing, or are looking to introduce your services to a wider business network, Nivy is being built to support meaningful connections.
 
@@ -54,7 +54,7 @@ Join and introduce your business: [Link]
 ### Post 2 — Outsourcing / white-label
 You don't have to build every capability in-house.
 
-Businesses can expand their service offerings by collaborating with specialist agencies and delivery partners. Nivy International Business Network helps businesses explore outsourcing, white-label and strategic partnership possibilities.
+Businesses can expand their service offerings by collaborating with specialist agencies and delivery partners. NEXUS | Global Business Network helps businesses explore outsourcing, white-label and strategic partnership possibilities.
 
 What capability would help your business grow next?
 
@@ -75,7 +75,7 @@ Share what you do, the markets you serve and the kind of partnerships you are lo
 Join here: [Link]
 
 ## Connection message
-Hello [Name], I came across [Company] and thought there may be scope to connect. I am building Nivy International Business Network, which brings businesses and service providers together to explore projects, outsourcing and partnership opportunities. Would be glad to connect and learn more about your work.
+Hello [Name], I came across [Company] and thought there may be scope to connect. I am building NEXUS | Global Business Network, which brings businesses and service providers together to explore projects, outsourcing and partnership opportunities. Would be glad to connect and learn more about your work.
 
 ## Direct message follow-up
 Thank you for connecting. Could you share which services or markets your company is currently focused on? I would be happy to understand whether there may be a relevant partner or collaboration fit within the Nivy network.
