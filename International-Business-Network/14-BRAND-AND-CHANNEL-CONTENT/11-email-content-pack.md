@@ -1,7 +1,7 @@
-# Email Content Pack — Nivy International Business Network
+# Email Content Pack — NEXUS | Global Business Network
 
 ## Official email signature
-**Nivy International Business Network**  
+**NEXUS | Global Business Network**  
 Global Business Growth, Collaboration & Project Exchange Ecosystem  
 Global Projects | Business Partnerships | Outsourcing & White-Label  
 [Website] · [Official Email] · [LinkedIn]
@@ -11,7 +11,7 @@ Global Projects | Business Partnerships | Outsourcing & White-Label
 
 Hello [Name],
 
-I would like to introduce Nivy International Business Network, a global business growth, collaboration and project exchange ecosystem connecting businesses, agencies, entrepreneurs and service providers.
+I would like to introduce NEXUS | Global Business Network, a global business growth, collaboration and project exchange ecosystem connecting businesses, agencies, entrepreneurs and service providers.
 
 Nivy is designed to help businesses explore project opportunities, discover potential clients and delivery partners, share outsourcing requirements, build white-label relationships and expand their service capabilities through collaboration.
 
@@ -22,7 +22,7 @@ Business enquiry / registration: [Link]
 
 Regards,  
 [Sender Name]  
-Nivy International Business Network  
+NEXUS | Global Business Network  
 [Official Contact Details]
 
 ## 2. Agency / delivery partner invitation
@@ -32,7 +32,7 @@ Hello [Name],
 
 I came across [Company] and noticed your work in [service area].
 
-Nivy International Business Network connects businesses and specialist providers to explore project collaboration, outsourcing and white-label delivery partnerships.
+NEXUS | Global Business Network connects businesses and specialist providers to explore project collaboration, outsourcing and white-label delivery partnerships.
 
 We are building a network of capable businesses that can complement one another's services and explore suitable requirements. If this is relevant to your company, you can introduce your capabilities here: [Partner Form].
 
@@ -40,14 +40,14 @@ It would be useful to learn about your core services, markets served and preferr
 
 Regards,  
 [Name]  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## 3. Project owner / buyer enquiry
 **Subject:** Submit a Business Project or Outsourcing Requirement to Nivy
 
 Hello [Name],
 
-If your organisation has a project, outsourcing need or requirement for a specialist delivery partner, Nivy International Business Network provides a route to submit the details for review.
+If your organisation has a project, outsourcing need or requirement for a specialist delivery partner, NEXUS | Global Business Network provides a route to submit the details for review.
 
 Please share a short description, service category, expected outcomes, location, timeline and your authority to represent the requirement through [Project Form].
 
@@ -55,7 +55,7 @@ We may contact you to clarify the scope and determine whether the requirement is
 
 Regards,  
 [Name]  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## 4. Follow-up after connection
 **Subject:** Re: Exploring a Potential Business Connection
@@ -72,11 +72,11 @@ Regards,
 [Name]
 
 ## 5. Member welcome email
-**Subject:** Welcome to Nivy International Business Network
+**Subject:** Welcome to NEXUS | Global Business Network
 
 Hello [Name],
 
-Welcome to Nivy International Business Network.
+Welcome to NEXUS | Global Business Network.
 
 Your next step is to complete your business introduction and share your services, capabilities, target markets and preferred collaboration interests.
 
@@ -88,7 +88,7 @@ Support: [Official Email]
 Please review the network guidelines and share only information you are authorised to disclose. Opportunities and introductions depend on verification, availability and suitability; membership does not guarantee projects, clients or income.
 
 Regards,  
-Nivy International Business Network
+NEXUS | Global Business Network
 
 ## 6. Email campaign structure
 - Subject: one relevant business problem or opportunity.
