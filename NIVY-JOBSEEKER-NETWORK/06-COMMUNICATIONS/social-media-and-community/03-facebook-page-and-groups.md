@@ -2,7 +2,7 @@
 
 ## A. Facebook Page
 
-**Page name:** NIVY Job & Career Guidance  
+**Page name:** ASPIRE Job & Career Guidance  
 **Proposed username:** @NIVYJobCareerGuidance (check availability)  
 **Category:** Education / Career Counseling / Community (select the closest available categories).
 
@@ -12,11 +12,11 @@
 
 ### About
 
-Welcome to NIVY Job & Career Guidance!
+Welcome to ASPIRE Job & Career Guidance!
 
 Are you applying for jobs but not receiving interview calls? Have you completed graduation but still don't know which career path to choose? Have you completed courses and certificates but still feel unprepared for a job? Are companies asking for experience when you are a fresher?
 
-NIVY brings students, freshers and jobseekers together to access **100% FREE career guidance, learning support and job-readiness community services.**
+ASPIRE brings students, freshers and jobseekers together to access **100% FREE career guidance, learning support and job-readiness community services.**
 
 **What we provide — FREE:**
 - Career guidance and career-direction support.
@@ -33,7 +33,7 @@ NIVY brings students, freshers and jobseekers together to access **100% FREE car
 
 **Career domains:** IT & Computer Science, Digital Marketing, Accounting & Finance, Technical Careers, Business & Management, Sales & Marketing, HR & Administration and other professional fields.
 
-Our aim is to help candidates understand career options, employer expectations and practical next steps. Join the central NIVY community and learn with members from different domains.
+Our aim is to help candidates understand career options, employer expectations and practical next steps. Join the central ASPIRE community and learn with members from different domains.
 
 **No joining fee. No compulsory course purchase for the free community services.**
 
@@ -52,7 +52,7 @@ Contact: [OFFICIAL CONTACT]
 
 ### Featured / pinned Page posts
 
-1. Welcome to NIVY — what the community is and who can join.
+1. Welcome to ASPIRE — what the community is and who can join.
 2. 100% FREE community services — full list and no joining fee.
 3. Why freshers struggle — problems and practical support.
 4. Next free career guidance session — confirmed date/time and registration.
@@ -60,12 +60,12 @@ Contact: [OFFICIAL CONTACT]
 
 ## B. Facebook Main Group
 
-**Group name:** NIVY Career & Placement Support Community  
+**Group name:** ASPIRE Career & Placement Support Community  
 **Structure:** One main group for all career domains at launch.
 
 ### Group description
 
-Welcome to NIVY Career & Placement Support Community!
+Welcome to ASPIRE Career & Placement Support Community!
 
 Are you a student, fresher, graduate or jobseeker struggling with career confusion, job applications, interview rejection, lack of practical experience or uncertainty about which skills to learn?
 
@@ -115,7 +115,7 @@ Do not request sensitive identity documents or financial information in membersh
 
 ### Group guides / featured resources
 
-- Start Here — Welcome to NIVY.
+- Start Here — Welcome to ASPIRE.
 - Free Community Services.
 - Jobseeker Registration Instructions.
 - Career Domain Categories.
@@ -128,23 +128,23 @@ Do not request sensitive identity documents or financial information in membersh
 
 **Pinned 1 — Welcome and introduction**
 
-Welcome to NIVY Career & Placement Support Community! This is a central learning and career-support community for students, freshers and jobseekers. Introduce yourself with your education, career interest, current status and the kind of guidance you are looking for. Do not share private documents or sensitive details publicly.
+Welcome to ASPIRE Career & Placement Support Community! This is a central learning and career-support community for students, freshers and jobseekers. Introduce yourself with your education, career interest, current status and the kind of guidance you are looking for. Do not share private documents or sensitive details publicly.
 
 **Pinned 2 — 100% FREE benefits**
 
-NIVY's listed community services are free: career guidance, job and internship updates, resume and interview guidance, career roadmaps, skill guidance, learning resources, announced free sessions, job-search guidance and fake-job awareness. No joining fee and no compulsory course purchase.
+ASPIRE's listed community services are free: career guidance, job and internship updates, resume and interview guidance, career roadmaps, skill guidance, learning resources, announced free sessions, job-search guidance and fake-job awareness. No joining fee and no compulsory course purchase.
 
 **Pinned 3 — Jobseeker registration**
 
-To receive relevant job information and participate in NIVY's jobseeker process, complete the official registration form: [REGISTRATION LINK]. Submit accurate information and use only official NIVY links. Do not post your resume or identity documents in the public group.
+To receive relevant job information and participate in ASPIRE's jobseeker process, complete the official registration form: [REGISTRATION LINK]. Submit accurate information and use only official ASPIRE links. Do not post your resume or identity documents in the public group.
 
 **Pinned 4 — Free guidance sessions**
 
-NIVY announces free career and job guidance sessions covering career direction, job search, resume basics, interview preparation and fake-job awareness. Next session: [CONFIRMED DATE/TIME]. Register: [SESSION FORM LINK]. Do not publish an unconfirmed date.
+ASPIRE announces free career and job guidance sessions covering career direction, job search, resume basics, interview preparation and fake-job awareness. Next session: [CONFIRMED DATE/TIME]. Register: [SESSION FORM LINK]. Do not publish an unconfirmed date.
 
 **Pinned 5 — Safety and rules**
 
-Read the group rules. NIVY does not guarantee jobs or ask candidates to pay unknown people for guaranteed placement. Verify employers and application links. Report suspicious messages to admins.
+Read the group rules. ASPIRE does not guarantee jobs or ask candidates to pay unknown people for guaranteed placement. Verify employers and application links. Report suspicious messages to admins.
 
 ## C. Page / Group post labels
 
