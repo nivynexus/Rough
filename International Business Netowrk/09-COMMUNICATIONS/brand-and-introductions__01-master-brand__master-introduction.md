@@ -1,10 +1,10 @@
-# Nivy International Business Network
+# NEXUS | Global Business Network
 
 ## Business Growth, Collaboration & Partnership Ecosystem
 
 **Connect • Collaborate • Contribute • Grow**
 
-Nivy International Business Network brings together business owners, founders, agencies, companies, and professional service firms to build meaningful international business relationships. Members can exchange knowledge, discuss real business challenges, discover opportunities, connect with potential partners, and explore mutually beneficial collaborations.
+NEXUS | Global Business Network brings together business owners, founders, agencies, companies, and professional service firms to build meaningful international business relationships. Members can exchange knowledge, discuss real business challenges, discover opportunities, connect with potential partners, and explore mutually beneficial collaborations.
 
 ## Priority Benefits
 
@@ -21,7 +21,7 @@ Nivy International Business Network brings together business owners, founders, a
 
 ## Contribution and shared growth
 
-Nivy International Business Network is built on mutual value, not passive membership. Members can contribute through business referrals, sharing qualified opportunities, knowledge exchange, introductions with consent, specialist support, mentoring, collaboration, and member-led initiatives.
+NEXUS | Global Business Network is built on mutual value, not passive membership. Members can contribute through business referrals, sharing qualified opportunities, knowledge exchange, introductions with consent, specialist support, mentoring, collaboration, and member-led initiatives.
 
 **The more meaningful value you contribute, the more pathways can open.** Consistent, useful contributions may create greater visibility, relevant introductions, collaboration opportunities, recognition, and leadership consideration. Contribution quality, trust, and results matter more than message volume.
 
@@ -37,4 +37,4 @@ Membership does not guarantee clients, revenue, projects, contracts, referrals, 
 
 Be professional, truthful, respectful, and constructive. Protect confidential business and client information. Do not spam, misrepresent capabilities, publish unverified opportunities, or share another member's contact details without permission. Put commercial scope, responsibilities, pricing, and payment terms in writing.
 
-**Nivy International Business Network — Connect • Collaborate • Contribute • Grow**
+**NEXUS | Global Business Network — Connect • Collaborate • Contribute • Grow**
