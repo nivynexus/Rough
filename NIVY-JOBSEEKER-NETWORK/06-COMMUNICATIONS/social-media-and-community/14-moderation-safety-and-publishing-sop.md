@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-Keep NIVY channels trustworthy, useful, respectful and safe for students, freshers and jobseekers. Apply the same standards across social profiles, groups, channels, website and direct messages.
+Keep ASPIRE channels trustworthy, useful, respectful and safe for students, freshers and jobseekers. Apply the same standards across social profiles, groups, channels, website and direct messages.
 
 ## 2. Job and opportunity verification
 
@@ -14,7 +14,7 @@ Before describing a job as verified:
 - Do not invent missing details.
 - Mark uncertain information clearly as unverified or do not publish it.
 - For government recruitment, link to the official notification and official application portal.
-- Never ask candidates to pay NIVY or an unknown person for guaranteed selection.
+- Never ask candidates to pay ASPIRE or an unknown person for guaranteed selection.
 
 ## 3. Scam awareness
 
@@ -88,7 +88,7 @@ Not allowed:
 - Route career guidance requests to the approved intake or session.
 - Never promise selection or bypass an employer's process.
 - Do not request sensitive documents in social comments or public chat.
-- Use official NIVY accounts and identify the person/team responding.
+- Use official ASPIRE accounts and identify the person/team responding.
 - Do not send unsolicited promotional messages to people who have not consented.
 
 ## 9. Content and copyright
