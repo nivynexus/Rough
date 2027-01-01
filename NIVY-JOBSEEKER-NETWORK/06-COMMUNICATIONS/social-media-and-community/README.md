@@ -1,6 +1,6 @@
 # NIVY Social Media & Community Launch Kit
 
-**Network:** NIVY Jobseeker Network  
+**Network:** ASPIRE | Jobs & Career Network  
 **Brand:** NIVY Job & Career Guidance  
 **Main community:** NIVY Career & Placement Support Community  
 **Status:** Working launch package; review live links, platform limits and operational readiness before publishing.
