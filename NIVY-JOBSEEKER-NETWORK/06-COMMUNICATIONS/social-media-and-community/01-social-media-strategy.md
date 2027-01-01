@@ -2,7 +2,7 @@
 
 ## 1. Objective
 
-Build awareness and trust, attract relevant students and jobseekers, explain NIVY's free community support, and guide people to the right next step: join the community, register as a jobseeker, attend a free session, or explore a relevant opportunity.
+Build awareness and trust, attract relevant students and jobseekers, explain ASPIRE's free community support, and guide people to the right next step: join the community, register as a jobseeker, attend a free session, or explore a relevant opportunity.
 
 The goal is useful and active participation—not follower count alone.
 
@@ -16,7 +16,7 @@ The goal is useful and active participation—not follower count alone.
 - Candidates seeking private jobs, internships, part-time or work-from-home information.
 - Candidates needing resume, interview, communication or workplace-readiness guidance.
 
-## 3. Problems NIVY should address in public communication
+## 3. Problems ASPIRE should address in public communication
 
 ### Job-search challenges
 - Many applications but few or no interview calls.
@@ -45,7 +45,7 @@ The goal is useful and active participation—not follower count alone.
 
 Use empathetic language. Do not shame, blame or frighten candidates. Avoid implying every candidate has every problem.
 
-## 4. NIVY's support response
+## 4. ASPIRE's support response
 
 Promote only the free services listed in the approved offer:
 - Career guidance and career-direction discussions.
@@ -94,7 +94,7 @@ Do not force every visitor into a group. Give them the choice to follow a broadc
 
 ## 7. Primary calls to action
 
-- Join the 100% FREE NIVY Career & Placement Support Community.
+- Join the 100% FREE ASPIRE Career & Placement Support Community.
 - Register as a Jobseeker.
 - Register for the next FREE Career Guidance Session.
 - Follow the FREE Job & Career Updates Channel.
@@ -104,8 +104,8 @@ Do not force every visitor into a group. Give them the choice to follow a broadc
 ## 8. Brand consistency
 
 Use the same public identity across platforms:
-- Brand: NIVY Job & Career Guidance.
-- Main community: NIVY Career & Placement Support Community.
+- Brand: ASPIRE Job & Career Guidance.
+- Main community: ASPIRE Career & Placement Support Community.
 - Tagline: Learn • Improve • Prepare • Grow.
 - Main message: 100% FREE Career Guidance, Learning Support & Job Readiness Community Services.
 
