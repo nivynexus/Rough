@@ -6,7 +6,22 @@
 
 **Join Free. Post Free. Access Projects. Grow Together.**
 
-Big opportunity hooks + accessible entry + real business value + trusted partnerships + accountable delivery. Project access, client wins, income, and commissions are not guaranteed.
+Big opportunity hooks + accessible entry + real business value + trusted partnerships + accountable delivery. Project access, client wins, income and commissions are not guaranteed.
+
+## Updated launch model — community first, portal next
+
+Nivy will not start with Odoo or a heavy CRM.
+
+1. **Community hub:** choose one platform (pilot Skool or Circle) for member onboarding, discussions, announcements, learning/resources and events.
+2. **Audience channels:** LinkedIn, Facebook, YouTube, Instagram, email, WhatsApp Business/Channel and Telegram attract and communicate with India and international audiences.
+3. **Website and intake:** one WordPress website with separate landing pages and Google Forms initially.
+4. **Project/tender portal:** WordPress + WP Job Manager free core is the first MVP candidate for searchable business project/RFP listings, front-end submissions and response links. It is not a full procurement suite.
+5. **Manual operations:** restricted Google Sheets, email notifications, controlled Drive folders and human review handle records, qualification, matching and follow-up.
+6. **Later upgrades:** CRM, automation, unified inbox, specialist procurement workflow or custom portal only when actual volume and process complexity justify them.
+
+See:
+- [Software stack and data flow](11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md)
+- [Open-source portal and community platform evaluation](13-PLATFORM-EVALUATION/community-and-project-portal-options.md)
 
 ## Folder structure
 
@@ -23,11 +38,12 @@ Big opportunity hooks + accessible entry + real business value + trusted partner
 | 05-MEDIATOR-PROGRAM | Supporting mediator material |
 | 06-MASTER-CAMPAIGN | Master campaign positioning |
 | 07-HOW-IT-WORKS | End-to-end ecosystem workflow |
-| 08-ACQUISITION-AND-FUNNELS | Four acquisition funnels and CRM routing |
+| 08-ACQUISITION-AND-FUNNELS | Four acquisition funnels using community, channels, forms and portal |
 | 09-CHANNEL-STRATEGY | India and international channel plan |
-| 10-WEBSITE-AND-PORTALS | Website pages, forms, landing pages, portal roadmap |
-| 11-TECH-STACK-AND-AUTOMATION | Software choices, data flow, automation and security |
+| 10-WEBSITE-AND-PORTALS | Website pages, project portal, forms and portal roadmap |
+| 11-TECH-STACK-AND-AUTOMATION | Lean software choices, data flow, later automation and security |
 | 12-OPERATIONS-AND-IMPLEMENTATION | Roles, SOPs, launch phases and KPIs |
+| 13-PLATFORM-EVALUATION | Community and open-source project/tender portal comparison |
 
 ## Start here
 
@@ -36,14 +52,17 @@ Big opportunity hooks + accessible entry + real business value + trusted partner
 3. 08-ACQUISITION-AND-FUNNELS/README.md
 4. 09-CHANNEL-STRATEGY/india-and-international-channel-plan.md
 5. 10-WEBSITE-AND-PORTALS/website-pages-and-conversion-specification.md
-6. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
-7. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
+6. 13-PLATFORM-EVALUATION/community-and-project-portal-options.md
+7. 11-TECH-STACK-AND-AUTOMATION/software-stack-and-data-flow.md
+8. 12-OPERATIONS-AND-IMPLEMENTATION/roles-sops-and-launch-roadmap.md
 
 ## Operating principles
 
-- Use separate funnels for business membership, outsourcing partners, ambassadors, and project submissions.
-- Keep India and international campaigns distinct while using one central CRM and operating model.
-- Use one central website with audience-specific landing pages before considering separate domains.
-- Treat Odoo as the preferred CRM direction, Google Forms as the initial intake method, Circle as the preferred community candidate, and Activepieces as a proposed automation layer pending integration tests.
-- Do not claim guaranteed projects, clients, income, or commissions. Verify and clearly label any large project-value campaign claim.
-- Respect privacy, consent, opt-outs, platform policies, written commercial terms, and local/cross-border legal requirements.
+- One community hub, not multiple overlapping member communities at launch.
+- Social and messaging channels acquire and communicate; the community hub engages members; the website portal is the source of truth for project listings.
+- No Odoo/full CRM at launch. Use Google Forms, restricted Sheets, email and human review until scale justifies a CRM.
+- Start the project portal with WordPress + WP Job Manager only after testing its submission, moderation and response workflows.
+- Do not confuse a project listing board with formal e-procurement. Sealed bids, reverse auctions, procurement-grade evaluation and contract lifecycle need specialist software or custom work.
+- Keep confidential buyer/project details out of public posts and open community spaces.
+- Do not claim guaranteed projects, clients, income or commissions. Verify and clearly label any large project-value campaign claim.
+- Respect privacy, consent, opt-outs, platform policies, written commercial terms and local/cross-border legal requirements.
