@@ -8,7 +8,7 @@ Create a consistent learning and support rhythm that helps jobseekers make infor
 
 ## 2. Free guidance session
 
-**Working title:** FREE NIVY CAREER & PLACEMENT GUIDANCE SESSION
+**Working title:** FREE ASPIRE CAREER & PLACEMENT GUIDANCE SESSION
 
 **Working duration:** Approximately two hours.  
 **Cadence:** Weekly after the first pilot is reviewed.
@@ -77,4 +77,4 @@ Do not automatically market paid training to candidates rejected from a job. Rej
 
 ## 7. Quality and reporting
 
-Track attendance, repeat attendance, questions answered, resource usage, assignments completed, candidate feedback and self-reported progress. Keep outcome claims factual and do not attribute an employment outcome to Nivy without evidence and consent.
+Track attendance, repeat attendance, questions answered, resource usage, assignments completed, candidate feedback and self-reported progress. Keep outcome claims factual and do not attribute an employment outcome to Aspire without evidence and consent.
