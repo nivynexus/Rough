@@ -1,4 +1,4 @@
-# Nivy International Business Network
+# NEXUS | Global Business Network
 
 **Descriptor:** Business Growth, Collaboration & Partnership Ecosystem  
 **Audience:** Business owners, company founders, agency owners, managing partners, and established service firms.
